@@ -20,5 +20,5 @@ export const Route = createFileRoute("/leaflet-distribution-sri-lanka")({
     ],
     links: [{ rel: "canonical", href: `${SITE.url}/leaflet-distribution-sri-lanka` }],
   }),
-  component: () => (<PageShell><ServicePageTemplate category={CAT} keyword="leaflet distribution sri lanka"><LeafletBtlPackages /></ServicePageTemplate></PageShell>),
+  component: () => (<PageShell><ServicePageTemplate category={CAT} keyword="leaflet distribution sri lanka" childrenAfterHeading="How Professional Leaflet Distribution Works"><LeafletBtlPackages /></ServicePageTemplate></PageShell>),
 });

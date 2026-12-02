@@ -5,6 +5,7 @@ import { CTASection, InlineInquiryForm, MidContentWhatsAppCTA, PrintingPowerCTA 
 import { openQuoteModal } from "./QuoteModal";
 import { RELATED_CATEGORIES, SITE, titleCase, type Category } from "@/data/site";
 import { useSiteContact } from "@/lib/site-contact";
+import { splitBlocksAtHeading } from "@/lib/long-form-split";
 import heroImg from "@/assets/hero-advertising.jpg";
 import {
   buildBlogArticle,
@@ -713,11 +714,14 @@ export function ServicePageTemplate({
   keyword,
   extraLinks,
   children,
+  childrenAfterHeading,
 }: {
   category: Category;
   keyword: string;
   extraLinks?: { href: string; label: string; anchor?: string }[];
   children?: import("react").ReactNode;
+  /** Place `children` after this h2 section instead of directly under the hero. */
+  childrenAfterHeading?: string;
 }) {
   const { phone } = useSiteContact();
   const title = titleCase(keyword);
@@ -751,6 +755,10 @@ export function ServicePageTemplate({
     ? [...baseFaqs, ...extraFaqsForSlug.filter(f => !baseFaqs.some(b => b.q.toLowerCase() === f.q.toLowerCase()))]
     : baseFaqs;
   const uniqueSvc = getServiceUniqueContent(slug);
+  const uniqueSplit =
+    children && childrenAfterHeading
+      ? splitBlocksAtHeading(uniqueSvc, childrenAfterHeading)
+      : null;
   const uniquePrint = getPrintingServiceContent(slug);
   const hasUnique = uniqueSvc.length > 0 || uniquePrint.length > 0;
   const h1Override = getPrintingH1Override(slug);
@@ -785,13 +793,21 @@ export function ServicePageTemplate({
         ]}
       />
       {slug === "led-screen-rental-sri-lanka" ? <LedEventTypesSection /> : null}
-      {children}
+      {children && !uniqueSplit ? children : null}
       {category.slug === "printing-services-sri-lanka" ? <PrintingTopCategoryCards /> : null}
       {/* PRIORITY: unique content first — drives reading + trust + CTA clicks */}
       {digitalGuide ? <DigitalMarketingGuide path={slug} showFaqs={false} /> : null}
       {uniqueSvc.length && !digitalGuide ? (
         <section className="mx-auto max-w-3xl px-4 py-12">
-          <LongFormBlocks blocks={uniqueSvc} />
+          {uniqueSplit ? (
+            <>
+              <LongFormBlocks blocks={uniqueSplit[0]} />
+              {children}
+              <LongFormBlocks blocks={uniqueSplit[1]} />
+            </>
+          ) : (
+            <LongFormBlocks blocks={uniqueSvc} />
+          )}
         </section>
       ) : null}
       {uniquePrint.length ? (

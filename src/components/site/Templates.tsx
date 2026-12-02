@@ -712,10 +712,12 @@ export function ServicePageTemplate({
   category,
   keyword,
   extraLinks,
+  children,
 }: {
   category: Category;
   keyword: string;
   extraLinks?: { href: string; label: string; anchor?: string }[];
+  children?: import("react").ReactNode;
 }) {
   const { phone } = useSiteContact();
   const title = titleCase(keyword);
@@ -783,6 +785,7 @@ export function ServicePageTemplate({
         ]}
       />
       {slug === "led-screen-rental-sri-lanka" ? <LedEventTypesSection /> : null}
+      {children}
       {category.slug === "printing-services-sri-lanka" ? <PrintingTopCategoryCards /> : null}
       {/* PRIORITY: unique content first — drives reading + trust + CTA clicks */}
       {digitalGuide ? <DigitalMarketingGuide path={slug} showFaqs={false} /> : null}

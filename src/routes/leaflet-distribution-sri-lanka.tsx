@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { PageShell } from "@/components/site/PageShell";
 import { ServicePageTemplate } from "@/components/site/Templates";
+import { LeafletBtlPackages } from "@/components/site/LeafletBtlPackages";
 import { CATEGORIES, SITE } from "@/data/site";
 
 const CAT = CATEGORIES.find((x) => x.slug === "btl-advertising-sri-lanka")!;
@@ -19,5 +20,5 @@ export const Route = createFileRoute("/leaflet-distribution-sri-lanka")({
     ],
     links: [{ rel: "canonical", href: `${SITE.url}/leaflet-distribution-sri-lanka` }],
   }),
-  component: () => (<PageShell><ServicePageTemplate category={CAT} keyword="leaflet distribution sri lanka" /></PageShell>),
+  component: () => (<PageShell><ServicePageTemplate category={CAT} keyword="leaflet distribution sri lanka"><LeafletBtlPackages /></ServicePageTemplate></PageShell>),
 });

@@ -21,3 +21,8 @@
 - [x] Add two homepage links in the event management and process sections.
 - [x] Replace four existing event-page links with the newly supplied wording and destinations.
 - [x] Verify all six anchors, destinations, placement and mobile presentation.
+
+# Full Event Management backlink coverage
+- [x] Audit all 84 category pages and 27 event guides, preserving existing supplied-copy links.
+- [x] Add the 32 genuinely missing contextual backlinks without duplicating existing links.
+- [x] Verify all 111 event pages and guides have a visible Cypher Events backlink.

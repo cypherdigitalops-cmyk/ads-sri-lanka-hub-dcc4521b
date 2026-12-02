@@ -1,13 +1,15 @@
 import { describe, expect, test } from "bun:test";
 import { CYPHER_EVENTS_BACKLINKS, CYPHER_EVENTS_HOME_BACKLINKS, getEventBacklink } from "./cypher-events-backlinks";
+import { EVENT_PACKAGE_PAGE_MAP } from "./cypher-events-package";
+import { CATEGORIES } from "./site";
 
 describe("Cypher Events destination selection", () => {
-  test("covers the 65 existing pages with the PDF's three destination groups", () => {
+  test("covers 97 mapped pages across the three destination groups", () => {
     const destinations = Object.values(CYPHER_EVENTS_BACKLINKS).map((entry) => entry.href.replace(/\/$/, ""));
-    expect(destinations).toHaveLength(65);
-    expect(destinations.filter((url) => url === "https://cypherevents.lk/event-planning-sri-lanka")).toHaveLength(15);
-    expect(destinations.filter((url) => url === "https://cypherevents.lk/event-management-sri-lanka")).toHaveLength(30);
-    expect(destinations.filter((url) => url === "https://cypherevents.lk")).toHaveLength(20);
+    expect(destinations).toHaveLength(97);
+    expect(destinations.filter((url) => url === "https://cypherevents.lk/event-planning-sri-lanka")).toHaveLength(43);
+    expect(destinations.filter((url) => url === "https://cypherevents.lk/event-management-sri-lanka")).toHaveLength(32);
+    expect(destinations.filter((url) => url === "https://cypherevents.lk")).toHaveLength(22);
   });
 
   test("preserves the three distinct destinations on the overlapping event pages", () => {
@@ -61,4 +63,28 @@ test("uses the six newly supplied anchors and destinations", () => {
     href: "https://cypherevents.lk/",
     anchor: "event management companies in Sri Lanka",
   });
+});
+
+test("every Event Management category page and event guide has a backlink without duplicating supplied-copy links", async () => {
+  const category = CATEGORIES.find((item) => item.slug === "event-management-sri-lanka");
+  expect(category).toBeDefined();
+  const categoryPages = ["/event-management-sri-lanka", ...category.services.map((service) => `/${service.slug}`)];
+  const blogFiles = await Array.fromAsync(new Bun.Glob("src/routes/blog/*.tsx").scan());
+  const eventGuides = blogFiles
+    .map((file) => `/blog/${file.split("/").pop().replace(/\.tsx$/, "")}`)
+    .filter((path) => path.includes("event") || path.includes("exhibition") || path.includes("stage-setup"));
+  const packagePages = Object.keys(EVENT_PACKAGE_PAGE_MAP);
+  const scope = [...new Set([...categoryPages, ...eventGuides, ...packagePages])].sort();
+  expect(scope).toHaveLength(111);
+
+  const missing = scope.filter((path) => {
+    const suppliedCopyLink = EVENT_PACKAGE_PAGE_MAP[path]?.body.includes("https://cypherevents.lk");
+    return !getEventBacklink(path) && !suppliedCopyLink;
+  });
+  expect(missing).toEqual([]);
+
+  const duplicateSuppliedCopyLinks = packagePages.filter((path) =>
+    getEventBacklink(path) && EVENT_PACKAGE_PAGE_MAP[path]?.body.includes("https://cypherevents.lk")
+  );
+  expect(duplicateSuppliedCopyLinks).toEqual([]);
 });

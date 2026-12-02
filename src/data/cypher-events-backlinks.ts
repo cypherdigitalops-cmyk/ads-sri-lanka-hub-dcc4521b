@@ -298,6 +298,198 @@ export const CYPHER_EVENTS_BACKLINKS: Readonly<Record<string, EventBacklink>> = 
     "before": "When comparing wedding suppliers, Cypher Events offers specialist ",
     "after": " services that handle on-the-day delivery from setup to close."
   },
+  "/360-photo-booth-rental-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To coordinate booth setup, guest flow and the running order, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/backdrop-design-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To align backdrop production with stage, lighting and setup times, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/balloon-decoration-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "For balloon installations timed around venue access and guest arrival, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/blog/events-that-need-led-screen-rental-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "When adding an LED screen to an event programme, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/blog/led-screen-rent-vs-projector-events-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "After choosing between a projector and LED screen, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/bouncy-castle-rental-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To coordinate safety space, power and setup times for a bouncy castle, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/cold-spark-machine-rental-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To fit cold spark cues into the running order and venue requirements, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/confetti-cannon-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To coordinate confetti cues with the programme and venue rules, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/corporate-events-colombo": {
+    "href": "https://cypherevents.lk/event-management-sri-lanka",
+    "anchor": "event management Sri Lanka",
+    "before": "For Colombo corporate programmes involving venues, suppliers and guests, Cypher Events offers specialist ",
+    "after": " services that handle on-the-day delivery from setup to close."
+  },
+  "/drone-rental-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To align drone coverage with the venue, weather and event schedule, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/event-cleaning-sri-lanka": {
+    "href": "https://cypherevents.lk/",
+    "anchor": "event management companies in Sri Lanka",
+    "before": "For a wider team to coordinate suppliers alongside cleaning and venue handover, Cypher Events is one of the leading ",
+    "after": ", covering planning through to on-the-day delivery."
+  },
+  "/exhibition-stand-builder-sri-lanka": {
+    "href": "https://cypherevents.lk/event-management-sri-lanka",
+    "anchor": "event management Sri Lanka",
+    "before": "For stand installation that fits the wider exhibition schedule, Cypher Events offers specialist ",
+    "after": " services that handle on-the-day delivery from setup to close."
+  },
+  "/flower-decoration-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "For floral installations that fit the ceremony and venue schedule, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/flower-wall-rental-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To coordinate flower wall delivery, placement and photo timings, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/fog-machine-rental-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To align fog effects with lighting cues and venue requirements, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/generator-rental-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To coordinate generator capacity, placement and power requirements with the wider event, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/ice-sculpture-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To coordinate delivery, display timing and venue access for an ice sculpture, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/led-screen-rental-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "For screen sizing, power and setup timing within the wider programme, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/lighting-rental-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To coordinate lighting design, power and programming with the event schedule, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/neon-sign-rental-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "For neon sign placement, power and installation within the venue schedule, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/photo-booth-rental-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To fit photo booth setup and guest sessions into the event programme, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/projector-rental-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To coordinate projector placement, screen sightlines and presentation timings, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/pyrotechnics-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "For pyrotechnic cues that require venue approval and precise timing, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/selfie-mirror-rental-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To coordinate selfie mirror placement, guest flow and setup times, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/sound-system-rental-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "For sound checks, speaker placement and technical cues within the programme, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/stage-rental-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To coordinate stage dimensions, venue access and installation times, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/uplighting-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "For uplighting positions and colours that fit the venue and programme, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/valet-parking-sri-lanka": {
+    "href": "https://cypherevents.lk/",
+    "anchor": "event management companies in Sri Lanka",
+    "before": "For guest arrivals, valet parking and venue coordination within one event plan, Cypher Events is one of the leading ",
+    "after": ", covering planning through to on-the-day delivery."
+  },
+  "/wedding-catering-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To align catering service with the wedding programme and venue schedule, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/wedding-decor-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "To coordinate décor setup with the venue and ceremony schedule, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/wedding-planners-colombo": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "For a Colombo wedding with several suppliers and a detailed timeline, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
+  "/wedding-planners-sri-lanka": {
+    "href": "https://cypherevents.lk/event-planning-sri-lanka",
+    "anchor": "event planning Sri Lanka",
+    "before": "For wedding timelines, suppliers and venue coordination, Cypher Events offers specialist ",
+    "after": " services that bring venues, suppliers and timelines into one plan."
+  },
   "/about": {
     "href": "https://cypherevents.lk/",
     "anchor": "event management companies in Sri Lanka",

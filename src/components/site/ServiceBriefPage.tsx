@@ -4,6 +4,7 @@ import { SITE } from "@/data/site";
 import { SERVICE_BRIEF_PAGE_MAP, type ServiceBriefPage as PageData } from "@/data/service-brief-pages";
 import { Markdown } from "./BriefBlogPost";
 import { CTASection } from "./CTASection";
+import { CypherEventsContextLink } from "./CypherEventsContextLink";
 
 const GROUPS: Record<string, string> = {
   "/sign-board-sri-lanka": "Signage", "/name-board-sri-lanka": "Signage", "/digital-signage-sri-lanka": "Signage", "/office-name-plate-sri-lanka": "Signage",
@@ -80,7 +81,10 @@ export function ServiceBriefPage({ path }: { path: string }) {
         </div>
       </section>
       <article className="mx-auto max-w-4xl px-4 py-10">
-        <Markdown source={page.body} />
+        <Markdown
+          source={page.body}
+          afterFirstParagraph={<CypherEventsContextLink path={path} className="my-4 leading-relaxed text-muted-foreground" />}
+        />
         {page.faqs.length > 0 && (
           <section aria-labelledby="service-faq-title" className="mt-12">
             <h2 id="service-faq-title" className="text-2xl font-bold text-foreground">Frequently asked questions</h2>

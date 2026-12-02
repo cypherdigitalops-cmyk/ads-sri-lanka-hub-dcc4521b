@@ -3,7 +3,7 @@ import { readdirSync, existsSync } from "node:fs";
 import { SERVICE_BRIEF_PAGES } from "./service-brief-pages";
 import { BRIEF_EXISTING_LINKS } from "./brief-existing-links";
 
-const PH = /\[(add|confirm)[^\]]*\]/i;
+const PH = /(\[|&#91;)(add|confirm|check)/i;
 const routeExists = (path) => {
   const base = `src/routes${path}`;
   return existsSync(`${base}.tsx`) || existsSync(`${base}/index.tsx`) || (path === "/" && existsSync("src/routes/index.tsx"));

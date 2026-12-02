@@ -21,6 +21,7 @@ export const BRIEF_EXISTING_LINKS: Record<string, string> = {
  "/advertising-for-automotive-dealers-sri-lanka": "Give every customer a branded [keytag](/keytag-printing-sri-lanka) at handover.",
  "/advertising-for-hospitals-clinics-sri-lanka": "Help patients find their way with [office name plates](/office-name-plate-sri-lanka) and door signs.",
  "/advertising-for-real-estate-sri-lanka": "We also print project drawings. See [plan printing](/plan-printing-sri-lanka).",
+ "/contact": "Prefer to visit? Our [printing shop in Colombo](/printing-shop-colombo) handles walk-in print jobs, from business cards to banners.",
  "/advertising-in-colombo": "Need something printed fast? Visit our [printing shop in Colombo](/printing-shop-colombo).",
  "/point-of-sale-advertising-sri-lanka": "Display stands are made by [laser cutting](/laser-cutting-sri-lanka) acrylic in-house.",
  "/political-advertising-campaign-sri-lanka": "Make your message memorable with a campaign song from our [jingle production](/jingle-production-sri-lanka) team.",

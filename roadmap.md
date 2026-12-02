@@ -15,4 +15,4 @@
 
 ## 20-page service brief (2026-12-02)
 - [x] Build 20 pages, groups, 106 link sentences, sitemap, llms.txt, browser checks
-- [ ] Waiting on owner: printing shop address/hours, turnaround days and price ranges (placeholder sentences were removed)
+- [x] Placeholder sentences rewritten as general copy (no owner details needed)

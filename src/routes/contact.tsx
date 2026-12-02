@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { BriefExistingLink } from "@/components/site/BriefExistingLink";
 import { MapPin, MessageCircle, Phone } from "lucide-react";
 import { PageShell } from "@/components/site/PageShell";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
@@ -29,6 +30,7 @@ function Contact() {
           <div className="text-primary-foreground/80"><Breadcrumbs items={[{ label: "Home", to: "/" }, { label: "Contact" }]} /></div>
           <h1 className="mt-4 text-3xl font-bold sm:text-5xl">Contact us</h1>
           <p className="mt-4 max-w-2xl text-primary-foreground/85">Sri Lanka's advertising experts — one call away.</p>
+          <BriefExistingLink className="mt-4 max-w-2xl leading-relaxed text-primary-foreground/85" />
         </div>
       </section>
       <section className="mx-auto grid max-w-7xl gap-6 px-4 py-14 md:grid-cols-2 lg:grid-cols-4">

@@ -5,7 +5,7 @@ import { LeafletBtlPackages } from "@/components/site/LeafletBtlPackages";
 import { CATEGORIES, SITE } from "@/data/site";
 
 const CAT = CATEGORIES.find((x) => x.slug === "btl-advertising-sri-lanka")!;
-const TITLE = "Newspaper Insert & Leaflet Distribution Sri Lanka";
+const TITLE = "Leaflet Distribution Sri Lanka | Newspaper Inserts & Flyers";
 const DESC = "Hyper-local leaflet, flyer and newspaper insert distribution across Colombo, Kandy, Galle and every district. GPS-tracked teams and verified delivery reports.";
 
 export const Route = createFileRoute("/leaflet-distribution-sri-lanka")({

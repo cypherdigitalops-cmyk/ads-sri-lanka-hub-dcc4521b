@@ -16,3 +16,8 @@
 ## 20-page service brief (2026-12-02)
 - [x] Build 20 pages, groups, 106 link sentences, sitemap, llms.txt, browser checks
 - [x] Placeholder sentences rewritten as general copy (no owner details needed)
+
+# Six new Cypher Events contextual links
+- [x] Add two homepage links in the event management and process sections.
+- [x] Replace four existing event-page links with the newly supplied wording and destinations.
+- [x] Verify all six anchors, destinations, placement and mobile presentation.

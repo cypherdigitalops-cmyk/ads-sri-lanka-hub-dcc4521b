@@ -1,5 +1,21 @@
 import { useLocation } from "@tanstack/react-router";
-import { getEventBacklink } from "@/data/cypher-events-backlinks";
+import { CYPHER_EVENTS_HOME_BACKLINKS, getEventBacklink } from "@/data/cypher-events-backlinks";
+
+export function CypherEventsHomeContextLink({
+  section,
+  className = "mt-4 max-w-2xl leading-relaxed text-muted-foreground",
+}: {
+  section: keyof typeof CYPHER_EVENTS_HOME_BACKLINKS;
+  className?: string;
+}) {
+  const link = CYPHER_EVENTS_HOME_BACKLINKS[section];
+
+  return (
+    <p className={className} data-event-context-link={`home-${section}`}>
+      {link.before}<a href={link.href} className="text-inherit hover:underline underline-offset-2">{link.anchor}</a>{link.after}
+    </p>
+  );
+}
 
 export function CypherEventsContextLink({
   path,

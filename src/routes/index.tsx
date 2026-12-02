@@ -10,6 +10,7 @@ import { PageShell } from "@/components/site/PageShell";
 import { CTASection } from "@/components/site/CTASection";
 import { openQuoteModal } from "@/components/site/QuoteModal";
 import { HomeExtraSections } from "@/components/site/HomeExtraSections";
+import { CypherEventsHomeContextLink } from "@/components/site/CypherEventsContextLink";
 import { CATEGORIES, SITE, titleCase } from "@/data/site";
 import { HOME_LONGFORM, ORG_JSONLD, faqJsonLd } from "@/data/content-engine";
 import heroImg from "@/assets/hero-advertising.jpg";
@@ -363,6 +364,9 @@ function Index() {
                 </div>
                 <h3 className="text-lg font-bold">{s.title}</h3>
                 <p className="mt-2 text-sm text-muted-foreground">{s.desc}</p>
+                {s.slug === "event-management-sri-lanka" && (
+                  <CypherEventsHomeContextLink section="event-management" className="mt-3 text-sm leading-relaxed text-muted-foreground" />
+                )}
                 <div className="mt-5 flex flex-wrap gap-2">
                   <button
                     type="button"
@@ -963,6 +967,7 @@ function Index() {
             </div>
           ))}
         </div>
+        <CypherEventsHomeContextLink section="process" className="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-muted-foreground" />
       </section>
 
       {/* CTA */}

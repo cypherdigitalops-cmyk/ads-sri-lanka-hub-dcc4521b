@@ -6,12 +6,27 @@ export type EventBacklink = {
   after: string;
 };
 
+export const CYPHER_EVENTS_HOME_BACKLINKS = {
+  "event-management": {
+    href: "https://cypherevents.lk/",
+    anchor: "event management companies in Sri Lanka",
+    before: "If you're shortlisting ",
+    after: ", check whether they own their equipment, because that affects both price and reliability.",
+  },
+  process: {
+    href: "https://cypherevents.lk/event-planning-sri-lanka",
+    anchor: "event planning in Sri Lanka",
+    before: "Most budget overruns start before the first booking, which is why ",
+    after: " should begin with clear goals, headcount and a venue shortlist.",
+  },
+} as const satisfies Record<string, EventBacklink>;
+
 export const CYPHER_EVENTS_BACKLINKS: Readonly<Record<string, EventBacklink>> = {
   "/event-planners-sri-lanka": {
     "href": "https://cypherevents.lk/event-planning-sri-lanka",
     "anchor": "event planning Sri Lanka",
-    "before": "If you want one team to plan the whole event for you, Cypher Events offers specialist ",
-    "after": " services that bring venues, suppliers and timelines into one plan."
+    "before": "A good plan covers the timeline, run sheet and suppliers before anything is booked. See this guide to ",
+    "after": "."
   },
   "/blog/event-planning-checklist-sri-lanka": {
     "href": "https://cypherevents.lk/event-planning-sri-lanka",
@@ -104,10 +119,10 @@ export const CYPHER_EVENTS_BACKLINKS: Readonly<Record<string, EventBacklink>> = 
     "after": " services that handle on-the-day delivery from setup to close."
   },
   "/event-management-colombo": {
-    "href": "https://cypherevents.lk/event-management-sri-lanka/",
-    "anchor": "event management Sri Lanka",
-    "before": "For Colombo events needing coordinated venues, Cypher Events offers specialist ",
-    "after": " services that handle on-the-day delivery from setup to close."
+    "href": "https://cypherevents.lk/",
+    "anchor": "event management companies in Sri Lanka",
+    "before": "Cypher Events is one of the leading ",
+    "after": ", based in Colombo."
   },
   "/event-management-kandy": {
     "href": "https://cypherevents.lk/event-management-sri-lanka/",
@@ -158,10 +173,10 @@ export const CYPHER_EVENTS_BACKLINKS: Readonly<Record<string, EventBacklink>> = 
     "after": " services that handle on-the-day delivery from setup to close."
   },
   "/corporate-event-management-sri-lanka": {
-    "href": "https://cypherevents.lk/event-management-sri-lanka/",
+    "href": "https://cypherevents.lk/event-management-sri-lanka",
     "anchor": "event management Sri Lanka",
-    "before": "For a team that handles everything, Cypher Events offers specialist ",
-    "after": " services that handle on-the-day delivery from setup to close."
+    "before": "On the day, stage, AV and registration are handled by our partner team for ",
+    "after": "."
   },
   "/blog/corporate-event-management-sri-lanka-guide": {
     "href": "https://cypherevents.lk/event-management-sri-lanka/",
@@ -170,10 +185,10 @@ export const CYPHER_EVENTS_BACKLINKS: Readonly<Record<string, EventBacklink>> = 
     "after": " services that handle on-the-day delivery from setup to close."
   },
   "/conference-management-sri-lanka": {
-    "href": "https://cypherevents.lk/event-management-sri-lanka/",
-    "anchor": "event management Sri Lanka",
-    "before": "For conferences that need full planning and on-site coordination, Cypher Events offers specialist ",
-    "after": " services that handle on-the-day delivery from setup to close."
+    "href": "https://cypherevents.lk/event-management-sri-lanka",
+    "anchor": "event management in Sri Lanka",
+    "before": "For full on-site ",
+    "after": ", including delegates, AV and registration, Cypher Events manages the day itself."
   },
   "/exhibition-management-sri-lanka": {
     "href": "https://cypherevents.lk/event-management-sri-lanka/",

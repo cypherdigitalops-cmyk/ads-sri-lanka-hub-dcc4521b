@@ -1,30 +1,23 @@
-# Leaflet distribution page: add BTL packages and campaign details
+# Leaflet distribution page: add BTL packages with call-to-action buttons
 
-## What stays exactly as it is
-- URL /leaflet-distribution-sri-lanka (no move to /btl-leaflet-campaigns, so rankings stay put)
-- Current page title, meta description, H1, opening text, long-form content, FAQs and existing links
+## Unchanged
+- URL /leaflet-distribution-sri-lanka, page title, meta description, H1, and all existing content and links
 
-## What gets added (copy from your document, word for word)
-New sections added below the existing opening, in this order:
-1. Trust strip: 6,000+ Promoters, Island-wide Coverage, Photo and Video Reports, Design and Printing Available
-2. Promoter rates box: "from Rs. 6,000 upwards per person, per full day" with a WhatsApp button
-3. Three package cards: Starter, Growth (shown as "Most Popular"), Brand Power, each with its bullet list and its own WhatsApp button ("Get Starter Rates on WhatsApp" and so on)
-4. Add-on services grid (10 items with icons)
-5. Industries we serve (15 items as chips)
-6. Why choose us (6 benefit cards)
-7. Your 8 FAQs added to the page's existing FAQ list and to its Google FAQ data
-8. Bottom call-to-action panel: "Ready to put your brand in people's hands?" with WhatsApp and Call buttons
-9. Terms and conditions in a collapsible section (closed by default so it doesn't crowd the page)
+## Added (copy taken word for word from your document)
+A new packages section on the page, placed below the existing opening content:
+1. Promoter rates note: "Promoters from Rs. 6,000 upwards per person, per full day", plus the line about what the final rate depends on
+2. Three package cards:
+   - Starter Campaign, with the "Get Starter Rates on WhatsApp" button
+   - Growth Campaign, highlighted as "Most Popular", with the "Get Growth Rates on WhatsApp" button
+   - Brand Power Campaign, with the "Plan My Campaign on WhatsApp" button
+   Each card shows its list of features and "Contact us for rates".
+3. The line "All packages can be customised..." under the cards, with a Call button
 
-## Contact number
-All buttons on this page use 077 143 7707, as your document says, including the floating WhatsApp and call buttons on this page only. Every other non-digital page keeps 0707310410.
+Every button opens WhatsApp or a call to 077 143 7707, with a ready-written message that names the package.
 
 ## Look
-Same site colours and fonts; package cards with a raised, highlighted middle card, icons for add-ons, soft section backgrounds. Works on phones.
+Cards in the site's existing colours and fonts. The middle card is raised and highlighted, and each feature has a tick icon. Cards sit side by side on desktop and stack on phones.
 
 ## Technical details
-- New data module src/data/leaflet-btl-packages.ts holding the copy; new component LeafletBtlPackages rendered from the route through an optional slot on ServicePageTemplate.
-- Add the path to the pathname contact routing so this page resolves to 0771437707.
-- Extra FAQs merged via the existing per-slug FAQ mechanism so FAQPage schema includes them.
-- WhatsApp buttons prefill a message naming the chosen package.
-- Image alt texts and keyword list from the document are used only in alt text and naturally in the new headings, no keyword stuffing.
+- Data in src/data/leaflet-btl-packages.ts and a new LeafletBtlPackages component, passed into ServicePageTemplate through a new optional slot, so other pages are not affected.
+- The packages use 0771437707 directly, so the rest of the page's contact routing stays as it is.

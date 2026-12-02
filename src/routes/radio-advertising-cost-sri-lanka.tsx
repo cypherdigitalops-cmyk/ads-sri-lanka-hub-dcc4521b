@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { BriefExistingLink } from "@/components/site/BriefExistingLink";
 import { PageShell } from "@/components/site/PageShell";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
 import { CTASection } from "@/components/site/CTASection";
@@ -78,6 +79,7 @@ function CostPage() {
           </div>
           <h1 className="mt-4 text-3xl font-bold sm:text-5xl">Radio Advertising Cost in Sri Lanka</h1>
           <p className="mt-4 max-w-3xl text-primary-foreground/85">{DESC}</p>
+          <BriefExistingLink className="mt-4 max-w-2xl opacity-90" />
         </div>
       </section>
 

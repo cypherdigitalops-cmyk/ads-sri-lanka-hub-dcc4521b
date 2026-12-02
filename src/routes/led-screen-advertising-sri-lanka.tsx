@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { BriefExistingLink } from "@/components/site/BriefExistingLink";
 import type { ReactNode } from "react";
 import { ArrowRight, Phone, MessageCircle, CheckCircle2, MapPin, Monitor, Eye } from "lucide-react";
 import { PageShell } from "@/components/site/PageShell";
@@ -95,6 +96,7 @@ function LedScreenAdvertisingPage() {
             <p className="mt-4 max-w-2xl text-lg opacity-90">
               Buy advertising airtime on Sri Lanka's premium LED screens — Pearl Tower, One Galle Face, Thurstan Road gantry, Kirulapona, Townhall, Liberty Cinema Building, Rajagiriya, Seeduwa and airport. Named locations, audited impressions and creative that converts.
             </p>
+            <BriefExistingLink className="mt-4 max-w-2xl opacity-90" />
             <div className="mt-6 flex flex-wrap gap-3">
               <a href={`tel:${SITE.phone}`} className="inline-flex items-center gap-2 rounded-full bg-background px-5 py-3 text-sm font-semibold text-foreground shadow-[var(--shadow-card)] hover:opacity-90">
                 <Phone className="h-4 w-4" /> Call {SITE.phone}

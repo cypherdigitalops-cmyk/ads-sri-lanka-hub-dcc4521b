@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { BriefExistingLink } from "@/components/site/BriefExistingLink";
 import { PageShell } from "@/components/site/PageShell";
 import { SITE } from "@/data/site";
 
@@ -118,6 +119,7 @@ function GraphicDesignHub() {
         <p className="mx-auto mt-5 max-w-2xl text-lg leading-relaxed text-[#bfdbfe]">
           From logo design and brand identity to packaging, brochures, web design and social media — every graphic design service your business needs, in one place.
         </p>
+        <BriefExistingLink className="mx-auto mt-4 max-w-2xl opacity-90" />
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <a href={`tel:${SITE.phone}`} className="rounded-md border-2 border-[#2563eb] bg-[#2563eb] px-7 py-3.5 text-sm font-bold text-white hover:opacity-90">
             📞 Call {SITE.phone}

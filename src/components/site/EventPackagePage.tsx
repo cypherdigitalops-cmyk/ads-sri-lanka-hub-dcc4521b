@@ -4,6 +4,7 @@ import { SITE } from "@/data/site";
 import { EVENT_PACKAGE_PAGE_MAP, EVENT_PACKAGE_PUBLISHED, type EventPackagePage as PageData } from "@/data/cypher-events-package";
 import { Markdown } from "./BriefBlogPost";
 import { CTASection } from "./CTASection";
+import { BriefExistingLink } from "./BriefExistingLink";
 import { EventBudgetCalculator } from "./EventBudgetCalculator";
 
 const AUTHOR = "Advertising Sri Lanka Editorial Team";
@@ -90,10 +91,11 @@ function PackageContent({ page }: { page: PageData }) {
   const markdownProps = page.path === "/event-budget-calculator-sri-lanka"
     ? { customBlocks: { [CALCULATOR_TOKEN]: <EventBudgetCalculator /> } }
     : {};
+  const afterFirst = <BriefExistingLink path={page.path} className="my-4 leading-relaxed text-muted-foreground" />;
 
   return (
     <>
-      <Markdown source={page.body} {...markdownProps} />
+      <Markdown source={page.body} afterFirstParagraph={afterFirst} {...markdownProps} />
       <section aria-labelledby="event-package-faq-title" className="mt-12">
         <h2 id="event-package-faq-title" className="text-2xl font-bold text-foreground">Frequently asked questions</h2>
         <div className="mt-5 space-y-5">

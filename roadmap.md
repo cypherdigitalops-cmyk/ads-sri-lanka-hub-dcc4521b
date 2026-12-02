@@ -12,3 +12,7 @@
 - [x] Audit the package against the 65 existing links and preserve the latest approved anchor/destination choices.
 - [x] Add all 24 supplied pages with their complete copy, metadata, FAQs and internal/external links.
 - [x] Add the new URLs to the sitemap and verify routes, content, structured data and mobile layout.
+
+## 20-page service brief (2026-12-02)
+- [x] Build 20 pages, groups, 106 link sentences, sitemap, llms.txt, browser checks
+- [ ] Waiting on owner: printing shop address/hours, turnaround days and price ranges (placeholder sentences were removed)

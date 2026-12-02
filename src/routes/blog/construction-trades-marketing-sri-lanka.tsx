@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { BriefExistingLink } from "@/components/site/BriefExistingLink";
 import { PageShell } from "@/components/site/PageShell";
 import { SITE } from "@/data/site";
 
@@ -67,6 +68,7 @@ function ConstructionTradesPage() {
           Get listed, get found on Google, and reach customers at the exact moment they need a
           tradesperson.
         </p>
+        <BriefExistingLink className="mx-auto mt-4 max-w-2xl opacity-90" />
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <a
             href={SITE.whatsapp}

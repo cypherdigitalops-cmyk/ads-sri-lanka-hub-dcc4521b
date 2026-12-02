@@ -3,6 +3,7 @@ import { Link } from "@tanstack/react-router";
 import { SITE } from "@/data/site";
 import { BRIEF_POSTS, PUBLISHED, type BriefPost } from "@/data/cypher-blog-posts";
 import { CypherEventsContextLink } from "./CypherEventsContextLink";
+import { BriefExistingLink } from "./BriefExistingLink";
 
 const AUTHOR = "Advertising Sri Lanka Editorial Team";
 
@@ -133,7 +134,7 @@ export function BriefBlogPost({ slug }: { slug: string }) {
       <p className="mt-3 text-sm text-muted-foreground">
         By {AUTHOR} · Last updated <time dateTime={PUBLISHED}>{date}</time>
       </p>
-      <Markdown source={p.body} afterFirstParagraph={<CypherEventsContextLink path={`/blog/${slug}`} className="my-4 leading-relaxed text-muted-foreground" />} />
+      <Markdown source={p.body} afterFirstParagraph={<><CypherEventsContextLink path={`/blog/${slug}`} className="my-4 leading-relaxed text-muted-foreground" /><BriefExistingLink path={`/blog/${slug}`} className="my-4 leading-relaxed text-muted-foreground" /></>} />
       <h2 className="mt-10 text-2xl font-bold text-foreground">Frequently asked questions</h2>
       <div className="mt-4 space-y-3">
         {p.faqs.map((f) => (

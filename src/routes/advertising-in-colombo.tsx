@@ -1,4 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
+import { BriefExistingLink } from "@/components/site/BriefExistingLink";
 import { Phone, MessageCircle, MapPin, CheckCircle2 } from "lucide-react";
 import { PageShell } from "@/components/site/PageShell";
 import { Breadcrumbs } from "@/components/site/Breadcrumbs";
@@ -96,6 +97,7 @@ function CityPage() {
           </div>
           <h1 className="mt-4 text-3xl font-bold sm:text-5xl">Advertising in {CITY} — Complete Guide</h1>
           <p className="mt-4 max-w-2xl text-primary-foreground/85">{DESC}</p>
+          <BriefExistingLink className="mt-4 max-w-2xl opacity-90" />
           <div className="mt-6 flex flex-wrap gap-3">
             <a href={`tel:${SITE.phone}`} className="inline-flex items-center gap-2 rounded-full bg-background px-5 py-3 text-sm font-semibold text-foreground"><Phone className="h-4 w-4" /> Call {SITE.phone}</a>
             <a href={`https://wa.me/${wa}`} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full bg-[#25D366] px-5 py-3 text-sm font-semibold text-white"><MessageCircle className="h-4 w-4" /> WhatsApp</a>

@@ -1,5 +1,10 @@
 // Add-only internal link sentences from PART 3 of lovable-build-brief-20-pages.md, keyed by pathname.
 export const BRIEF_EXISTING_LINKS: Record<string, string> = {
+ "/photography-sri-lanka": "Explore specialist guides: [photo studios in Colombo](/photo-studios-colombo), [wedding photography](/wedding-photography-sri-lanka), [product photography](/product-photography-sri-lanka), [food photography](/food-photography-sri-lanka), [hotel photography](/hotel-photography-sri-lanka) and [corporate photography](/corporate-photography-sri-lanka), or compare [photographers in Sri Lanka](/photographers-sri-lanka).",
+ "/event-photography-sri-lanka": "Planning a family celebration? See [birthday photography](/birthday-photography-sri-lanka), [wedding photography](/wedding-photography-sri-lanka) and aerial [drone photography](/drone-photography-sri-lanka).",
+ "/drone-videography-sri-lanka": "Need still images too? Read about [drone photography in Sri Lanka](/drone-photography-sri-lanka).",
+ "/wedding-planners-sri-lanka": "Capture the day with [wedding photography](/wedding-photography-sri-lanka) and plan your [pre-shoot](/pre-shoot-sri-lanka) early.",
+ "/canvas-printing-sri-lanka": "Turn your [wedding](/wedding-photography-sri-lanka) or [baby photography](/baby-photography-sri-lanka) into wall art.",
  "/led-sign-board-sri-lanka": "Looking for a full shop front? See our [name boards](/name-board-sri-lanka), all our [sign boards in Sri Lanka](/sign-board-sri-lanka), or indoor [digital signage](/digital-signage-sri-lanka).",
  "/acrylic-sign-board-sri-lanka": "Every acrylic piece is cut in-house by [laser cutting](/laser-cutting-sri-lanka), and we also make acrylic [office name plates](/office-name-plate-sri-lanka). Compare other [sign board types](/sign-board-sri-lanka).",
  "/3d-letter-sign-sri-lanka": "Our letters are cut on our own [CNC](/cnc-cutting-sri-lanka) and [laser cutting](/laser-cutting-sri-lanka) machines, and they're often used on [name boards](/name-board-sri-lanka) and [office name plates](/office-name-plate-sri-lanka). See all [sign boards](/sign-board-sri-lanka).",
@@ -105,7 +110,7 @@ export const BRIEF_EXISTING_LINKS: Record<string, string> = {
  "/radio-advertising-sri-lanka": "We produce your spot too: [jingles](/jingle-production-sri-lanka) and [voice overs](/voice-over-sri-lanka) in all three languages.",
  "/radio-advertising-cost-sri-lanka": "Production is separate from airtime. See [jingle production](/jingle-production-sri-lanka).",
  "/blog/television-commercials-sri-lanka": "Learn how we make [advertising jingles](/jingle-production-sri-lanka).",
- "/video-production-sri-lanka": "Add a professional [voice over](/voice-over-sri-lanka) in Sinhala, Tamil or English.",
+ "/video-production-sri-lanka": "Add a professional [voice over](/voice-over-sri-lanka) in Sinhala, Tamil or English. For smaller shoots, see [videography in Sri Lanka](/videography-sri-lanka) or [camera rental](/camera-rental-sri-lanka).",
  "/corporate-video-sri-lanka": "Narration is recorded by our [voice over](/voice-over-sri-lanka) artists.",
  "/2d-animation-sri-lanka": "Bring your animation to life with a [voice over](/voice-over-sri-lanka).",
  "/motion-graphics-sri-lanka": "Add narration with our [voice over](/voice-over-sri-lanka) service.",

@@ -1,4 +1,6 @@
 // Exact editorial copy from lovable-build-brief-20-pages.md (placeholders rewritten as general copy).
+import { PHOTOGRAPHY_PAGES } from "./photography-pages";
+
 export type ServiceBriefPage = { path: string; title: string; description: string; h1: string; body: string; faqs: { q: string; a: string }[] };
 
 export const SERVICE_BRIEF_PAGES: ServiceBriefPage[] = [
@@ -584,4 +586,4 @@ export const SERVICE_BRIEF_PAGES: ServiceBriefPage[] = [
  }
 ];
 
-export const SERVICE_BRIEF_PAGE_MAP: Record<string, ServiceBriefPage> = Object.fromEntries(SERVICE_BRIEF_PAGES.map((p) => [p.path, p]));
+export const SERVICE_BRIEF_PAGE_MAP: Record<string, ServiceBriefPage> = Object.fromEntries([...SERVICE_BRIEF_PAGES, ...PHOTOGRAPHY_PAGES].map((p) => [p.path, p]));

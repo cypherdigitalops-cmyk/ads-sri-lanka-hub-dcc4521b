@@ -64,6 +64,7 @@ import { Route as AvuruduCelebrationSriLankaRouteImport } from './routes/avurudu
 import { Route as AwardsCeremonySriLankaRouteImport } from './routes/awards-ceremony-sri-lanka'
 import { Route as AwardsTrophiesSriLankaRouteImport } from './routes/awards-trophies-sri-lanka'
 import { Route as B2bEmailMarketingSriLankaRouteImport } from './routes/b2b-email-marketing-sri-lanka'
+import { Route as BabyPhotographySriLankaRouteImport } from './routes/baby-photography-sri-lanka'
 import { Route as BackdropDesignSriLankaRouteImport } from './routes/backdrop-design-sri-lanka'
 import { Route as BackdropPrintingSriLankaRouteImport } from './routes/backdrop-printing-sri-lanka'
 import { Route as BacklinkServicesSriLankaRouteImport } from './routes/backlink-services-sri-lanka'
@@ -74,6 +75,7 @@ import { Route as BarcodeLabelPrintingSriLankaRouteImport } from './routes/barco
 import { Route as BillboardAdvertisingCostSriLankaRouteImport } from './routes/billboard-advertising-cost-sri-lanka'
 import { Route as BillboardAdvertisingSriLankaRouteImport } from './routes/billboard-advertising-sri-lanka'
 import { Route as BillboardPrintingSriLankaRouteImport } from './routes/billboard-printing-sri-lanka'
+import { Route as BirthdayPhotographySriLankaRouteImport } from './routes/birthday-photography-sri-lanka'
 import { Route as BookCoverDesignSriLankaRouteImport } from './routes/book-cover-design-sri-lanka'
 import { Route as BookletPrintingSriLankaRouteImport } from './routes/booklet-printing-sri-lanka'
 import { Route as BoothBrandingSriLankaRouteImport } from './routes/booth-branding-sri-lanka'
@@ -95,6 +97,7 @@ import { Route as BusBrandingSriLankaRouteImport } from './routes/bus-branding-s
 import { Route as BusinessCardDesignSriLankaRouteImport } from './routes/business-card-design-sri-lanka'
 import { Route as BusinessCardPrintingSriLankaRouteImport } from './routes/business-card-printing-sri-lanka'
 import { Route as CalendarPrintingSriLankaRouteImport } from './routes/calendar-printing-sri-lanka'
+import { Route as CameraRentalSriLankaRouteImport } from './routes/camera-rental-sri-lanka'
 import { Route as CanvasPrintingSriLankaRouteImport } from './routes/canvas-printing-sri-lanka'
 import { Route as CapPrintingSriLankaRouteImport } from './routes/cap-printing-sri-lanka'
 import { Route as CarWrapPrintingSriLankaRouteImport } from './routes/car-wrap-printing-sri-lanka'
@@ -128,6 +131,7 @@ import { Route as CorporateEventsColomboRouteImport } from './routes/corporate-e
 import { Route as CorporateFamilyDaySriLankaRouteImport } from './routes/corporate-family-day-sri-lanka'
 import { Route as CorporateGiftHampersSriLankaRouteImport } from './routes/corporate-gift-hampers-sri-lanka'
 import { Route as CorporateGiftingSriLankaRouteImport } from './routes/corporate-gifting-sri-lanka'
+import { Route as CorporatePhotographySriLankaRouteImport } from './routes/corporate-photography-sri-lanka'
 import { Route as CorporateStationeryPrintingSriLankaRouteImport } from './routes/corporate-stationery-printing-sri-lanka'
 import { Route as CorporateVideoSriLankaRouteImport } from './routes/corporate-video-sri-lanka'
 import { Route as CreativeAgencySriLankaRouteImport } from './routes/creative-agency-sri-lanka'
@@ -145,6 +149,7 @@ import { Route as DigitalSignageSriLankaRouteImport } from './routes/digital-sig
 import { Route as DisplayAdvertisingSriLankaRouteImport } from './routes/display-advertising-sri-lanka'
 import { Route as DisplayBannerPrintingSriLankaRouteImport } from './routes/display-banner-printing-sri-lanka'
 import { Route as DjHireSriLankaRouteImport } from './routes/dj-hire-sri-lanka'
+import { Route as DronePhotographySriLankaRouteImport } from './routes/drone-photography-sri-lanka'
 import { Route as DroneRentalSriLankaRouteImport } from './routes/drone-rental-sri-lanka'
 import { Route as DroneVideographySriLankaRouteImport } from './routes/drone-videography-sri-lanka'
 import { Route as DtfPrintingSriLankaRouteImport } from './routes/dtf-printing-sri-lanka'
@@ -204,6 +209,7 @@ import { Route as FabricBannerPrintingSriLankaRouteImport } from './routes/fabri
 import { Route as FacebookAdsCostSriLankaRouteImport } from './routes/facebook-ads-cost-sri-lanka'
 import { Route as FacebookAdsSriLankaRouteImport } from './routes/facebook-ads-sri-lanka'
 import { Route as FacebookMarketingSriLankaRouteImport } from './routes/facebook-marketing-sri-lanka'
+import { Route as FashionPhotographySriLankaRouteImport } from './routes/fashion-photography-sri-lanka'
 import { Route as FeatherFlagSriLankaRouteImport } from './routes/feather-flag-sri-lanka'
 import { Route as FieldMarketingSriLankaRouteImport } from './routes/field-marketing-sri-lanka'
 import { Route as FlagPrintingSriLankaRouteImport } from './routes/flag-printing-sri-lanka'
@@ -215,6 +221,7 @@ import { Route as FlyerDesignSriLankaRouteImport } from './routes/flyer-design-s
 import { Route as FlyerPrintingSriLankaRouteImport } from './routes/flyer-printing-sri-lanka'
 import { Route as FoamBoardPrintingSriLankaRouteImport } from './routes/foam-board-printing-sri-lanka'
 import { Route as FogMachineRentalSriLankaRouteImport } from './routes/fog-machine-rental-sri-lanka'
+import { Route as FoodPhotographySriLankaRouteImport } from './routes/food-photography-sri-lanka'
 import { Route as ForexBoardPrintingSriLankaRouteImport } from './routes/forex-board-printing-sri-lanka'
 import { Route as FreeMarketingGuidanceRouteImport } from './routes/free-marketing-guidance'
 import { Route as FrostedGlassPrintingSriLankaRouteImport } from './routes/frosted-glass-printing-sri-lanka'
@@ -233,6 +240,7 @@ import { Route as HangTagPrintingSriLankaRouteImport } from './routes/hang-tag-p
 import { Route as HoardingAdvertisingSriLankaRouteImport } from './routes/hoarding-advertising-sri-lanka'
 import { Route as HoardingPrintingSriLankaRouteImport } from './routes/hoarding-printing-sri-lanka'
 import { Route as HoodiePrintingSriLankaRouteImport } from './routes/hoodie-printing-sri-lanka'
+import { Route as HotelPhotographySriLankaRouteImport } from './routes/hotel-photography-sri-lanka'
 import { Route as HybridEventSriLankaRouteImport } from './routes/hybrid-event-sri-lanka'
 import { Route as IceSculptureSriLankaRouteImport } from './routes/ice-sculpture-sri-lanka'
 import { Route as IconDesignSriLankaRouteImport } from './routes/icon-design-sri-lanka'
@@ -316,6 +324,8 @@ import { Route as PaperBagPrintingSriLankaRouteImport } from './routes/paper-bag
 import { Route as PenPrintingSriLankaRouteImport } from './routes/pen-printing-sri-lanka'
 import { Route as PerformanceMarketingSriLankaRouteImport } from './routes/performance-marketing-sri-lanka'
 import { Route as PhotoBoothRentalSriLankaRouteImport } from './routes/photo-booth-rental-sri-lanka'
+import { Route as PhotoStudiosColomboRouteImport } from './routes/photo-studios-colombo'
+import { Route as PhotographersSriLankaRouteImport } from './routes/photographers-sri-lanka'
 import { Route as PhotographySriLankaRouteImport } from './routes/photography-sri-lanka'
 import { Route as PlanPrintingSriLankaRouteImport } from './routes/plan-printing-sri-lanka'
 import { Route as PlaquePrintingSriLankaRouteImport } from './routes/plaque-printing-sri-lanka'
@@ -330,11 +340,13 @@ import { Route as PowerBankPrintingSriLankaRouteImport } from './routes/power-ba
 import { Route as PpcSriLankaRouteImport } from './routes/ppc-sri-lanka'
 import { Route as PrCommunicationsSriLankaRouteImport } from './routes/pr-communications-sri-lanka'
 import { Route as PrSriLankaRouteImport } from './routes/pr-sri-lanka'
+import { Route as PreShootSriLankaRouteImport } from './routes/pre-shoot-sri-lanka'
 import { Route as PresentationFolderPrintingSriLankaRouteImport } from './routes/presentation-folder-printing-sri-lanka'
 import { Route as PressConferenceSriLankaRouteImport } from './routes/press-conference-sri-lanka'
 import { Route as PrintingServicesSriLankaRouteImport } from './routes/printing-services-sri-lanka'
 import { Route as PrintingShopColomboRouteImport } from './routes/printing-shop-colombo'
 import { Route as ProductLaunchSriLankaRouteImport } from './routes/product-launch-sri-lanka'
+import { Route as ProductPhotographySriLankaRouteImport } from './routes/product-photography-sri-lanka'
 import { Route as ProgrammaticAdvertisingSriLankaRouteImport } from './routes/programmatic-advertising-sri-lanka'
 import { Route as ProjectorRentalSriLankaRouteImport } from './routes/projector-rental-sri-lanka'
 import { Route as PromotionalItemsSriLankaRouteImport } from './routes/promotional-items-sri-lanka'
@@ -416,6 +428,7 @@ import { Route as VehicleStickerPrintingSriLankaRouteImport } from './routes/veh
 import { Route as VenueFindingSriLankaRouteImport } from './routes/venue-finding-sri-lanka'
 import { Route as VideoProductionCostSriLankaRouteImport } from './routes/video-production-cost-sri-lanka'
 import { Route as VideoProductionSriLankaRouteImport } from './routes/video-production-sri-lanka'
+import { Route as VideographySriLankaRouteImport } from './routes/videography-sri-lanka'
 import { Route as VinylPrintingSriLankaRouteImport } from './routes/vinyl-printing-sri-lanka'
 import { Route as VirtualEventSriLankaRouteImport } from './routes/virtual-event-sri-lanka'
 import { Route as VoiceOverSriLankaRouteImport } from './routes/voice-over-sri-lanka'
@@ -430,6 +443,7 @@ import { Route as WebsiteDevelopmentSriLankaRouteImport } from './routes/website
 import { Route as WebsiteMaintenanceSriLankaRouteImport } from './routes/website-maintenance-sri-lanka'
 import { Route as WeddingCateringSriLankaRouteImport } from './routes/wedding-catering-sri-lanka'
 import { Route as WeddingDecorSriLankaRouteImport } from './routes/wedding-decor-sri-lanka'
+import { Route as WeddingPhotographySriLankaRouteImport } from './routes/wedding-photography-sri-lanka'
 import { Route as WeddingPlannersColomboRouteImport } from './routes/wedding-planners-colombo'
 import { Route as WeddingPlannersSriLankaRouteImport } from './routes/wedding-planners-sri-lanka'
 import { Route as WhatsappMarketingSriLankaRouteImport } from './routes/whatsapp-marketing-sri-lanka'
@@ -892,6 +906,11 @@ const B2bEmailMarketingSriLankaRoute =
     path: '/b2b-email-marketing-sri-lanka',
     getParentRoute: () => rootRouteImport,
   } as any)
+const BabyPhotographySriLankaRoute = BabyPhotographySriLankaRouteImport.update({
+  id: '/baby-photography-sri-lanka',
+  path: '/baby-photography-sri-lanka',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BackdropDesignSriLankaRoute = BackdropDesignSriLankaRouteImport.update({
   id: '/backdrop-design-sri-lanka',
   path: '/backdrop-design-sri-lanka',
@@ -947,6 +966,12 @@ const BillboardPrintingSriLankaRoute =
   BillboardPrintingSriLankaRouteImport.update({
     id: '/billboard-printing-sri-lanka',
     path: '/billboard-printing-sri-lanka',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const BirthdayPhotographySriLankaRoute =
+  BirthdayPhotographySriLankaRouteImport.update({
+    id: '/birthday-photography-sri-lanka',
+    path: '/birthday-photography-sri-lanka',
     getParentRoute: () => rootRouteImport,
   } as any)
 const BookCoverDesignSriLankaRoute = BookCoverDesignSriLankaRouteImport.update({
@@ -1062,6 +1087,11 @@ const CalendarPrintingSriLankaRoute =
     path: '/calendar-printing-sri-lanka',
     getParentRoute: () => rootRouteImport,
   } as any)
+const CameraRentalSriLankaRoute = CameraRentalSriLankaRouteImport.update({
+  id: '/camera-rental-sri-lanka',
+  path: '/camera-rental-sri-lanka',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const CanvasPrintingSriLankaRoute = CanvasPrintingSriLankaRouteImport.update({
   id: '/canvas-printing-sri-lanka',
   path: '/canvas-printing-sri-lanka',
@@ -1245,6 +1275,12 @@ const CorporateGiftingSriLankaRoute =
     path: '/corporate-gifting-sri-lanka',
     getParentRoute: () => rootRouteImport,
   } as any)
+const CorporatePhotographySriLankaRoute =
+  CorporatePhotographySriLankaRouteImport.update({
+    id: '/corporate-photography-sri-lanka',
+    path: '/corporate-photography-sri-lanka',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const CorporateStationeryPrintingSriLankaRoute =
   CorporateStationeryPrintingSriLankaRouteImport.update({
     id: '/corporate-stationery-printing-sri-lanka',
@@ -1338,6 +1374,12 @@ const DjHireSriLankaRoute = DjHireSriLankaRouteImport.update({
   path: '/dj-hire-sri-lanka',
   getParentRoute: () => rootRouteImport,
 } as any)
+const DronePhotographySriLankaRoute =
+  DronePhotographySriLankaRouteImport.update({
+    id: '/drone-photography-sri-lanka',
+    path: '/drone-photography-sri-lanka',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const DroneRentalSriLankaRoute = DroneRentalSriLankaRouteImport.update({
   id: '/drone-rental-sri-lanka',
   path: '/drone-rental-sri-lanka',
@@ -1664,6 +1706,12 @@ const FacebookMarketingSriLankaRoute =
     path: '/facebook-marketing-sri-lanka',
     getParentRoute: () => rootRouteImport,
   } as any)
+const FashionPhotographySriLankaRoute =
+  FashionPhotographySriLankaRouteImport.update({
+    id: '/fashion-photography-sri-lanka',
+    path: '/fashion-photography-sri-lanka',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const FeatherFlagSriLankaRoute = FeatherFlagSriLankaRouteImport.update({
   id: '/feather-flag-sri-lanka',
   path: '/feather-flag-sri-lanka',
@@ -1724,6 +1772,11 @@ const FogMachineRentalSriLankaRoute =
     path: '/fog-machine-rental-sri-lanka',
     getParentRoute: () => rootRouteImport,
   } as any)
+const FoodPhotographySriLankaRoute = FoodPhotographySriLankaRouteImport.update({
+  id: '/food-photography-sri-lanka',
+  path: '/food-photography-sri-lanka',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ForexBoardPrintingSriLankaRoute =
   ForexBoardPrintingSriLankaRouteImport.update({
     id: '/forex-board-printing-sri-lanka',
@@ -1821,6 +1874,12 @@ const HoodiePrintingSriLankaRoute = HoodiePrintingSriLankaRouteImport.update({
   path: '/hoodie-printing-sri-lanka',
   getParentRoute: () => rootRouteImport,
 } as any)
+const HotelPhotographySriLankaRoute =
+  HotelPhotographySriLankaRouteImport.update({
+    id: '/hotel-photography-sri-lanka',
+    path: '/hotel-photography-sri-lanka',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const HybridEventSriLankaRoute = HybridEventSriLankaRouteImport.update({
   id: '/hybrid-event-sri-lanka',
   path: '/hybrid-event-sri-lanka',
@@ -2272,6 +2331,16 @@ const PhotoBoothRentalSriLankaRoute =
     path: '/photo-booth-rental-sri-lanka',
     getParentRoute: () => rootRouteImport,
   } as any)
+const PhotoStudiosColomboRoute = PhotoStudiosColomboRouteImport.update({
+  id: '/photo-studios-colombo',
+  path: '/photo-studios-colombo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PhotographersSriLankaRoute = PhotographersSriLankaRouteImport.update({
+  id: '/photographers-sri-lanka',
+  path: '/photographers-sri-lanka',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PhotographySriLankaRoute = PhotographySriLankaRouteImport.update({
   id: '/photography-sri-lanka',
   path: '/photography-sri-lanka',
@@ -2349,6 +2418,11 @@ const PrSriLankaRoute = PrSriLankaRouteImport.update({
   path: '/pr-sri-lanka',
   getParentRoute: () => rootRouteImport,
 } as any)
+const PreShootSriLankaRoute = PreShootSriLankaRouteImport.update({
+  id: '/pre-shoot-sri-lanka',
+  path: '/pre-shoot-sri-lanka',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const PresentationFolderPrintingSriLankaRoute =
   PresentationFolderPrintingSriLankaRouteImport.update({
     id: '/presentation-folder-printing-sri-lanka',
@@ -2376,6 +2450,12 @@ const ProductLaunchSriLankaRoute = ProductLaunchSriLankaRouteImport.update({
   path: '/product-launch-sri-lanka',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProductPhotographySriLankaRoute =
+  ProductPhotographySriLankaRouteImport.update({
+    id: '/product-photography-sri-lanka',
+    path: '/product-photography-sri-lanka',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ProgrammaticAdvertisingSriLankaRoute =
   ProgrammaticAdvertisingSriLankaRouteImport.update({
     id: '/programmatic-advertising-sri-lanka',
@@ -2816,6 +2896,11 @@ const VideoProductionSriLankaRoute = VideoProductionSriLankaRouteImport.update({
   path: '/video-production-sri-lanka',
   getParentRoute: () => rootRouteImport,
 } as any)
+const VideographySriLankaRoute = VideographySriLankaRouteImport.update({
+  id: '/videography-sri-lanka',
+  path: '/videography-sri-lanka',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const VinylPrintingSriLankaRoute = VinylPrintingSriLankaRouteImport.update({
   id: '/vinyl-printing-sri-lanka',
   path: '/vinyl-printing-sri-lanka',
@@ -2892,6 +2977,12 @@ const WeddingDecorSriLankaRoute = WeddingDecorSriLankaRouteImport.update({
   path: '/wedding-decor-sri-lanka',
   getParentRoute: () => rootRouteImport,
 } as any)
+const WeddingPhotographySriLankaRoute =
+  WeddingPhotographySriLankaRouteImport.update({
+    id: '/wedding-photography-sri-lanka',
+    path: '/wedding-photography-sri-lanka',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const WeddingPlannersColomboRoute = WeddingPlannersColomboRouteImport.update({
   id: '/wedding-planners-colombo',
   path: '/wedding-planners-colombo',
@@ -3883,6 +3974,7 @@ export interface FileRoutesByFullPath {
   '/awards-ceremony-sri-lanka': typeof AwardsCeremonySriLankaRoute
   '/awards-trophies-sri-lanka': typeof AwardsTrophiesSriLankaRoute
   '/b2b-email-marketing-sri-lanka': typeof B2bEmailMarketingSriLankaRoute
+  '/baby-photography-sri-lanka': typeof BabyPhotographySriLankaRoute
   '/backdrop-design-sri-lanka': typeof BackdropDesignSriLankaRoute
   '/backdrop-printing-sri-lanka': typeof BackdropPrintingSriLankaRoute
   '/backlink-services-sri-lanka': typeof BacklinkServicesSriLankaRoute
@@ -3893,6 +3985,7 @@ export interface FileRoutesByFullPath {
   '/billboard-advertising-cost-sri-lanka': typeof BillboardAdvertisingCostSriLankaRoute
   '/billboard-advertising-sri-lanka': typeof BillboardAdvertisingSriLankaRoute
   '/billboard-printing-sri-lanka': typeof BillboardPrintingSriLankaRoute
+  '/birthday-photography-sri-lanka': typeof BirthdayPhotographySriLankaRoute
   '/book-cover-design-sri-lanka': typeof BookCoverDesignSriLankaRoute
   '/booklet-printing-sri-lanka': typeof BookletPrintingSriLankaRoute
   '/booth-branding-sri-lanka': typeof BoothBrandingSriLankaRoute
@@ -3914,6 +4007,7 @@ export interface FileRoutesByFullPath {
   '/business-card-design-sri-lanka': typeof BusinessCardDesignSriLankaRoute
   '/business-card-printing-sri-lanka': typeof BusinessCardPrintingSriLankaRoute
   '/calendar-printing-sri-lanka': typeof CalendarPrintingSriLankaRoute
+  '/camera-rental-sri-lanka': typeof CameraRentalSriLankaRoute
   '/canvas-printing-sri-lanka': typeof CanvasPrintingSriLankaRoute
   '/cap-printing-sri-lanka': typeof CapPrintingSriLankaRoute
   '/car-wrap-printing-sri-lanka': typeof CarWrapPrintingSriLankaRoute
@@ -3947,6 +4041,7 @@ export interface FileRoutesByFullPath {
   '/corporate-family-day-sri-lanka': typeof CorporateFamilyDaySriLankaRoute
   '/corporate-gift-hampers-sri-lanka': typeof CorporateGiftHampersSriLankaRoute
   '/corporate-gifting-sri-lanka': typeof CorporateGiftingSriLankaRoute
+  '/corporate-photography-sri-lanka': typeof CorporatePhotographySriLankaRoute
   '/corporate-stationery-printing-sri-lanka': typeof CorporateStationeryPrintingSriLankaRoute
   '/corporate-video-sri-lanka': typeof CorporateVideoSriLankaRoute
   '/creative-agency-sri-lanka': typeof CreativeAgencySriLankaRoute
@@ -3964,6 +4059,7 @@ export interface FileRoutesByFullPath {
   '/display-advertising-sri-lanka': typeof DisplayAdvertisingSriLankaRoute
   '/display-banner-printing-sri-lanka': typeof DisplayBannerPrintingSriLankaRoute
   '/dj-hire-sri-lanka': typeof DjHireSriLankaRoute
+  '/drone-photography-sri-lanka': typeof DronePhotographySriLankaRoute
   '/drone-rental-sri-lanka': typeof DroneRentalSriLankaRoute
   '/drone-videography-sri-lanka': typeof DroneVideographySriLankaRoute
   '/dtf-printing-sri-lanka': typeof DtfPrintingSriLankaRoute
@@ -4023,6 +4119,7 @@ export interface FileRoutesByFullPath {
   '/facebook-ads-cost-sri-lanka': typeof FacebookAdsCostSriLankaRoute
   '/facebook-ads-sri-lanka': typeof FacebookAdsSriLankaRoute
   '/facebook-marketing-sri-lanka': typeof FacebookMarketingSriLankaRoute
+  '/fashion-photography-sri-lanka': typeof FashionPhotographySriLankaRoute
   '/feather-flag-sri-lanka': typeof FeatherFlagSriLankaRoute
   '/field-marketing-sri-lanka': typeof FieldMarketingSriLankaRoute
   '/flag-printing-sri-lanka': typeof FlagPrintingSriLankaRoute
@@ -4034,6 +4131,7 @@ export interface FileRoutesByFullPath {
   '/flyer-printing-sri-lanka': typeof FlyerPrintingSriLankaRoute
   '/foam-board-printing-sri-lanka': typeof FoamBoardPrintingSriLankaRoute
   '/fog-machine-rental-sri-lanka': typeof FogMachineRentalSriLankaRoute
+  '/food-photography-sri-lanka': typeof FoodPhotographySriLankaRoute
   '/forex-board-printing-sri-lanka': typeof ForexBoardPrintingSriLankaRoute
   '/free-marketing-guidance': typeof FreeMarketingGuidanceRoute
   '/frosted-glass-printing-sri-lanka': typeof FrostedGlassPrintingSriLankaRoute
@@ -4052,6 +4150,7 @@ export interface FileRoutesByFullPath {
   '/hoarding-advertising-sri-lanka': typeof HoardingAdvertisingSriLankaRoute
   '/hoarding-printing-sri-lanka': typeof HoardingPrintingSriLankaRoute
   '/hoodie-printing-sri-lanka': typeof HoodiePrintingSriLankaRoute
+  '/hotel-photography-sri-lanka': typeof HotelPhotographySriLankaRoute
   '/hybrid-event-sri-lanka': typeof HybridEventSriLankaRoute
   '/ice-sculpture-sri-lanka': typeof IceSculptureSriLankaRoute
   '/icon-design-sri-lanka': typeof IconDesignSriLankaRoute
@@ -4135,6 +4234,8 @@ export interface FileRoutesByFullPath {
   '/pen-printing-sri-lanka': typeof PenPrintingSriLankaRoute
   '/performance-marketing-sri-lanka': typeof PerformanceMarketingSriLankaRoute
   '/photo-booth-rental-sri-lanka': typeof PhotoBoothRentalSriLankaRoute
+  '/photo-studios-colombo': typeof PhotoStudiosColomboRoute
+  '/photographers-sri-lanka': typeof PhotographersSriLankaRoute
   '/photography-sri-lanka': typeof PhotographySriLankaRoute
   '/plan-printing-sri-lanka': typeof PlanPrintingSriLankaRoute
   '/plaque-printing-sri-lanka': typeof PlaquePrintingSriLankaRoute
@@ -4149,11 +4250,13 @@ export interface FileRoutesByFullPath {
   '/ppc-sri-lanka': typeof PpcSriLankaRoute
   '/pr-communications-sri-lanka': typeof PrCommunicationsSriLankaRoute
   '/pr-sri-lanka': typeof PrSriLankaRoute
+  '/pre-shoot-sri-lanka': typeof PreShootSriLankaRoute
   '/presentation-folder-printing-sri-lanka': typeof PresentationFolderPrintingSriLankaRoute
   '/press-conference-sri-lanka': typeof PressConferenceSriLankaRoute
   '/printing-services-sri-lanka': typeof PrintingServicesSriLankaRoute
   '/printing-shop-colombo': typeof PrintingShopColomboRoute
   '/product-launch-sri-lanka': typeof ProductLaunchSriLankaRoute
+  '/product-photography-sri-lanka': typeof ProductPhotographySriLankaRoute
   '/programmatic-advertising-sri-lanka': typeof ProgrammaticAdvertisingSriLankaRoute
   '/projector-rental-sri-lanka': typeof ProjectorRentalSriLankaRoute
   '/promotional-items-sri-lanka': typeof PromotionalItemsSriLankaRoute
@@ -4235,6 +4338,7 @@ export interface FileRoutesByFullPath {
   '/venue-finding-sri-lanka': typeof VenueFindingSriLankaRoute
   '/video-production-cost-sri-lanka': typeof VideoProductionCostSriLankaRoute
   '/video-production-sri-lanka': typeof VideoProductionSriLankaRoute
+  '/videography-sri-lanka': typeof VideographySriLankaRoute
   '/vinyl-printing-sri-lanka': typeof VinylPrintingSriLankaRoute
   '/virtual-event-sri-lanka': typeof VirtualEventSriLankaRoute
   '/voice-over-sri-lanka': typeof VoiceOverSriLankaRoute
@@ -4249,6 +4353,7 @@ export interface FileRoutesByFullPath {
   '/website-maintenance-sri-lanka': typeof WebsiteMaintenanceSriLankaRoute
   '/wedding-catering-sri-lanka': typeof WeddingCateringSriLankaRoute
   '/wedding-decor-sri-lanka': typeof WeddingDecorSriLankaRoute
+  '/wedding-photography-sri-lanka': typeof WeddingPhotographySriLankaRoute
   '/wedding-planners-colombo': typeof WeddingPlannersColomboRoute
   '/wedding-planners-sri-lanka': typeof WeddingPlannersSriLankaRoute
   '/whatsapp-marketing-sri-lanka': typeof WhatsappMarketingSriLankaRoute
@@ -4465,6 +4570,7 @@ export interface FileRoutesByTo {
   '/awards-ceremony-sri-lanka': typeof AwardsCeremonySriLankaRoute
   '/awards-trophies-sri-lanka': typeof AwardsTrophiesSriLankaRoute
   '/b2b-email-marketing-sri-lanka': typeof B2bEmailMarketingSriLankaRoute
+  '/baby-photography-sri-lanka': typeof BabyPhotographySriLankaRoute
   '/backdrop-design-sri-lanka': typeof BackdropDesignSriLankaRoute
   '/backdrop-printing-sri-lanka': typeof BackdropPrintingSriLankaRoute
   '/backlink-services-sri-lanka': typeof BacklinkServicesSriLankaRoute
@@ -4475,6 +4581,7 @@ export interface FileRoutesByTo {
   '/billboard-advertising-cost-sri-lanka': typeof BillboardAdvertisingCostSriLankaRoute
   '/billboard-advertising-sri-lanka': typeof BillboardAdvertisingSriLankaRoute
   '/billboard-printing-sri-lanka': typeof BillboardPrintingSriLankaRoute
+  '/birthday-photography-sri-lanka': typeof BirthdayPhotographySriLankaRoute
   '/book-cover-design-sri-lanka': typeof BookCoverDesignSriLankaRoute
   '/booklet-printing-sri-lanka': typeof BookletPrintingSriLankaRoute
   '/booth-branding-sri-lanka': typeof BoothBrandingSriLankaRoute
@@ -4496,6 +4603,7 @@ export interface FileRoutesByTo {
   '/business-card-design-sri-lanka': typeof BusinessCardDesignSriLankaRoute
   '/business-card-printing-sri-lanka': typeof BusinessCardPrintingSriLankaRoute
   '/calendar-printing-sri-lanka': typeof CalendarPrintingSriLankaRoute
+  '/camera-rental-sri-lanka': typeof CameraRentalSriLankaRoute
   '/canvas-printing-sri-lanka': typeof CanvasPrintingSriLankaRoute
   '/cap-printing-sri-lanka': typeof CapPrintingSriLankaRoute
   '/car-wrap-printing-sri-lanka': typeof CarWrapPrintingSriLankaRoute
@@ -4529,6 +4637,7 @@ export interface FileRoutesByTo {
   '/corporate-family-day-sri-lanka': typeof CorporateFamilyDaySriLankaRoute
   '/corporate-gift-hampers-sri-lanka': typeof CorporateGiftHampersSriLankaRoute
   '/corporate-gifting-sri-lanka': typeof CorporateGiftingSriLankaRoute
+  '/corporate-photography-sri-lanka': typeof CorporatePhotographySriLankaRoute
   '/corporate-stationery-printing-sri-lanka': typeof CorporateStationeryPrintingSriLankaRoute
   '/corporate-video-sri-lanka': typeof CorporateVideoSriLankaRoute
   '/creative-agency-sri-lanka': typeof CreativeAgencySriLankaRoute
@@ -4546,6 +4655,7 @@ export interface FileRoutesByTo {
   '/display-advertising-sri-lanka': typeof DisplayAdvertisingSriLankaRoute
   '/display-banner-printing-sri-lanka': typeof DisplayBannerPrintingSriLankaRoute
   '/dj-hire-sri-lanka': typeof DjHireSriLankaRoute
+  '/drone-photography-sri-lanka': typeof DronePhotographySriLankaRoute
   '/drone-rental-sri-lanka': typeof DroneRentalSriLankaRoute
   '/drone-videography-sri-lanka': typeof DroneVideographySriLankaRoute
   '/dtf-printing-sri-lanka': typeof DtfPrintingSriLankaRoute
@@ -4605,6 +4715,7 @@ export interface FileRoutesByTo {
   '/facebook-ads-cost-sri-lanka': typeof FacebookAdsCostSriLankaRoute
   '/facebook-ads-sri-lanka': typeof FacebookAdsSriLankaRoute
   '/facebook-marketing-sri-lanka': typeof FacebookMarketingSriLankaRoute
+  '/fashion-photography-sri-lanka': typeof FashionPhotographySriLankaRoute
   '/feather-flag-sri-lanka': typeof FeatherFlagSriLankaRoute
   '/field-marketing-sri-lanka': typeof FieldMarketingSriLankaRoute
   '/flag-printing-sri-lanka': typeof FlagPrintingSriLankaRoute
@@ -4616,6 +4727,7 @@ export interface FileRoutesByTo {
   '/flyer-printing-sri-lanka': typeof FlyerPrintingSriLankaRoute
   '/foam-board-printing-sri-lanka': typeof FoamBoardPrintingSriLankaRoute
   '/fog-machine-rental-sri-lanka': typeof FogMachineRentalSriLankaRoute
+  '/food-photography-sri-lanka': typeof FoodPhotographySriLankaRoute
   '/forex-board-printing-sri-lanka': typeof ForexBoardPrintingSriLankaRoute
   '/free-marketing-guidance': typeof FreeMarketingGuidanceRoute
   '/frosted-glass-printing-sri-lanka': typeof FrostedGlassPrintingSriLankaRoute
@@ -4634,6 +4746,7 @@ export interface FileRoutesByTo {
   '/hoarding-advertising-sri-lanka': typeof HoardingAdvertisingSriLankaRoute
   '/hoarding-printing-sri-lanka': typeof HoardingPrintingSriLankaRoute
   '/hoodie-printing-sri-lanka': typeof HoodiePrintingSriLankaRoute
+  '/hotel-photography-sri-lanka': typeof HotelPhotographySriLankaRoute
   '/hybrid-event-sri-lanka': typeof HybridEventSriLankaRoute
   '/ice-sculpture-sri-lanka': typeof IceSculptureSriLankaRoute
   '/icon-design-sri-lanka': typeof IconDesignSriLankaRoute
@@ -4717,6 +4830,8 @@ export interface FileRoutesByTo {
   '/pen-printing-sri-lanka': typeof PenPrintingSriLankaRoute
   '/performance-marketing-sri-lanka': typeof PerformanceMarketingSriLankaRoute
   '/photo-booth-rental-sri-lanka': typeof PhotoBoothRentalSriLankaRoute
+  '/photo-studios-colombo': typeof PhotoStudiosColomboRoute
+  '/photographers-sri-lanka': typeof PhotographersSriLankaRoute
   '/photography-sri-lanka': typeof PhotographySriLankaRoute
   '/plan-printing-sri-lanka': typeof PlanPrintingSriLankaRoute
   '/plaque-printing-sri-lanka': typeof PlaquePrintingSriLankaRoute
@@ -4731,11 +4846,13 @@ export interface FileRoutesByTo {
   '/ppc-sri-lanka': typeof PpcSriLankaRoute
   '/pr-communications-sri-lanka': typeof PrCommunicationsSriLankaRoute
   '/pr-sri-lanka': typeof PrSriLankaRoute
+  '/pre-shoot-sri-lanka': typeof PreShootSriLankaRoute
   '/presentation-folder-printing-sri-lanka': typeof PresentationFolderPrintingSriLankaRoute
   '/press-conference-sri-lanka': typeof PressConferenceSriLankaRoute
   '/printing-services-sri-lanka': typeof PrintingServicesSriLankaRoute
   '/printing-shop-colombo': typeof PrintingShopColomboRoute
   '/product-launch-sri-lanka': typeof ProductLaunchSriLankaRoute
+  '/product-photography-sri-lanka': typeof ProductPhotographySriLankaRoute
   '/programmatic-advertising-sri-lanka': typeof ProgrammaticAdvertisingSriLankaRoute
   '/projector-rental-sri-lanka': typeof ProjectorRentalSriLankaRoute
   '/promotional-items-sri-lanka': typeof PromotionalItemsSriLankaRoute
@@ -4817,6 +4934,7 @@ export interface FileRoutesByTo {
   '/venue-finding-sri-lanka': typeof VenueFindingSriLankaRoute
   '/video-production-cost-sri-lanka': typeof VideoProductionCostSriLankaRoute
   '/video-production-sri-lanka': typeof VideoProductionSriLankaRoute
+  '/videography-sri-lanka': typeof VideographySriLankaRoute
   '/vinyl-printing-sri-lanka': typeof VinylPrintingSriLankaRoute
   '/virtual-event-sri-lanka': typeof VirtualEventSriLankaRoute
   '/voice-over-sri-lanka': typeof VoiceOverSriLankaRoute
@@ -4831,6 +4949,7 @@ export interface FileRoutesByTo {
   '/website-maintenance-sri-lanka': typeof WebsiteMaintenanceSriLankaRoute
   '/wedding-catering-sri-lanka': typeof WeddingCateringSriLankaRoute
   '/wedding-decor-sri-lanka': typeof WeddingDecorSriLankaRoute
+  '/wedding-photography-sri-lanka': typeof WeddingPhotographySriLankaRoute
   '/wedding-planners-colombo': typeof WeddingPlannersColomboRoute
   '/wedding-planners-sri-lanka': typeof WeddingPlannersSriLankaRoute
   '/whatsapp-marketing-sri-lanka': typeof WhatsappMarketingSriLankaRoute
@@ -5048,6 +5167,7 @@ export interface FileRoutesById {
   '/awards-ceremony-sri-lanka': typeof AwardsCeremonySriLankaRoute
   '/awards-trophies-sri-lanka': typeof AwardsTrophiesSriLankaRoute
   '/b2b-email-marketing-sri-lanka': typeof B2bEmailMarketingSriLankaRoute
+  '/baby-photography-sri-lanka': typeof BabyPhotographySriLankaRoute
   '/backdrop-design-sri-lanka': typeof BackdropDesignSriLankaRoute
   '/backdrop-printing-sri-lanka': typeof BackdropPrintingSriLankaRoute
   '/backlink-services-sri-lanka': typeof BacklinkServicesSriLankaRoute
@@ -5058,6 +5178,7 @@ export interface FileRoutesById {
   '/billboard-advertising-cost-sri-lanka': typeof BillboardAdvertisingCostSriLankaRoute
   '/billboard-advertising-sri-lanka': typeof BillboardAdvertisingSriLankaRoute
   '/billboard-printing-sri-lanka': typeof BillboardPrintingSriLankaRoute
+  '/birthday-photography-sri-lanka': typeof BirthdayPhotographySriLankaRoute
   '/book-cover-design-sri-lanka': typeof BookCoverDesignSriLankaRoute
   '/booklet-printing-sri-lanka': typeof BookletPrintingSriLankaRoute
   '/booth-branding-sri-lanka': typeof BoothBrandingSriLankaRoute
@@ -5079,6 +5200,7 @@ export interface FileRoutesById {
   '/business-card-design-sri-lanka': typeof BusinessCardDesignSriLankaRoute
   '/business-card-printing-sri-lanka': typeof BusinessCardPrintingSriLankaRoute
   '/calendar-printing-sri-lanka': typeof CalendarPrintingSriLankaRoute
+  '/camera-rental-sri-lanka': typeof CameraRentalSriLankaRoute
   '/canvas-printing-sri-lanka': typeof CanvasPrintingSriLankaRoute
   '/cap-printing-sri-lanka': typeof CapPrintingSriLankaRoute
   '/car-wrap-printing-sri-lanka': typeof CarWrapPrintingSriLankaRoute
@@ -5112,6 +5234,7 @@ export interface FileRoutesById {
   '/corporate-family-day-sri-lanka': typeof CorporateFamilyDaySriLankaRoute
   '/corporate-gift-hampers-sri-lanka': typeof CorporateGiftHampersSriLankaRoute
   '/corporate-gifting-sri-lanka': typeof CorporateGiftingSriLankaRoute
+  '/corporate-photography-sri-lanka': typeof CorporatePhotographySriLankaRoute
   '/corporate-stationery-printing-sri-lanka': typeof CorporateStationeryPrintingSriLankaRoute
   '/corporate-video-sri-lanka': typeof CorporateVideoSriLankaRoute
   '/creative-agency-sri-lanka': typeof CreativeAgencySriLankaRoute
@@ -5129,6 +5252,7 @@ export interface FileRoutesById {
   '/display-advertising-sri-lanka': typeof DisplayAdvertisingSriLankaRoute
   '/display-banner-printing-sri-lanka': typeof DisplayBannerPrintingSriLankaRoute
   '/dj-hire-sri-lanka': typeof DjHireSriLankaRoute
+  '/drone-photography-sri-lanka': typeof DronePhotographySriLankaRoute
   '/drone-rental-sri-lanka': typeof DroneRentalSriLankaRoute
   '/drone-videography-sri-lanka': typeof DroneVideographySriLankaRoute
   '/dtf-printing-sri-lanka': typeof DtfPrintingSriLankaRoute
@@ -5188,6 +5312,7 @@ export interface FileRoutesById {
   '/facebook-ads-cost-sri-lanka': typeof FacebookAdsCostSriLankaRoute
   '/facebook-ads-sri-lanka': typeof FacebookAdsSriLankaRoute
   '/facebook-marketing-sri-lanka': typeof FacebookMarketingSriLankaRoute
+  '/fashion-photography-sri-lanka': typeof FashionPhotographySriLankaRoute
   '/feather-flag-sri-lanka': typeof FeatherFlagSriLankaRoute
   '/field-marketing-sri-lanka': typeof FieldMarketingSriLankaRoute
   '/flag-printing-sri-lanka': typeof FlagPrintingSriLankaRoute
@@ -5199,6 +5324,7 @@ export interface FileRoutesById {
   '/flyer-printing-sri-lanka': typeof FlyerPrintingSriLankaRoute
   '/foam-board-printing-sri-lanka': typeof FoamBoardPrintingSriLankaRoute
   '/fog-machine-rental-sri-lanka': typeof FogMachineRentalSriLankaRoute
+  '/food-photography-sri-lanka': typeof FoodPhotographySriLankaRoute
   '/forex-board-printing-sri-lanka': typeof ForexBoardPrintingSriLankaRoute
   '/free-marketing-guidance': typeof FreeMarketingGuidanceRoute
   '/frosted-glass-printing-sri-lanka': typeof FrostedGlassPrintingSriLankaRoute
@@ -5217,6 +5343,7 @@ export interface FileRoutesById {
   '/hoarding-advertising-sri-lanka': typeof HoardingAdvertisingSriLankaRoute
   '/hoarding-printing-sri-lanka': typeof HoardingPrintingSriLankaRoute
   '/hoodie-printing-sri-lanka': typeof HoodiePrintingSriLankaRoute
+  '/hotel-photography-sri-lanka': typeof HotelPhotographySriLankaRoute
   '/hybrid-event-sri-lanka': typeof HybridEventSriLankaRoute
   '/ice-sculpture-sri-lanka': typeof IceSculptureSriLankaRoute
   '/icon-design-sri-lanka': typeof IconDesignSriLankaRoute
@@ -5300,6 +5427,8 @@ export interface FileRoutesById {
   '/pen-printing-sri-lanka': typeof PenPrintingSriLankaRoute
   '/performance-marketing-sri-lanka': typeof PerformanceMarketingSriLankaRoute
   '/photo-booth-rental-sri-lanka': typeof PhotoBoothRentalSriLankaRoute
+  '/photo-studios-colombo': typeof PhotoStudiosColomboRoute
+  '/photographers-sri-lanka': typeof PhotographersSriLankaRoute
   '/photography-sri-lanka': typeof PhotographySriLankaRoute
   '/plan-printing-sri-lanka': typeof PlanPrintingSriLankaRoute
   '/plaque-printing-sri-lanka': typeof PlaquePrintingSriLankaRoute
@@ -5314,11 +5443,13 @@ export interface FileRoutesById {
   '/ppc-sri-lanka': typeof PpcSriLankaRoute
   '/pr-communications-sri-lanka': typeof PrCommunicationsSriLankaRoute
   '/pr-sri-lanka': typeof PrSriLankaRoute
+  '/pre-shoot-sri-lanka': typeof PreShootSriLankaRoute
   '/presentation-folder-printing-sri-lanka': typeof PresentationFolderPrintingSriLankaRoute
   '/press-conference-sri-lanka': typeof PressConferenceSriLankaRoute
   '/printing-services-sri-lanka': typeof PrintingServicesSriLankaRoute
   '/printing-shop-colombo': typeof PrintingShopColomboRoute
   '/product-launch-sri-lanka': typeof ProductLaunchSriLankaRoute
+  '/product-photography-sri-lanka': typeof ProductPhotographySriLankaRoute
   '/programmatic-advertising-sri-lanka': typeof ProgrammaticAdvertisingSriLankaRoute
   '/projector-rental-sri-lanka': typeof ProjectorRentalSriLankaRoute
   '/promotional-items-sri-lanka': typeof PromotionalItemsSriLankaRoute
@@ -5400,6 +5531,7 @@ export interface FileRoutesById {
   '/venue-finding-sri-lanka': typeof VenueFindingSriLankaRoute
   '/video-production-cost-sri-lanka': typeof VideoProductionCostSriLankaRoute
   '/video-production-sri-lanka': typeof VideoProductionSriLankaRoute
+  '/videography-sri-lanka': typeof VideographySriLankaRoute
   '/vinyl-printing-sri-lanka': typeof VinylPrintingSriLankaRoute
   '/virtual-event-sri-lanka': typeof VirtualEventSriLankaRoute
   '/voice-over-sri-lanka': typeof VoiceOverSriLankaRoute
@@ -5414,6 +5546,7 @@ export interface FileRoutesById {
   '/website-maintenance-sri-lanka': typeof WebsiteMaintenanceSriLankaRoute
   '/wedding-catering-sri-lanka': typeof WeddingCateringSriLankaRoute
   '/wedding-decor-sri-lanka': typeof WeddingDecorSriLankaRoute
+  '/wedding-photography-sri-lanka': typeof WeddingPhotographySriLankaRoute
   '/wedding-planners-colombo': typeof WeddingPlannersColomboRoute
   '/wedding-planners-sri-lanka': typeof WeddingPlannersSriLankaRoute
   '/whatsapp-marketing-sri-lanka': typeof WhatsappMarketingSriLankaRoute
@@ -5632,6 +5765,7 @@ export interface FileRouteTypes {
     | '/awards-ceremony-sri-lanka'
     | '/awards-trophies-sri-lanka'
     | '/b2b-email-marketing-sri-lanka'
+    | '/baby-photography-sri-lanka'
     | '/backdrop-design-sri-lanka'
     | '/backdrop-printing-sri-lanka'
     | '/backlink-services-sri-lanka'
@@ -5642,6 +5776,7 @@ export interface FileRouteTypes {
     | '/billboard-advertising-cost-sri-lanka'
     | '/billboard-advertising-sri-lanka'
     | '/billboard-printing-sri-lanka'
+    | '/birthday-photography-sri-lanka'
     | '/book-cover-design-sri-lanka'
     | '/booklet-printing-sri-lanka'
     | '/booth-branding-sri-lanka'
@@ -5663,6 +5798,7 @@ export interface FileRouteTypes {
     | '/business-card-design-sri-lanka'
     | '/business-card-printing-sri-lanka'
     | '/calendar-printing-sri-lanka'
+    | '/camera-rental-sri-lanka'
     | '/canvas-printing-sri-lanka'
     | '/cap-printing-sri-lanka'
     | '/car-wrap-printing-sri-lanka'
@@ -5696,6 +5832,7 @@ export interface FileRouteTypes {
     | '/corporate-family-day-sri-lanka'
     | '/corporate-gift-hampers-sri-lanka'
     | '/corporate-gifting-sri-lanka'
+    | '/corporate-photography-sri-lanka'
     | '/corporate-stationery-printing-sri-lanka'
     | '/corporate-video-sri-lanka'
     | '/creative-agency-sri-lanka'
@@ -5713,6 +5850,7 @@ export interface FileRouteTypes {
     | '/display-advertising-sri-lanka'
     | '/display-banner-printing-sri-lanka'
     | '/dj-hire-sri-lanka'
+    | '/drone-photography-sri-lanka'
     | '/drone-rental-sri-lanka'
     | '/drone-videography-sri-lanka'
     | '/dtf-printing-sri-lanka'
@@ -5772,6 +5910,7 @@ export interface FileRouteTypes {
     | '/facebook-ads-cost-sri-lanka'
     | '/facebook-ads-sri-lanka'
     | '/facebook-marketing-sri-lanka'
+    | '/fashion-photography-sri-lanka'
     | '/feather-flag-sri-lanka'
     | '/field-marketing-sri-lanka'
     | '/flag-printing-sri-lanka'
@@ -5783,6 +5922,7 @@ export interface FileRouteTypes {
     | '/flyer-printing-sri-lanka'
     | '/foam-board-printing-sri-lanka'
     | '/fog-machine-rental-sri-lanka'
+    | '/food-photography-sri-lanka'
     | '/forex-board-printing-sri-lanka'
     | '/free-marketing-guidance'
     | '/frosted-glass-printing-sri-lanka'
@@ -5801,6 +5941,7 @@ export interface FileRouteTypes {
     | '/hoarding-advertising-sri-lanka'
     | '/hoarding-printing-sri-lanka'
     | '/hoodie-printing-sri-lanka'
+    | '/hotel-photography-sri-lanka'
     | '/hybrid-event-sri-lanka'
     | '/ice-sculpture-sri-lanka'
     | '/icon-design-sri-lanka'
@@ -5884,6 +6025,8 @@ export interface FileRouteTypes {
     | '/pen-printing-sri-lanka'
     | '/performance-marketing-sri-lanka'
     | '/photo-booth-rental-sri-lanka'
+    | '/photo-studios-colombo'
+    | '/photographers-sri-lanka'
     | '/photography-sri-lanka'
     | '/plan-printing-sri-lanka'
     | '/plaque-printing-sri-lanka'
@@ -5898,11 +6041,13 @@ export interface FileRouteTypes {
     | '/ppc-sri-lanka'
     | '/pr-communications-sri-lanka'
     | '/pr-sri-lanka'
+    | '/pre-shoot-sri-lanka'
     | '/presentation-folder-printing-sri-lanka'
     | '/press-conference-sri-lanka'
     | '/printing-services-sri-lanka'
     | '/printing-shop-colombo'
     | '/product-launch-sri-lanka'
+    | '/product-photography-sri-lanka'
     | '/programmatic-advertising-sri-lanka'
     | '/projector-rental-sri-lanka'
     | '/promotional-items-sri-lanka'
@@ -5984,6 +6129,7 @@ export interface FileRouteTypes {
     | '/venue-finding-sri-lanka'
     | '/video-production-cost-sri-lanka'
     | '/video-production-sri-lanka'
+    | '/videography-sri-lanka'
     | '/vinyl-printing-sri-lanka'
     | '/virtual-event-sri-lanka'
     | '/voice-over-sri-lanka'
@@ -5998,6 +6144,7 @@ export interface FileRouteTypes {
     | '/website-maintenance-sri-lanka'
     | '/wedding-catering-sri-lanka'
     | '/wedding-decor-sri-lanka'
+    | '/wedding-photography-sri-lanka'
     | '/wedding-planners-colombo'
     | '/wedding-planners-sri-lanka'
     | '/whatsapp-marketing-sri-lanka'
@@ -6214,6 +6361,7 @@ export interface FileRouteTypes {
     | '/awards-ceremony-sri-lanka'
     | '/awards-trophies-sri-lanka'
     | '/b2b-email-marketing-sri-lanka'
+    | '/baby-photography-sri-lanka'
     | '/backdrop-design-sri-lanka'
     | '/backdrop-printing-sri-lanka'
     | '/backlink-services-sri-lanka'
@@ -6224,6 +6372,7 @@ export interface FileRouteTypes {
     | '/billboard-advertising-cost-sri-lanka'
     | '/billboard-advertising-sri-lanka'
     | '/billboard-printing-sri-lanka'
+    | '/birthday-photography-sri-lanka'
     | '/book-cover-design-sri-lanka'
     | '/booklet-printing-sri-lanka'
     | '/booth-branding-sri-lanka'
@@ -6245,6 +6394,7 @@ export interface FileRouteTypes {
     | '/business-card-design-sri-lanka'
     | '/business-card-printing-sri-lanka'
     | '/calendar-printing-sri-lanka'
+    | '/camera-rental-sri-lanka'
     | '/canvas-printing-sri-lanka'
     | '/cap-printing-sri-lanka'
     | '/car-wrap-printing-sri-lanka'
@@ -6278,6 +6428,7 @@ export interface FileRouteTypes {
     | '/corporate-family-day-sri-lanka'
     | '/corporate-gift-hampers-sri-lanka'
     | '/corporate-gifting-sri-lanka'
+    | '/corporate-photography-sri-lanka'
     | '/corporate-stationery-printing-sri-lanka'
     | '/corporate-video-sri-lanka'
     | '/creative-agency-sri-lanka'
@@ -6295,6 +6446,7 @@ export interface FileRouteTypes {
     | '/display-advertising-sri-lanka'
     | '/display-banner-printing-sri-lanka'
     | '/dj-hire-sri-lanka'
+    | '/drone-photography-sri-lanka'
     | '/drone-rental-sri-lanka'
     | '/drone-videography-sri-lanka'
     | '/dtf-printing-sri-lanka'
@@ -6354,6 +6506,7 @@ export interface FileRouteTypes {
     | '/facebook-ads-cost-sri-lanka'
     | '/facebook-ads-sri-lanka'
     | '/facebook-marketing-sri-lanka'
+    | '/fashion-photography-sri-lanka'
     | '/feather-flag-sri-lanka'
     | '/field-marketing-sri-lanka'
     | '/flag-printing-sri-lanka'
@@ -6365,6 +6518,7 @@ export interface FileRouteTypes {
     | '/flyer-printing-sri-lanka'
     | '/foam-board-printing-sri-lanka'
     | '/fog-machine-rental-sri-lanka'
+    | '/food-photography-sri-lanka'
     | '/forex-board-printing-sri-lanka'
     | '/free-marketing-guidance'
     | '/frosted-glass-printing-sri-lanka'
@@ -6383,6 +6537,7 @@ export interface FileRouteTypes {
     | '/hoarding-advertising-sri-lanka'
     | '/hoarding-printing-sri-lanka'
     | '/hoodie-printing-sri-lanka'
+    | '/hotel-photography-sri-lanka'
     | '/hybrid-event-sri-lanka'
     | '/ice-sculpture-sri-lanka'
     | '/icon-design-sri-lanka'
@@ -6466,6 +6621,8 @@ export interface FileRouteTypes {
     | '/pen-printing-sri-lanka'
     | '/performance-marketing-sri-lanka'
     | '/photo-booth-rental-sri-lanka'
+    | '/photo-studios-colombo'
+    | '/photographers-sri-lanka'
     | '/photography-sri-lanka'
     | '/plan-printing-sri-lanka'
     | '/plaque-printing-sri-lanka'
@@ -6480,11 +6637,13 @@ export interface FileRouteTypes {
     | '/ppc-sri-lanka'
     | '/pr-communications-sri-lanka'
     | '/pr-sri-lanka'
+    | '/pre-shoot-sri-lanka'
     | '/presentation-folder-printing-sri-lanka'
     | '/press-conference-sri-lanka'
     | '/printing-services-sri-lanka'
     | '/printing-shop-colombo'
     | '/product-launch-sri-lanka'
+    | '/product-photography-sri-lanka'
     | '/programmatic-advertising-sri-lanka'
     | '/projector-rental-sri-lanka'
     | '/promotional-items-sri-lanka'
@@ -6566,6 +6725,7 @@ export interface FileRouteTypes {
     | '/venue-finding-sri-lanka'
     | '/video-production-cost-sri-lanka'
     | '/video-production-sri-lanka'
+    | '/videography-sri-lanka'
     | '/vinyl-printing-sri-lanka'
     | '/virtual-event-sri-lanka'
     | '/voice-over-sri-lanka'
@@ -6580,6 +6740,7 @@ export interface FileRouteTypes {
     | '/website-maintenance-sri-lanka'
     | '/wedding-catering-sri-lanka'
     | '/wedding-decor-sri-lanka'
+    | '/wedding-photography-sri-lanka'
     | '/wedding-planners-colombo'
     | '/wedding-planners-sri-lanka'
     | '/whatsapp-marketing-sri-lanka'
@@ -6796,6 +6957,7 @@ export interface FileRouteTypes {
     | '/awards-ceremony-sri-lanka'
     | '/awards-trophies-sri-lanka'
     | '/b2b-email-marketing-sri-lanka'
+    | '/baby-photography-sri-lanka'
     | '/backdrop-design-sri-lanka'
     | '/backdrop-printing-sri-lanka'
     | '/backlink-services-sri-lanka'
@@ -6806,6 +6968,7 @@ export interface FileRouteTypes {
     | '/billboard-advertising-cost-sri-lanka'
     | '/billboard-advertising-sri-lanka'
     | '/billboard-printing-sri-lanka'
+    | '/birthday-photography-sri-lanka'
     | '/book-cover-design-sri-lanka'
     | '/booklet-printing-sri-lanka'
     | '/booth-branding-sri-lanka'
@@ -6827,6 +6990,7 @@ export interface FileRouteTypes {
     | '/business-card-design-sri-lanka'
     | '/business-card-printing-sri-lanka'
     | '/calendar-printing-sri-lanka'
+    | '/camera-rental-sri-lanka'
     | '/canvas-printing-sri-lanka'
     | '/cap-printing-sri-lanka'
     | '/car-wrap-printing-sri-lanka'
@@ -6860,6 +7024,7 @@ export interface FileRouteTypes {
     | '/corporate-family-day-sri-lanka'
     | '/corporate-gift-hampers-sri-lanka'
     | '/corporate-gifting-sri-lanka'
+    | '/corporate-photography-sri-lanka'
     | '/corporate-stationery-printing-sri-lanka'
     | '/corporate-video-sri-lanka'
     | '/creative-agency-sri-lanka'
@@ -6877,6 +7042,7 @@ export interface FileRouteTypes {
     | '/display-advertising-sri-lanka'
     | '/display-banner-printing-sri-lanka'
     | '/dj-hire-sri-lanka'
+    | '/drone-photography-sri-lanka'
     | '/drone-rental-sri-lanka'
     | '/drone-videography-sri-lanka'
     | '/dtf-printing-sri-lanka'
@@ -6936,6 +7102,7 @@ export interface FileRouteTypes {
     | '/facebook-ads-cost-sri-lanka'
     | '/facebook-ads-sri-lanka'
     | '/facebook-marketing-sri-lanka'
+    | '/fashion-photography-sri-lanka'
     | '/feather-flag-sri-lanka'
     | '/field-marketing-sri-lanka'
     | '/flag-printing-sri-lanka'
@@ -6947,6 +7114,7 @@ export interface FileRouteTypes {
     | '/flyer-printing-sri-lanka'
     | '/foam-board-printing-sri-lanka'
     | '/fog-machine-rental-sri-lanka'
+    | '/food-photography-sri-lanka'
     | '/forex-board-printing-sri-lanka'
     | '/free-marketing-guidance'
     | '/frosted-glass-printing-sri-lanka'
@@ -6965,6 +7133,7 @@ export interface FileRouteTypes {
     | '/hoarding-advertising-sri-lanka'
     | '/hoarding-printing-sri-lanka'
     | '/hoodie-printing-sri-lanka'
+    | '/hotel-photography-sri-lanka'
     | '/hybrid-event-sri-lanka'
     | '/ice-sculpture-sri-lanka'
     | '/icon-design-sri-lanka'
@@ -7048,6 +7217,8 @@ export interface FileRouteTypes {
     | '/pen-printing-sri-lanka'
     | '/performance-marketing-sri-lanka'
     | '/photo-booth-rental-sri-lanka'
+    | '/photo-studios-colombo'
+    | '/photographers-sri-lanka'
     | '/photography-sri-lanka'
     | '/plan-printing-sri-lanka'
     | '/plaque-printing-sri-lanka'
@@ -7062,11 +7233,13 @@ export interface FileRouteTypes {
     | '/ppc-sri-lanka'
     | '/pr-communications-sri-lanka'
     | '/pr-sri-lanka'
+    | '/pre-shoot-sri-lanka'
     | '/presentation-folder-printing-sri-lanka'
     | '/press-conference-sri-lanka'
     | '/printing-services-sri-lanka'
     | '/printing-shop-colombo'
     | '/product-launch-sri-lanka'
+    | '/product-photography-sri-lanka'
     | '/programmatic-advertising-sri-lanka'
     | '/projector-rental-sri-lanka'
     | '/promotional-items-sri-lanka'
@@ -7148,6 +7321,7 @@ export interface FileRouteTypes {
     | '/venue-finding-sri-lanka'
     | '/video-production-cost-sri-lanka'
     | '/video-production-sri-lanka'
+    | '/videography-sri-lanka'
     | '/vinyl-printing-sri-lanka'
     | '/virtual-event-sri-lanka'
     | '/voice-over-sri-lanka'
@@ -7162,6 +7336,7 @@ export interface FileRouteTypes {
     | '/website-maintenance-sri-lanka'
     | '/wedding-catering-sri-lanka'
     | '/wedding-decor-sri-lanka'
+    | '/wedding-photography-sri-lanka'
     | '/wedding-planners-colombo'
     | '/wedding-planners-sri-lanka'
     | '/whatsapp-marketing-sri-lanka'
@@ -7379,6 +7554,7 @@ export interface RootRouteChildren {
   AwardsCeremonySriLankaRoute: typeof AwardsCeremonySriLankaRoute
   AwardsTrophiesSriLankaRoute: typeof AwardsTrophiesSriLankaRoute
   B2bEmailMarketingSriLankaRoute: typeof B2bEmailMarketingSriLankaRoute
+  BabyPhotographySriLankaRoute: typeof BabyPhotographySriLankaRoute
   BackdropDesignSriLankaRoute: typeof BackdropDesignSriLankaRoute
   BackdropPrintingSriLankaRoute: typeof BackdropPrintingSriLankaRoute
   BacklinkServicesSriLankaRoute: typeof BacklinkServicesSriLankaRoute
@@ -7389,6 +7565,7 @@ export interface RootRouteChildren {
   BillboardAdvertisingCostSriLankaRoute: typeof BillboardAdvertisingCostSriLankaRoute
   BillboardAdvertisingSriLankaRoute: typeof BillboardAdvertisingSriLankaRoute
   BillboardPrintingSriLankaRoute: typeof BillboardPrintingSriLankaRoute
+  BirthdayPhotographySriLankaRoute: typeof BirthdayPhotographySriLankaRoute
   BookCoverDesignSriLankaRoute: typeof BookCoverDesignSriLankaRoute
   BookletPrintingSriLankaRoute: typeof BookletPrintingSriLankaRoute
   BoothBrandingSriLankaRoute: typeof BoothBrandingSriLankaRoute
@@ -7410,6 +7587,7 @@ export interface RootRouteChildren {
   BusinessCardDesignSriLankaRoute: typeof BusinessCardDesignSriLankaRoute
   BusinessCardPrintingSriLankaRoute: typeof BusinessCardPrintingSriLankaRoute
   CalendarPrintingSriLankaRoute: typeof CalendarPrintingSriLankaRoute
+  CameraRentalSriLankaRoute: typeof CameraRentalSriLankaRoute
   CanvasPrintingSriLankaRoute: typeof CanvasPrintingSriLankaRoute
   CapPrintingSriLankaRoute: typeof CapPrintingSriLankaRoute
   CarWrapPrintingSriLankaRoute: typeof CarWrapPrintingSriLankaRoute
@@ -7443,6 +7621,7 @@ export interface RootRouteChildren {
   CorporateFamilyDaySriLankaRoute: typeof CorporateFamilyDaySriLankaRoute
   CorporateGiftHampersSriLankaRoute: typeof CorporateGiftHampersSriLankaRoute
   CorporateGiftingSriLankaRoute: typeof CorporateGiftingSriLankaRoute
+  CorporatePhotographySriLankaRoute: typeof CorporatePhotographySriLankaRoute
   CorporateStationeryPrintingSriLankaRoute: typeof CorporateStationeryPrintingSriLankaRoute
   CorporateVideoSriLankaRoute: typeof CorporateVideoSriLankaRoute
   CreativeAgencySriLankaRoute: typeof CreativeAgencySriLankaRoute
@@ -7460,6 +7639,7 @@ export interface RootRouteChildren {
   DisplayAdvertisingSriLankaRoute: typeof DisplayAdvertisingSriLankaRoute
   DisplayBannerPrintingSriLankaRoute: typeof DisplayBannerPrintingSriLankaRoute
   DjHireSriLankaRoute: typeof DjHireSriLankaRoute
+  DronePhotographySriLankaRoute: typeof DronePhotographySriLankaRoute
   DroneRentalSriLankaRoute: typeof DroneRentalSriLankaRoute
   DroneVideographySriLankaRoute: typeof DroneVideographySriLankaRoute
   DtfPrintingSriLankaRoute: typeof DtfPrintingSriLankaRoute
@@ -7519,6 +7699,7 @@ export interface RootRouteChildren {
   FacebookAdsCostSriLankaRoute: typeof FacebookAdsCostSriLankaRoute
   FacebookAdsSriLankaRoute: typeof FacebookAdsSriLankaRoute
   FacebookMarketingSriLankaRoute: typeof FacebookMarketingSriLankaRoute
+  FashionPhotographySriLankaRoute: typeof FashionPhotographySriLankaRoute
   FeatherFlagSriLankaRoute: typeof FeatherFlagSriLankaRoute
   FieldMarketingSriLankaRoute: typeof FieldMarketingSriLankaRoute
   FlagPrintingSriLankaRoute: typeof FlagPrintingSriLankaRoute
@@ -7530,6 +7711,7 @@ export interface RootRouteChildren {
   FlyerPrintingSriLankaRoute: typeof FlyerPrintingSriLankaRoute
   FoamBoardPrintingSriLankaRoute: typeof FoamBoardPrintingSriLankaRoute
   FogMachineRentalSriLankaRoute: typeof FogMachineRentalSriLankaRoute
+  FoodPhotographySriLankaRoute: typeof FoodPhotographySriLankaRoute
   ForexBoardPrintingSriLankaRoute: typeof ForexBoardPrintingSriLankaRoute
   FreeMarketingGuidanceRoute: typeof FreeMarketingGuidanceRoute
   FrostedGlassPrintingSriLankaRoute: typeof FrostedGlassPrintingSriLankaRoute
@@ -7548,6 +7730,7 @@ export interface RootRouteChildren {
   HoardingAdvertisingSriLankaRoute: typeof HoardingAdvertisingSriLankaRoute
   HoardingPrintingSriLankaRoute: typeof HoardingPrintingSriLankaRoute
   HoodiePrintingSriLankaRoute: typeof HoodiePrintingSriLankaRoute
+  HotelPhotographySriLankaRoute: typeof HotelPhotographySriLankaRoute
   HybridEventSriLankaRoute: typeof HybridEventSriLankaRoute
   IceSculptureSriLankaRoute: typeof IceSculptureSriLankaRoute
   IconDesignSriLankaRoute: typeof IconDesignSriLankaRoute
@@ -7631,6 +7814,8 @@ export interface RootRouteChildren {
   PenPrintingSriLankaRoute: typeof PenPrintingSriLankaRoute
   PerformanceMarketingSriLankaRoute: typeof PerformanceMarketingSriLankaRoute
   PhotoBoothRentalSriLankaRoute: typeof PhotoBoothRentalSriLankaRoute
+  PhotoStudiosColomboRoute: typeof PhotoStudiosColomboRoute
+  PhotographersSriLankaRoute: typeof PhotographersSriLankaRoute
   PhotographySriLankaRoute: typeof PhotographySriLankaRoute
   PlanPrintingSriLankaRoute: typeof PlanPrintingSriLankaRoute
   PlaquePrintingSriLankaRoute: typeof PlaquePrintingSriLankaRoute
@@ -7645,11 +7830,13 @@ export interface RootRouteChildren {
   PpcSriLankaRoute: typeof PpcSriLankaRoute
   PrCommunicationsSriLankaRoute: typeof PrCommunicationsSriLankaRoute
   PrSriLankaRoute: typeof PrSriLankaRoute
+  PreShootSriLankaRoute: typeof PreShootSriLankaRoute
   PresentationFolderPrintingSriLankaRoute: typeof PresentationFolderPrintingSriLankaRoute
   PressConferenceSriLankaRoute: typeof PressConferenceSriLankaRoute
   PrintingServicesSriLankaRoute: typeof PrintingServicesSriLankaRoute
   PrintingShopColomboRoute: typeof PrintingShopColomboRoute
   ProductLaunchSriLankaRoute: typeof ProductLaunchSriLankaRoute
+  ProductPhotographySriLankaRoute: typeof ProductPhotographySriLankaRoute
   ProgrammaticAdvertisingSriLankaRoute: typeof ProgrammaticAdvertisingSriLankaRoute
   ProjectorRentalSriLankaRoute: typeof ProjectorRentalSriLankaRoute
   PromotionalItemsSriLankaRoute: typeof PromotionalItemsSriLankaRoute
@@ -7731,6 +7918,7 @@ export interface RootRouteChildren {
   VenueFindingSriLankaRoute: typeof VenueFindingSriLankaRoute
   VideoProductionCostSriLankaRoute: typeof VideoProductionCostSriLankaRoute
   VideoProductionSriLankaRoute: typeof VideoProductionSriLankaRoute
+  VideographySriLankaRoute: typeof VideographySriLankaRoute
   VinylPrintingSriLankaRoute: typeof VinylPrintingSriLankaRoute
   VirtualEventSriLankaRoute: typeof VirtualEventSriLankaRoute
   VoiceOverSriLankaRoute: typeof VoiceOverSriLankaRoute
@@ -7745,6 +7933,7 @@ export interface RootRouteChildren {
   WebsiteMaintenanceSriLankaRoute: typeof WebsiteMaintenanceSriLankaRoute
   WeddingCateringSriLankaRoute: typeof WeddingCateringSriLankaRoute
   WeddingDecorSriLankaRoute: typeof WeddingDecorSriLankaRoute
+  WeddingPhotographySriLankaRoute: typeof WeddingPhotographySriLankaRoute
   WeddingPlannersColomboRoute: typeof WeddingPlannersColomboRoute
   WeddingPlannersSriLankaRoute: typeof WeddingPlannersSriLankaRoute
   WhatsappMarketingSriLankaRoute: typeof WhatsappMarketingSriLankaRoute
@@ -8293,6 +8482,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof B2bEmailMarketingSriLankaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/baby-photography-sri-lanka': {
+      id: '/baby-photography-sri-lanka'
+      path: '/baby-photography-sri-lanka'
+      fullPath: '/baby-photography-sri-lanka'
+      preLoaderRoute: typeof BabyPhotographySriLankaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/backdrop-design-sri-lanka': {
       id: '/backdrop-design-sri-lanka'
       path: '/backdrop-design-sri-lanka'
@@ -8361,6 +8557,13 @@ declare module '@tanstack/react-router' {
       path: '/billboard-printing-sri-lanka'
       fullPath: '/billboard-printing-sri-lanka'
       preLoaderRoute: typeof BillboardPrintingSriLankaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/birthday-photography-sri-lanka': {
+      id: '/birthday-photography-sri-lanka'
+      path: '/birthday-photography-sri-lanka'
+      fullPath: '/birthday-photography-sri-lanka'
+      preLoaderRoute: typeof BirthdayPhotographySriLankaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/book-cover-design-sri-lanka': {
@@ -8508,6 +8711,13 @@ declare module '@tanstack/react-router' {
       path: '/calendar-printing-sri-lanka'
       fullPath: '/calendar-printing-sri-lanka'
       preLoaderRoute: typeof CalendarPrintingSriLankaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/camera-rental-sri-lanka': {
+      id: '/camera-rental-sri-lanka'
+      path: '/camera-rental-sri-lanka'
+      fullPath: '/camera-rental-sri-lanka'
+      preLoaderRoute: typeof CameraRentalSriLankaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/canvas-printing-sri-lanka': {
@@ -8741,6 +8951,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CorporateGiftingSriLankaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/corporate-photography-sri-lanka': {
+      id: '/corporate-photography-sri-lanka'
+      path: '/corporate-photography-sri-lanka'
+      fullPath: '/corporate-photography-sri-lanka'
+      preLoaderRoute: typeof CorporatePhotographySriLankaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/corporate-stationery-printing-sri-lanka': {
       id: '/corporate-stationery-printing-sri-lanka'
       path: '/corporate-stationery-printing-sri-lanka'
@@ -8858,6 +9075,13 @@ declare module '@tanstack/react-router' {
       path: '/dj-hire-sri-lanka'
       fullPath: '/dj-hire-sri-lanka'
       preLoaderRoute: typeof DjHireSriLankaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/drone-photography-sri-lanka': {
+      id: '/drone-photography-sri-lanka'
+      path: '/drone-photography-sri-lanka'
+      fullPath: '/drone-photography-sri-lanka'
+      preLoaderRoute: typeof DronePhotographySriLankaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/drone-rental-sri-lanka': {
@@ -9273,6 +9497,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof FacebookMarketingSriLankaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/fashion-photography-sri-lanka': {
+      id: '/fashion-photography-sri-lanka'
+      path: '/fashion-photography-sri-lanka'
+      fullPath: '/fashion-photography-sri-lanka'
+      preLoaderRoute: typeof FashionPhotographySriLankaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/feather-flag-sri-lanka': {
       id: '/feather-flag-sri-lanka'
       path: '/feather-flag-sri-lanka'
@@ -9348,6 +9579,13 @@ declare module '@tanstack/react-router' {
       path: '/fog-machine-rental-sri-lanka'
       fullPath: '/fog-machine-rental-sri-lanka'
       preLoaderRoute: typeof FogMachineRentalSriLankaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/food-photography-sri-lanka': {
+      id: '/food-photography-sri-lanka'
+      path: '/food-photography-sri-lanka'
+      fullPath: '/food-photography-sri-lanka'
+      preLoaderRoute: typeof FoodPhotographySriLankaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/forex-board-printing-sri-lanka': {
@@ -9474,6 +9712,13 @@ declare module '@tanstack/react-router' {
       path: '/hoodie-printing-sri-lanka'
       fullPath: '/hoodie-printing-sri-lanka'
       preLoaderRoute: typeof HoodiePrintingSriLankaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/hotel-photography-sri-lanka': {
+      id: '/hotel-photography-sri-lanka'
+      path: '/hotel-photography-sri-lanka'
+      fullPath: '/hotel-photography-sri-lanka'
+      preLoaderRoute: typeof HotelPhotographySriLankaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/hybrid-event-sri-lanka': {
@@ -10057,6 +10302,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PhotoBoothRentalSriLankaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/photo-studios-colombo': {
+      id: '/photo-studios-colombo'
+      path: '/photo-studios-colombo'
+      fullPath: '/photo-studios-colombo'
+      preLoaderRoute: typeof PhotoStudiosColomboRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/photographers-sri-lanka': {
+      id: '/photographers-sri-lanka'
+      path: '/photographers-sri-lanka'
+      fullPath: '/photographers-sri-lanka'
+      preLoaderRoute: typeof PhotographersSriLankaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/photography-sri-lanka': {
       id: '/photography-sri-lanka'
       path: '/photography-sri-lanka'
@@ -10155,6 +10414,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof PrSriLankaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/pre-shoot-sri-lanka': {
+      id: '/pre-shoot-sri-lanka'
+      path: '/pre-shoot-sri-lanka'
+      fullPath: '/pre-shoot-sri-lanka'
+      preLoaderRoute: typeof PreShootSriLankaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/presentation-folder-printing-sri-lanka': {
       id: '/presentation-folder-printing-sri-lanka'
       path: '/presentation-folder-printing-sri-lanka'
@@ -10188,6 +10454,13 @@ declare module '@tanstack/react-router' {
       path: '/product-launch-sri-lanka'
       fullPath: '/product-launch-sri-lanka'
       preLoaderRoute: typeof ProductLaunchSriLankaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/product-photography-sri-lanka': {
+      id: '/product-photography-sri-lanka'
+      path: '/product-photography-sri-lanka'
+      fullPath: '/product-photography-sri-lanka'
+      preLoaderRoute: typeof ProductPhotographySriLankaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/programmatic-advertising-sri-lanka': {
@@ -10757,6 +11030,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof VideoProductionSriLankaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/videography-sri-lanka': {
+      id: '/videography-sri-lanka'
+      path: '/videography-sri-lanka'
+      fullPath: '/videography-sri-lanka'
+      preLoaderRoute: typeof VideographySriLankaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/vinyl-printing-sri-lanka': {
       id: '/vinyl-printing-sri-lanka'
       path: '/vinyl-printing-sri-lanka'
@@ -10853,6 +11133,13 @@ declare module '@tanstack/react-router' {
       path: '/wedding-decor-sri-lanka'
       fullPath: '/wedding-decor-sri-lanka'
       preLoaderRoute: typeof WeddingDecorSriLankaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/wedding-photography-sri-lanka': {
+      id: '/wedding-photography-sri-lanka'
+      path: '/wedding-photography-sri-lanka'
+      fullPath: '/wedding-photography-sri-lanka'
+      preLoaderRoute: typeof WeddingPhotographySriLankaRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/wedding-planners-colombo': {
@@ -12040,6 +12327,7 @@ const rootRouteChildren: RootRouteChildren = {
   AwardsCeremonySriLankaRoute: AwardsCeremonySriLankaRoute,
   AwardsTrophiesSriLankaRoute: AwardsTrophiesSriLankaRoute,
   B2bEmailMarketingSriLankaRoute: B2bEmailMarketingSriLankaRoute,
+  BabyPhotographySriLankaRoute: BabyPhotographySriLankaRoute,
   BackdropDesignSriLankaRoute: BackdropDesignSriLankaRoute,
   BackdropPrintingSriLankaRoute: BackdropPrintingSriLankaRoute,
   BacklinkServicesSriLankaRoute: BacklinkServicesSriLankaRoute,
@@ -12050,6 +12338,7 @@ const rootRouteChildren: RootRouteChildren = {
   BillboardAdvertisingCostSriLankaRoute: BillboardAdvertisingCostSriLankaRoute,
   BillboardAdvertisingSriLankaRoute: BillboardAdvertisingSriLankaRoute,
   BillboardPrintingSriLankaRoute: BillboardPrintingSriLankaRoute,
+  BirthdayPhotographySriLankaRoute: BirthdayPhotographySriLankaRoute,
   BookCoverDesignSriLankaRoute: BookCoverDesignSriLankaRoute,
   BookletPrintingSriLankaRoute: BookletPrintingSriLankaRoute,
   BoothBrandingSriLankaRoute: BoothBrandingSriLankaRoute,
@@ -12071,6 +12360,7 @@ const rootRouteChildren: RootRouteChildren = {
   BusinessCardDesignSriLankaRoute: BusinessCardDesignSriLankaRoute,
   BusinessCardPrintingSriLankaRoute: BusinessCardPrintingSriLankaRoute,
   CalendarPrintingSriLankaRoute: CalendarPrintingSriLankaRoute,
+  CameraRentalSriLankaRoute: CameraRentalSriLankaRoute,
   CanvasPrintingSriLankaRoute: CanvasPrintingSriLankaRoute,
   CapPrintingSriLankaRoute: CapPrintingSriLankaRoute,
   CarWrapPrintingSriLankaRoute: CarWrapPrintingSriLankaRoute,
@@ -12105,6 +12395,7 @@ const rootRouteChildren: RootRouteChildren = {
   CorporateFamilyDaySriLankaRoute: CorporateFamilyDaySriLankaRoute,
   CorporateGiftHampersSriLankaRoute: CorporateGiftHampersSriLankaRoute,
   CorporateGiftingSriLankaRoute: CorporateGiftingSriLankaRoute,
+  CorporatePhotographySriLankaRoute: CorporatePhotographySriLankaRoute,
   CorporateStationeryPrintingSriLankaRoute:
     CorporateStationeryPrintingSriLankaRoute,
   CorporateVideoSriLankaRoute: CorporateVideoSriLankaRoute,
@@ -12123,6 +12414,7 @@ const rootRouteChildren: RootRouteChildren = {
   DisplayAdvertisingSriLankaRoute: DisplayAdvertisingSriLankaRoute,
   DisplayBannerPrintingSriLankaRoute: DisplayBannerPrintingSriLankaRoute,
   DjHireSriLankaRoute: DjHireSriLankaRoute,
+  DronePhotographySriLankaRoute: DronePhotographySriLankaRoute,
   DroneRentalSriLankaRoute: DroneRentalSriLankaRoute,
   DroneVideographySriLankaRoute: DroneVideographySriLankaRoute,
   DtfPrintingSriLankaRoute: DtfPrintingSriLankaRoute,
@@ -12183,6 +12475,7 @@ const rootRouteChildren: RootRouteChildren = {
   FacebookAdsCostSriLankaRoute: FacebookAdsCostSriLankaRoute,
   FacebookAdsSriLankaRoute: FacebookAdsSriLankaRoute,
   FacebookMarketingSriLankaRoute: FacebookMarketingSriLankaRoute,
+  FashionPhotographySriLankaRoute: FashionPhotographySriLankaRoute,
   FeatherFlagSriLankaRoute: FeatherFlagSriLankaRoute,
   FieldMarketingSriLankaRoute: FieldMarketingSriLankaRoute,
   FlagPrintingSriLankaRoute: FlagPrintingSriLankaRoute,
@@ -12194,6 +12487,7 @@ const rootRouteChildren: RootRouteChildren = {
   FlyerPrintingSriLankaRoute: FlyerPrintingSriLankaRoute,
   FoamBoardPrintingSriLankaRoute: FoamBoardPrintingSriLankaRoute,
   FogMachineRentalSriLankaRoute: FogMachineRentalSriLankaRoute,
+  FoodPhotographySriLankaRoute: FoodPhotographySriLankaRoute,
   ForexBoardPrintingSriLankaRoute: ForexBoardPrintingSriLankaRoute,
   FreeMarketingGuidanceRoute: FreeMarketingGuidanceRoute,
   FrostedGlassPrintingSriLankaRoute: FrostedGlassPrintingSriLankaRoute,
@@ -12212,6 +12506,7 @@ const rootRouteChildren: RootRouteChildren = {
   HoardingAdvertisingSriLankaRoute: HoardingAdvertisingSriLankaRoute,
   HoardingPrintingSriLankaRoute: HoardingPrintingSriLankaRoute,
   HoodiePrintingSriLankaRoute: HoodiePrintingSriLankaRoute,
+  HotelPhotographySriLankaRoute: HotelPhotographySriLankaRoute,
   HybridEventSriLankaRoute: HybridEventSriLankaRoute,
   IceSculptureSriLankaRoute: IceSculptureSriLankaRoute,
   IconDesignSriLankaRoute: IconDesignSriLankaRoute,
@@ -12295,6 +12590,8 @@ const rootRouteChildren: RootRouteChildren = {
   PenPrintingSriLankaRoute: PenPrintingSriLankaRoute,
   PerformanceMarketingSriLankaRoute: PerformanceMarketingSriLankaRoute,
   PhotoBoothRentalSriLankaRoute: PhotoBoothRentalSriLankaRoute,
+  PhotoStudiosColomboRoute: PhotoStudiosColomboRoute,
+  PhotographersSriLankaRoute: PhotographersSriLankaRoute,
   PhotographySriLankaRoute: PhotographySriLankaRoute,
   PlanPrintingSriLankaRoute: PlanPrintingSriLankaRoute,
   PlaquePrintingSriLankaRoute: PlaquePrintingSriLankaRoute,
@@ -12310,12 +12607,14 @@ const rootRouteChildren: RootRouteChildren = {
   PpcSriLankaRoute: PpcSriLankaRoute,
   PrCommunicationsSriLankaRoute: PrCommunicationsSriLankaRoute,
   PrSriLankaRoute: PrSriLankaRoute,
+  PreShootSriLankaRoute: PreShootSriLankaRoute,
   PresentationFolderPrintingSriLankaRoute:
     PresentationFolderPrintingSriLankaRoute,
   PressConferenceSriLankaRoute: PressConferenceSriLankaRoute,
   PrintingServicesSriLankaRoute: PrintingServicesSriLankaRoute,
   PrintingShopColomboRoute: PrintingShopColomboRoute,
   ProductLaunchSriLankaRoute: ProductLaunchSriLankaRoute,
+  ProductPhotographySriLankaRoute: ProductPhotographySriLankaRoute,
   ProgrammaticAdvertisingSriLankaRoute: ProgrammaticAdvertisingSriLankaRoute,
   ProjectorRentalSriLankaRoute: ProjectorRentalSriLankaRoute,
   PromotionalItemsSriLankaRoute: PromotionalItemsSriLankaRoute,
@@ -12399,6 +12698,7 @@ const rootRouteChildren: RootRouteChildren = {
   VenueFindingSriLankaRoute: VenueFindingSriLankaRoute,
   VideoProductionCostSriLankaRoute: VideoProductionCostSriLankaRoute,
   VideoProductionSriLankaRoute: VideoProductionSriLankaRoute,
+  VideographySriLankaRoute: VideographySriLankaRoute,
   VinylPrintingSriLankaRoute: VinylPrintingSriLankaRoute,
   VirtualEventSriLankaRoute: VirtualEventSriLankaRoute,
   VoiceOverSriLankaRoute: VoiceOverSriLankaRoute,
@@ -12413,6 +12713,7 @@ const rootRouteChildren: RootRouteChildren = {
   WebsiteMaintenanceSriLankaRoute: WebsiteMaintenanceSriLankaRoute,
   WeddingCateringSriLankaRoute: WeddingCateringSriLankaRoute,
   WeddingDecorSriLankaRoute: WeddingDecorSriLankaRoute,
+  WeddingPhotographySriLankaRoute: WeddingPhotographySriLankaRoute,
   WeddingPlannersColomboRoute: WeddingPlannersColomboRoute,
   WeddingPlannersSriLankaRoute: WeddingPlannersSriLankaRoute,
   WhatsappMarketingSriLankaRoute: WhatsappMarketingSriLankaRoute,

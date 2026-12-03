@@ -6,11 +6,13 @@ import { CTASection } from "@/components/site/CTASection";
 import { CATEGORIES, SITE, titleCase } from "@/data/site";
 import { CypherEventsContextLink } from "@/components/site/CypherEventsContextLink";
 import { BriefExistingLink } from "@/components/site/BriefExistingLink";
+import { serviceCategoriesForSearch } from "@/data/service-catalog";
 
 const TITLE = "All Advertising Services in Sri Lanka — Full Directory | advertisingsrilanka.lk";
 const DESC = "Browse 180+ advertising services for Sri Lanka — ATL, BTL, digital, SEO, social media, outdoor, branding, web & video. Search and find your solution in seconds.";
 
 export const Route = createFileRoute("/services")({
+  validateSearch: (search: Record<string, unknown>): { q?: string } => typeof search["q"] === "string" && search["q"].trim() ? { q: search["q"].trim() } : {},
   head: () => ({
     meta: [
       { title: TITLE },
@@ -26,16 +28,9 @@ export const Route = createFileRoute("/services")({
 });
 
 function ServicesIndex() {
-  const [q, setQ] = useState("");
-  const filteredCats = useMemo(() => {
-    if (!q) return CATEGORIES;
-    const needle = q.toLowerCase();
-    return CATEGORIES.map((c) => ({
-      ...c,
-      services: c.services.filter((s) => s.keyword.toLowerCase().includes(needle)),
-      blog: c.blog.filter((b) => b.keyword.toLowerCase().includes(needle)),
-    })).filter((c) => c.services.length || c.blog.length || c.title.toLowerCase().includes(needle));
-  }, [q]);
+  const search = Route.useSearch();
+  const [q, setQ] = useState(search.q ?? "");
+  const filteredCats = useMemo(() => serviceCategoriesForSearch(q), [q]);
 
   return (
     <PageShell>
@@ -95,7 +90,7 @@ function ServicesIndex() {
                   to={`/${s.slug}` as never}
                   className="group flex items-center justify-between rounded-lg border border-border bg-card p-4 hover:border-primary/40"
                 >
-                  <span className="text-sm font-semibold">{titleCase(s.keyword)}</span>
+                  <span className="text-sm font-semibold">{titleCase(s.keyword)}{s.slug === "photography-sri-lanka" ? " — Product Shoots" : ""}</span>
                   <ArrowRight className="h-4 w-4 text-muted-foreground transition group-hover:translate-x-0.5 group-hover:text-primary" />
                 </Link>
               ))}

@@ -2,6 +2,8 @@ import { useEffect, useMemo, useRef, useState } from "react";
 import { useNavigate } from "@tanstack/react-router";
 import { Search, X } from "lucide-react";
 import { CATEGORIES, titleCase } from "@/data/site";
+import { SERVICE_CATALOG, searchServices } from "@/data/service-catalog";
+import { Button } from "@/components/ui/button";
 
 type Item = { slug: string; label: string; group: string; kind: "service" | "hub" | "blog" };
 
@@ -37,12 +39,13 @@ const EXTRA: Item[] = [
 ];
 
 function buildIndex(): Item[] {
-  const items: Item[] = [];
+  const items: Item[] = SERVICE_CATALOG.map((service) => ({
+    slug: service.slug,
+    label: service.slug === service.category.slug ? service.category.title : `${service.title}${service.slug === "photography-sri-lanka" ? " — Product Shoots" : ""}`,
+    group: service.category.title,
+    kind: service.slug === service.category.slug ? "hub" : "service",
+  }));
   for (const c of CATEGORIES) {
-    items.push({ slug: c.slug, label: c.title, group: c.title, kind: "hub" });
-    for (const s of c.services) {
-      items.push({ slug: s.slug, label: titleCase(s.keyword), group: c.title, kind: "service" });
-    }
     for (const b of c.blog) {
       items.push({ slug: `blog/${b.slug}`, label: titleCase(b.keyword), group: c.title, kind: "blog" });
     }
@@ -64,8 +67,10 @@ export function GlobalSearch({ compact = false }: { compact?: boolean }) {
   const results = useMemo(() => {
     const needle = q.trim().toLowerCase();
     if (!needle) return [] as Item[];
+    const services = new Set(searchServices(q).map((service) => service.slug));
+    const words = needle.split(/\s+/);
     return index
-      .filter((i) => i.label.toLowerCase().includes(needle) || i.group.toLowerCase().includes(needle))
+      .filter((i) => services.has(i.slug) || words.every((word) => `${i.label} ${i.group}`.toLowerCase().includes(word)))
       .slice(0, 12);
   }, [q, index]);
 
@@ -103,25 +108,25 @@ export function GlobalSearch({ compact = false }: { compact?: boolean }) {
         className="h-10 w-full rounded-full border-2 border-primary/40 bg-background pl-9 pr-8 text-sm font-medium shadow-sm outline-none placeholder:text-muted-foreground focus:border-primary focus:ring-2 focus:ring-primary/30"
       />
       {q && (
-        <button
+        <Button variant="ghost" size="icon"
           type="button"
           aria-label="Clear search"
           onClick={() => { setQ(""); setOpen(false); }}
-          className="absolute right-2 top-1/2 -translate-y-1/2 rounded-full p-1 text-muted-foreground hover:text-foreground"
+          className="absolute right-2 top-1/2 h-7 w-7 -translate-y-1/2 text-muted-foreground hover:text-foreground"
         >
           <X className="h-3.5 w-3.5" />
-        </button>
+        </Button>
       )}
       {open && results.length > 0 && (
         <div className="absolute left-0 right-0 top-full z-50 mt-2 max-h-96 overflow-auto rounded-lg border border-border bg-popover shadow-[var(--shadow-elegant)]">
           <ul className="py-1">
             {results.map((r, i) => (
               <li key={`${r.kind}-${r.slug}`}>
-                <button
+                 <Button variant="ghost"
                   type="button"
                   onMouseEnter={() => setActive(i)}
                   onClick={() => go(r)}
-                  className={`flex w-full items-center justify-between gap-3 px-3 py-2 text-left text-sm ${i === active ? "bg-muted" : ""}`}
+                  className={`flex h-auto w-full items-center justify-between gap-3 rounded-none px-3 py-2 text-left text-sm ${i === active ? "bg-muted" : ""}`}
                 >
                   <span className="truncate">
                     <span className="font-medium">{r.label}</span>
@@ -130,7 +135,7 @@ export function GlobalSearch({ compact = false }: { compact?: boolean }) {
                   <span className="shrink-0 rounded-full border border-border px-2 py-0.5 text-[10px] uppercase tracking-wide text-muted-foreground">
                     {r.kind}
                   </span>
-                </button>
+                </Button>
               </li>
             ))}
           </ul>

@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { useMemo, useState } from "react";
+import { useState } from "react";
 import {
   ArrowRight, Award, BarChart3, Building2, CheckCircle2, Film, Layers, Mail,
  Megaphone, MessageCircle, Monitor, MousePointerClick, Palette, PartyPopper, Phone,
@@ -11,6 +11,9 @@ import { CTASection } from "@/components/site/CTASection";
 import { openQuoteModal } from "@/components/site/QuoteModal";
 import { HomeExtraSections } from "@/components/site/HomeExtraSections";
 import { CypherEventsHomeContextLink } from "@/components/site/CypherEventsContextLink";
+import { HomeServiceDirectory } from "@/components/site/HomeServiceDirectory";
+import { Button } from "@/components/ui/button";
+import { searchServices } from "@/data/service-catalog";
 import { CATEGORIES, SITE, titleCase } from "@/data/site";
 import { HOME_LONGFORM, ORG_JSONLD, faqJsonLd } from "@/data/content-engine";
 import heroImg from "@/assets/hero-advertising.jpg";
@@ -181,7 +184,6 @@ export const Route = createFileRoute("/")({
       { property: "og:description", content: DESC },
       { property: "og:type", content: "website" },
       { property: "og:url", content: SITE.url },
-      { property: "og:image", content: SITE.url + "/og-home.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: TITLE_OG },
       { name: "twitter:description", content: DESC },
@@ -193,16 +195,9 @@ export const Route = createFileRoute("/")({
 
 function Index() {
   const [q, setQ] = useState("");
-  const allServices = useMemo(
-    () =>
-      CATEGORIES.flatMap((c) =>
-        c.services.map((s) => ({ ...s, category: c })),
-      ),
-    [],
-  );
-  const filtered = q
-    ? allServices.filter((s) => s.keyword.toLowerCase().includes(q.toLowerCase())).slice(0, 8)
-    : [];
+  const matches = q.trim() ? searchServices(q) : [];
+  const filtered = matches.slice(0, 8);
+  const navigate = Route.useNavigate();
 
   return (
     <PageShell>
@@ -250,22 +245,21 @@ function Index() {
           </p>
 
           {/* SEARCH */}
-          <div className="mt-8 max-w-2xl">
+          <form className="mt-8 max-w-2xl" onSubmit={(event) => { event.preventDefault(); void navigate({ to: "/services", search: { q: q.trim() } }); }}>
             <div className="relative">
               <Search className="pointer-events-none absolute left-5 top-1/2 h-5 w-5 -translate-y-1/2 text-muted-foreground" />
               <input
                 value={q}
                 onChange={(e) => setQ(e.target.value)}
-                placeholder="Search any advertising service... e.g. Google Ads, billboard, TV"
+                placeholder="Search services: printing, product shoots, Google Ads…"
                 className="h-14 w-full rounded-full bg-background pl-14 pr-32 text-base text-foreground shadow-[var(--shadow-elegant)] outline-none ring-2 ring-transparent focus:ring-accent"
                 aria-label="Search advertising services"
               />
-              <Link
-                to="/services"
-                className="absolute right-2 top-1/2 hidden -translate-y-1/2 items-center gap-1 rounded-full bg-[image:var(--gradient-accent)] px-5 py-2.5 text-sm font-semibold text-accent-foreground sm:inline-flex"
-              >
+              <Button asChild className="absolute right-2 top-1/2 hidden -translate-y-1/2 sm:inline-flex">
+              <Link to="/services" search={{ q: q.trim() }}>
                 Browse all <ArrowRight className="h-4 w-4" />
               </Link>
+              </Button>
             </div>
             {filtered.length > 0 && (
               <div className="mt-2 overflow-hidden rounded-2xl border border-border bg-background text-foreground shadow-[var(--shadow-elegant)]">
@@ -276,15 +270,19 @@ function Index() {
                     className="flex items-center justify-between border-b border-border px-5 py-3 last:border-0 hover:bg-muted"
                   >
                     <div>
-                      <div className="text-sm font-semibold">{titleCase(s.keyword)}</div>
+                      <div className="text-sm font-semibold">{s.title}{s.slug === "photography-sri-lanka" ? " — Product Shoots" : ""}</div>
                       <div className="text-xs text-muted-foreground">{s.category.title}</div>
                     </div>
                     <ArrowRight className="h-4 w-4 text-muted-foreground" />
                   </Link>
                 ))}
+                <Button asChild variant="ghost" className="h-auto w-full justify-between whitespace-normal px-5 py-3">
+                  <Link to="/services" search={{ q: q.trim() }}>View all {matches.length} matching services <ArrowRight className="h-4 w-4" /></Link>
+                </Button>
               </div>
             )}
-          </div>
+            {q.trim() && matches.length === 0 && <p className="mt-3 text-sm text-primary-foreground">No services match “{q}”.</p>}
+          </form>
 
           <div className="mt-8 flex flex-wrap gap-3">
             <a
@@ -344,7 +342,7 @@ function Index() {
         <div className="mx-auto max-w-7xl px-4 py-14">
           <div className="text-center">
             <div className="text-xs font-bold uppercase tracking-widest text-accent">⭐ Most Requested Services</div>
-            <h2 className="mt-2 text-2xl font-bold sm:text-3xl">The 6 services Sri Lankan businesses ask for most</h2>
+            <h2 className="mt-2 text-2xl font-bold sm:text-3xl">Popular services for Sri Lankan businesses</h2>
             <p className="mx-auto mt-3 max-w-2xl text-sm text-muted-foreground">
               Highest-value, fastest-turnaround inquiries on the site. Tap any card to get an instant free quote.
             </p>
@@ -357,6 +355,7 @@ function Index() {
               { slug: "event-management-sri-lanka", title: "Event Management", desc: "Corporate events, weddings, exhibitions — full production.", icon: <PartyPopper className="h-6 w-6" />, ring: "ring-primary/30" },
               { slug: "outdoor-advertising-sri-lanka", title: "Outdoor Advertising", desc: "Billboards, LED screens, transit & OOH across Sri Lanka.", icon: <Megaphone className="h-6 w-6" />, ring: "ring-primary/30" },
               { slug: "email-sms-marketing-sri-lanka", title: "Email / SMS / WhatsApp", desc: "Bulk email, SMS broadcasts and WhatsApp campaigns for direct customer reach.", icon: <Mail className="h-6 w-6" />, ring: "ring-primary/30" },
+              { slug: "photography-sri-lanka", title: "Product Shoots & Photography", desc: "Product, food, fashion and brand photography for catalogues, online stores and advertising.", icon: <ImageIcon className="h-6 w-6" />, ring: "ring-primary/30" },
             ].map((s) => (
               <div key={s.slug} className={`group relative overflow-hidden rounded-2xl border border-border bg-card p-6 shadow-[var(--shadow-card)] ring-1 ${s.ring} transition hover:-translate-y-1 hover:shadow-[var(--shadow-elegant)]`}>
                 <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-xl bg-[image:var(--gradient-accent)] text-accent-foreground shadow-md">
@@ -463,6 +462,7 @@ function Index() {
       </section>
 
       {/* WHAT IS ADVERTISING IN SRI LANKA — long-form SEO */}
+      <HomeServiceDirectory />
       <section className="bg-secondary/20">
         <div className="mx-auto max-w-7xl px-4 py-20">
           <div className="text-center">

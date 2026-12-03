@@ -26,3 +26,8 @@
 - [x] Audit all 84 category pages and 27 event guides, preserving existing supplied-copy links.
 - [x] Add the 32 genuinely missing contextual backlinks without duplicating existing links.
 - [x] Verify all 111 event pages and guides have a visible Cypher Events backlink.
+
+# Homepage and service search
+- [x] Audit service coverage and include missing services, including product shoots.
+- [x] Share complete service search and expose all services on the homepage.
+- [x] Verify search, service navigation and mobile layout.

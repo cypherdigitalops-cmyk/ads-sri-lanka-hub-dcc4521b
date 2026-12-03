@@ -394,6 +394,26 @@ export const CATEGORIES: Category[] = [
     icon: "Palette",
     services: [
       { slug: "sticker-design-sri-lanka", keyword: "sticker design sri lanka" },
+      { slug: "brochure-design-sri-lanka", keyword: "brochure design sri lanka" },
+      { slug: "flyer-design-sri-lanka", keyword: "flyer design sri lanka" },
+      { slug: "annual-report-design-sri-lanka", keyword: "annual report design sri lanka" },
+      { slug: "book-cover-design-sri-lanka", keyword: "book cover design sri lanka" },
+      { slug: "brand-identity-design-sri-lanka", keyword: "brand identity design sri lanka" },
+      { slug: "brand-style-guide-sri-lanka", keyword: "brand style guide sri lanka" },
+      { slug: "business-card-design-sri-lanka", keyword: "business card design sri lanka" },
+      { slug: "catalog-design-sri-lanka", keyword: "catalog design sri lanka" },
+      { slug: "email-design-sri-lanka", keyword: "email design sri lanka" },
+      { slug: "icon-design-sri-lanka", keyword: "icon design sri lanka" },
+      { slug: "interior-book-design-sri-lanka", keyword: "interior book design sri lanka" },
+      { slug: "label-design-sri-lanka", keyword: "label design sri lanka" },
+      { slug: "magazine-cover-design-sri-lanka", keyword: "magazine cover design sri lanka" },
+      { slug: "menu-design-sri-lanka", keyword: "menu design sri lanka" },
+      { slug: "poster-design-sri-lanka", keyword: "poster design sri lanka" },
+      { slug: "signage-design-sri-lanka", keyword: "signage design sri lanka" },
+      { slug: "social-media-post-design-sri-lanka", keyword: "social media post design sri lanka" },
+      { slug: "stationery-design-sri-lanka", keyword: "stationery design sri lanka" },
+      { slug: "thumbnail-design-sri-lanka", keyword: "thumbnail design sri lanka" },
+      { slug: "web-banner-design-sri-lanka", keyword: "web banner design sri lanka" },
       { slug: "brand-identity-sri-lanka", keyword: "brand identity sri lanka" },
       { slug: "corporate-branding-sri-lanka", keyword: "corporate branding sri lanka" },
       { slug: "logo-design-sri-lanka", keyword: "logo design sri lanka" },
@@ -423,6 +443,10 @@ export const CATEGORIES: Category[] = [
     icon: "Monitor",
     services: [
       { slug: "website-development-sri-lanka", keyword: "website development sri lanka" },
+      { slug: "website-design-sri-lanka", keyword: "website design sri lanka" },
+      { slug: "ecommerce-website-design-sri-lanka", keyword: "ecommerce website design sri lanka" },
+      { slug: "mobile-app-ui-design-sri-lanka", keyword: "mobile app ui design sri lanka" },
+      { slug: "ux-design-sri-lanka", keyword: "ux design sri lanka" },
       { slug: "ecommerce-website-sri-lanka", keyword: "ecommerce website sri lanka" },
       { slug: "wordpress-development-sri-lanka", keyword: "wordpress development sri lanka" },
       { slug: "landing-page-design-sri-lanka", keyword: "landing page design sri lanka" },
@@ -688,6 +712,26 @@ CATEGORIES.push({
   ],
   blog: [],
 });
+
+// Existing standalone services also belong in the shared navigation catalog.
+const STANDALONE_SERVICES: Record<string, ServicePage[]> = {
+  "digital-marketing-sri-lanka": [
+    { slug: "lead-follow-up-services-sri-lanka", keyword: "lead follow up services sri lanka" },
+  ],
+  "event-management-sri-lanka": [
+    { slug: "event-rentals-sri-lanka", keyword: "event rentals sri lanka" },
+  ],
+  "atl-advertising-sri-lanka": [
+    { slug: "advertising-in-colombo", keyword: "advertising in colombo" },
+  ],
+};
+for (const category of CATEGORIES) {
+  for (const service of STANDALONE_SERVICES[category.slug] ?? []) {
+    if (!category.services.some((existing) => existing.slug === service.slug)) {
+      category.services.push(service);
+    }
+  }
+}
 
 export function titleCase(s: string) {
   const ACRONYMS = new Set([

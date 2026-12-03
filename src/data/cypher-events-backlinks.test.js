@@ -75,7 +75,7 @@ test("every Event Management category page and event guide has a backlink withou
     .filter((path) => path.includes("event") || path.includes("exhibition") || path.includes("stage-setup"));
   const packagePages = Object.keys(EVENT_PACKAGE_PAGE_MAP);
   const scope = [...new Set([...categoryPages, ...eventGuides, ...packagePages])].sort();
-  expect(scope).toHaveLength(111);
+  expect(scope).toHaveLength(112);
 
   const missing = scope.filter((path) => {
     const suppliedCopyLink = EVENT_PACKAGE_PAGE_MAP[path]?.body.includes("https://cypherevents.lk");

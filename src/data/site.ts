@@ -116,6 +116,7 @@ export const CATEGORIES: Category[] = [
       { slug: "mice-events-sri-lanka", keyword: "mice events sri lanka" },
       { slug: "event-production-sri-lanka", keyword: "event production sri lanka" },
       { slug: "event-staffing-sri-lanka", keyword: "event staffing sri lanka" },
+      { slug: "ushering-girls-sri-lanka", keyword: "ushering girls sri lanka" },
       { slug: "opening-ceremony-sri-lanka", keyword: "opening ceremony sri lanka" },
       { slug: "press-conference-sri-lanka", keyword: "press conference sri lanka" },
       { slug: "event-sponsorship-sri-lanka", keyword: "event sponsorship sri lanka" },

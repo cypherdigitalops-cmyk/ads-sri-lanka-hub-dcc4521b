@@ -1,5 +1,6 @@
 // Add-only internal link sentences from PART 3 of lovable-build-brief-20-pages.md, keyed by pathname.
 export const BRIEF_EXISTING_LINKS: Record<string, string> = {
+ "/event-staffing-sri-lanka": "Need a front-of-house team? See how to hire [ushering girls in Sri Lanka](/ushering-girls-sri-lanka) for weddings, launches and corporate events.",
  "/photography-sri-lanka": "Explore specialist guides: [photo studios in Colombo](/photo-studios-colombo), [wedding photography](/wedding-photography-sri-lanka), [product photography](/product-photography-sri-lanka), [food photography](/food-photography-sri-lanka), [hotel photography](/hotel-photography-sri-lanka) and [corporate photography](/corporate-photography-sri-lanka), or compare [photographers in Sri Lanka](/photographers-sri-lanka).",
  "/event-photography-sri-lanka": "Planning a family celebration? See [birthday photography](/birthday-photography-sri-lanka), [wedding photography](/wedding-photography-sri-lanka) and aerial [drone photography](/drone-photography-sri-lanka).",
  "/drone-videography-sri-lanka": "Need still images too? Read about [drone photography in Sri Lanka](/drone-photography-sri-lanka).",

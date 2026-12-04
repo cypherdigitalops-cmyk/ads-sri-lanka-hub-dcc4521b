@@ -419,6 +419,7 @@ import { Route as UniformPrintingSriLankaRouteImport } from './routes/uniform-pr
 import { Route as UniversityEventsSriLankaRouteImport } from './routes/university-events-sri-lanka'
 import { Route as UplightingSriLankaRouteImport } from './routes/uplighting-sri-lanka'
 import { Route as UsbPrintingSriLankaRouteImport } from './routes/usb-printing-sri-lanka'
+import { Route as UsheringGirlsSriLankaRouteImport } from './routes/ushering-girls-sri-lanka'
 import { Route as UvPrintingSriLankaRouteImport } from './routes/uv-printing-sri-lanka'
 import { Route as UxDesignSriLankaRouteImport } from './routes/ux-design-sri-lanka'
 import { Route as ValetParkingSriLankaRouteImport } from './routes/valet-parking-sri-lanka'
@@ -2849,6 +2850,11 @@ const UsbPrintingSriLankaRoute = UsbPrintingSriLankaRouteImport.update({
   path: '/usb-printing-sri-lanka',
   getParentRoute: () => rootRouteImport,
 } as any)
+const UsheringGirlsSriLankaRoute = UsheringGirlsSriLankaRouteImport.update({
+  id: '/ushering-girls-sri-lanka',
+  path: '/ushering-girls-sri-lanka',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const UvPrintingSriLankaRoute = UvPrintingSriLankaRouteImport.update({
   id: '/uv-printing-sri-lanka',
   path: '/uv-printing-sri-lanka',
@@ -4329,6 +4335,7 @@ export interface FileRoutesByFullPath {
   '/university-events-sri-lanka': typeof UniversityEventsSriLankaRoute
   '/uplighting-sri-lanka': typeof UplightingSriLankaRoute
   '/usb-printing-sri-lanka': typeof UsbPrintingSriLankaRoute
+  '/ushering-girls-sri-lanka': typeof UsheringGirlsSriLankaRoute
   '/uv-printing-sri-lanka': typeof UvPrintingSriLankaRoute
   '/ux-design-sri-lanka': typeof UxDesignSriLankaRoute
   '/valet-parking-sri-lanka': typeof ValetParkingSriLankaRoute
@@ -4925,6 +4932,7 @@ export interface FileRoutesByTo {
   '/university-events-sri-lanka': typeof UniversityEventsSriLankaRoute
   '/uplighting-sri-lanka': typeof UplightingSriLankaRoute
   '/usb-printing-sri-lanka': typeof UsbPrintingSriLankaRoute
+  '/ushering-girls-sri-lanka': typeof UsheringGirlsSriLankaRoute
   '/uv-printing-sri-lanka': typeof UvPrintingSriLankaRoute
   '/ux-design-sri-lanka': typeof UxDesignSriLankaRoute
   '/valet-parking-sri-lanka': typeof ValetParkingSriLankaRoute
@@ -5522,6 +5530,7 @@ export interface FileRoutesById {
   '/university-events-sri-lanka': typeof UniversityEventsSriLankaRoute
   '/uplighting-sri-lanka': typeof UplightingSriLankaRoute
   '/usb-printing-sri-lanka': typeof UsbPrintingSriLankaRoute
+  '/ushering-girls-sri-lanka': typeof UsheringGirlsSriLankaRoute
   '/uv-printing-sri-lanka': typeof UvPrintingSriLankaRoute
   '/ux-design-sri-lanka': typeof UxDesignSriLankaRoute
   '/valet-parking-sri-lanka': typeof ValetParkingSriLankaRoute
@@ -6120,6 +6129,7 @@ export interface FileRouteTypes {
     | '/university-events-sri-lanka'
     | '/uplighting-sri-lanka'
     | '/usb-printing-sri-lanka'
+    | '/ushering-girls-sri-lanka'
     | '/uv-printing-sri-lanka'
     | '/ux-design-sri-lanka'
     | '/valet-parking-sri-lanka'
@@ -6716,6 +6726,7 @@ export interface FileRouteTypes {
     | '/university-events-sri-lanka'
     | '/uplighting-sri-lanka'
     | '/usb-printing-sri-lanka'
+    | '/ushering-girls-sri-lanka'
     | '/uv-printing-sri-lanka'
     | '/ux-design-sri-lanka'
     | '/valet-parking-sri-lanka'
@@ -7312,6 +7323,7 @@ export interface FileRouteTypes {
     | '/university-events-sri-lanka'
     | '/uplighting-sri-lanka'
     | '/usb-printing-sri-lanka'
+    | '/ushering-girls-sri-lanka'
     | '/uv-printing-sri-lanka'
     | '/ux-design-sri-lanka'
     | '/valet-parking-sri-lanka'
@@ -7909,6 +7921,7 @@ export interface RootRouteChildren {
   UniversityEventsSriLankaRoute: typeof UniversityEventsSriLankaRoute
   UplightingSriLankaRoute: typeof UplightingSriLankaRoute
   UsbPrintingSriLankaRoute: typeof UsbPrintingSriLankaRoute
+  UsheringGirlsSriLankaRoute: typeof UsheringGirlsSriLankaRoute
   UvPrintingSriLankaRoute: typeof UvPrintingSriLankaRoute
   UxDesignSriLankaRoute: typeof UxDesignSriLankaRoute
   ValetParkingSriLankaRoute: typeof ValetParkingSriLankaRoute
@@ -10967,6 +10980,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof UsbPrintingSriLankaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/ushering-girls-sri-lanka': {
+      id: '/ushering-girls-sri-lanka'
+      path: '/ushering-girls-sri-lanka'
+      fullPath: '/ushering-girls-sri-lanka'
+      preLoaderRoute: typeof UsheringGirlsSriLankaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/uv-printing-sri-lanka': {
       id: '/uv-printing-sri-lanka'
       path: '/uv-printing-sri-lanka'
@@ -12689,6 +12709,7 @@ const rootRouteChildren: RootRouteChildren = {
   UniversityEventsSriLankaRoute: UniversityEventsSriLankaRoute,
   UplightingSriLankaRoute: UplightingSriLankaRoute,
   UsbPrintingSriLankaRoute: UsbPrintingSriLankaRoute,
+  UsheringGirlsSriLankaRoute: UsheringGirlsSriLankaRoute,
   UvPrintingSriLankaRoute: UvPrintingSriLankaRoute,
   UxDesignSriLankaRoute: UxDesignSriLankaRoute,
   ValetParkingSriLankaRoute: ValetParkingSriLankaRoute,

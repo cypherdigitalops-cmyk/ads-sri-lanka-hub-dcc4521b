@@ -1,3 +1,4 @@
+import { EVENT_STAFF_PAGES } from "./event-staff-pages.ts";
 import { describe, expect, test } from "bun:test";
 import { CYPHER_EVENTS_BACKLINKS, CYPHER_EVENTS_HOME_BACKLINKS, getEventBacklink } from "./cypher-events-backlinks";
 import { EVENT_PACKAGE_PAGE_MAP } from "./cypher-events-package";
@@ -75,10 +76,10 @@ test("every Event Management category page and event guide has a backlink withou
     .filter((path) => path.includes("event") || path.includes("exhibition") || path.includes("stage-setup"));
   const packagePages = Object.keys(EVENT_PACKAGE_PAGE_MAP);
   const scope = [...new Set([...categoryPages, ...eventGuides, ...packagePages])].sort();
-  expect(scope).toHaveLength(112);
+  expect(scope).toHaveLength(113);
 
   const missing = scope.filter((path) => {
-    const suppliedCopyLink = EVENT_PACKAGE_PAGE_MAP[path]?.body.includes("https://cypherevents.lk");
+    const suppliedCopyLink = (EVENT_PACKAGE_PAGE_MAP[path] ?? EVENT_STAFF_PAGES.find((p) => p.path === path))?.body.includes("https://cypherevents.lk");
     return !getEventBacklink(path) && !suppliedCopyLink;
   });
   expect(missing).toEqual([]);

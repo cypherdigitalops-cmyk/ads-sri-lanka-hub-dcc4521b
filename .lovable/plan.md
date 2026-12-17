@@ -78,7 +78,7 @@ Semrush has no recorded volume for most "[platform] ads sri lanka" phrases. That
 
 ### 4.2 Sixteen service pages (target 1,400–1,700 words each)
 - Unique title and description per page built around its researched keyword (for example the Agency page targets "social media agency Sri Lanka" and "social media marketing companies in Sri Lanka").
-- Replace the shared pattern with page-specific sections: what the service is in one clear paragraph, how it works step by step, formats and placements for that platform, who it suits, what to prepare before starting, how to judge a provider, common mistakes, how it compares to the nearest alternative.
+- Keep the existing copy and add page-specific sections on top of it: what the service is in one clear paragraph, how it works step by step, formats and placements for that platform, who it suits, what to prepare before starting, how to judge a provider, common mistakes, how it compares to the nearest alternative.
 - Platform-specific additions: Ads Manager walkthroughs on Facebook/Instagram/TikTok ads pages; "boost vs ads" on Facebook pages; influencer tiers and how to brief on the influencer page; Reels and Stories on Instagram.
 - 6–8 unique FAQs per page with FAQ markup. Add FAQ markup to Post Design and remove the price from its description.
 
@@ -100,7 +100,8 @@ Semrush has no recorded volume for most "[platform] ads sri lanka" phrases. That
 - Refresh the cluster's entries in llms.txt with the new descriptions and update sitemap dates.
 
 ### 4.6 What stays the same
-- All page addresses.
+- **No page is deleted, merged or redirected.** All 31 pages and their addresses stay.
+- **Existing wording stays.** Pages are strengthened by adding sections, FAQs and links; only titles, descriptions and the two faulty main headings are reworded.
 - Call, WhatsApp and quote buttons on these pages stay on 077 143 7707.
 - The existing external links on these pages (Cypher Digital social media link on its 10 pages, the graphic designer jobs link) stay as they are, with no duplicates added.
 - Information-hub tone: no prices, no blanks to fill in, no claims about specific results. Any Sri Lanka statistic is only used if it can be sourced; otherwise it is left out.
@@ -114,7 +115,7 @@ Semrush has no recorded volume for most "[platform] ads sri lanka" phrases. That
 6. Check every page in the preview on desktop and mobile: word count, one main heading, unique title/description, FAQs showing, hub link visible, correct phone number.
 
 ## Technical details
-- Move the 31 pages off the generated pattern in `src/data/digital-marketing-content.ts` to hand-written entries in a new browser-safe, pathname-keyed module (e.g. `src/data/social-media-cluster-content.ts`) consumed by the existing `DigitalMarketingGuide` renderer and the standalone routes; other clusters keep the current generator.
+- Keep the current generated guide from `src/data/digital-marketing-content.ts` on each page and add hand-written extra sections, FAQs and meta overrides from a new browser-safe, pathname-keyed module (e.g. `src/data/social-media-cluster-content.ts`) consumed by the existing `DigitalMarketingGuide` renderer and the standalone routes; other clusters keep the current generator.
 - Per-page `title`, `description`, `h1`, body blocks (headings limited to levels the shared Markdown renderer supports), FAQs and schema come from that module; route `head()` reads from it.
 - Hub cluster block: new small component rendered on the hub route only.
 - Inbound add-only link sentences go in `src/data/brief-existing-links.ts`; for brief-style pages the link is authored in the page body, since that renderer does not mount `BriefExistingLink`.

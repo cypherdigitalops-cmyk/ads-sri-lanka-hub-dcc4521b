@@ -4,8 +4,8 @@ import { ServicePageTemplate } from "@/components/site/Templates";
 import { CATEGORIES, SITE } from "@/data/site";
 
 const CAT = CATEGORIES.find((x) => x.slug === "email-sms-marketing-sri-lanka")!;
-const TITLE = "WhatsApp Marketing Sri Lanka | Services & Planning Guide";
-const DESC = "Explore whatsapp marketing in Sri Lanka: service scope, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "WhatsApp Marketing Sri Lanka | Business App, Broadcasts & API";
+const DESC = "WhatsApp marketing in Sri Lanka explained: WhatsApp Business app vs Business Platform, catalogues, broadcasts, opt-in rules and how to handle enquiries well.";
 
 export const Route = createFileRoute("/whatsapp-marketing-sri-lanka")({
   head: () => ({

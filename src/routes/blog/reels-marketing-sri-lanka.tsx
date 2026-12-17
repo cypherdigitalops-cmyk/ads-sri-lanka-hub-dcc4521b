@@ -5,8 +5,8 @@ import { CATEGORIES, SITE } from "@/data/site";
 import { CypherSocialBacklink } from "@/components/site/CypherSocialBacklink";
 
 const CAT = CATEGORIES.find((x) => x.slug === "social-media-marketing-sri-lanka")!;
-const TITLE = "Reels Marketing Sri Lanka | Practical Business Guide";
-const DESC = "Explore reels marketing in Sri Lanka: practical steps, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "Reels Marketing in Sri Lanka: Ideas, Structure and Posting Tips";
+const DESC = "A practical guide to Reels marketing in Sri Lanka: how to structure a short video, ideas for local businesses, a filming checklist, captions and what to measure.";
 
 export const Route = createFileRoute("/blog/reels-marketing-sri-lanka")({
   head: () => ({

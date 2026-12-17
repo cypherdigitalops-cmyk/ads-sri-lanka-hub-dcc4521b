@@ -4,8 +4,8 @@ import { CustomBlogArticle } from "@/components/site/CustomBlogArticle";
 import { SITE } from "@/data/site";
 
 const SLUG = "blog/how-to-run-tiktok-ads-in-sri-lanka-step-by-step";
-const TITLE = "TikTok Ads Setup Sri Lanka | Practical Business Guide";
-const DESC = "Explore tiktok ads setup in Sri Lanka: practical steps, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "How to Run TikTok Ads in Sri Lanka: Step-by-Step Setup";
+const DESC = "Set up TikTok ads step by step: what to prepare, creating an Ads Manager account, campaign, ad group and ad settings, launch checklist and first-week review.";
 
 const PRIMARY_ANCHOR = {
   href: "/tiktok-marketing-sri-lanka",

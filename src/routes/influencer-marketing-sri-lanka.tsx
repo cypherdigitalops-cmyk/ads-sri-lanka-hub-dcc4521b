@@ -4,8 +4,8 @@ import { ServicePageTemplate } from "@/components/site/Templates";
 import { CATEGORIES, SITE } from "@/data/site";
 
 const CAT = CATEGORIES.find((x) => x.slug === "social-media-marketing-sri-lanka")!;
-const TITLE = "Influencer Marketing Sri Lanka | Services & Planning Guide";
-const DESC = "Explore influencer marketing in Sri Lanka: service scope, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "Influencer Marketing Sri Lanka | Working With Sri Lankan Influencers";
+const DESC = "How influencer marketing works in Sri Lanka: types of influencers, how to shortlist and brief creators, agreements, disclosure and how to measure a campaign.";
 
 export const Route = createFileRoute("/influencer-marketing-sri-lanka")({
   head: () => ({

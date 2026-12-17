@@ -4,8 +4,8 @@ import { ServicePageTemplate } from "@/components/site/Templates";
 import { CATEGORIES, SITE } from "@/data/site";
 
 const CAT = CATEGORIES.find((x) => x.slug === "social-media-marketing-sri-lanka")!;
-const TITLE = "TikTok Ads Sri Lanka | Services & Planning Guide";
-const DESC = "Explore tiktok ads in Sri Lanka: service scope, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "TikTok Ads Sri Lanka | Formats, Ads Manager & Creative Tips";
+const DESC = "TikTok ads in Sri Lanka explained: In-Feed and Spark Ads, how TikTok Ads Manager is organised, creative that works and what to confirm before you start.";
 
 export const Route = createFileRoute("/tiktok-ads-sri-lanka")({
   head: () => ({

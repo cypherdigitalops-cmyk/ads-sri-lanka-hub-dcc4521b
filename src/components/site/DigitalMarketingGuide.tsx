@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { digitalGuideSchema, getDigitalGuide } from "@/data/digital-marketing-content";
+import { ClusterSections, InlineLinks } from "./ClusterSections";
 
 export function DigitalMarketingGuide({ path, showFaqs = true }: { path: string; showFaqs?: boolean }) {
   const guide = getDigitalGuide(path);
@@ -8,12 +9,14 @@ export function DigitalMarketingGuide({ path, showFaqs = true }: { path: string;
     <section className="mx-auto max-w-3xl px-4 py-12" aria-label={`${guide.label} planning guide`}>
       <h2 className="text-2xl font-bold sm:text-3xl">{guide.label} in Sri Lanka: planning and practical answers</h2>
       <p className="mt-5 text-base leading-relaxed text-foreground">{guide.answer}</p>
+      {guide.hubLink ? <p className="mt-4 text-base leading-relaxed text-muted-foreground" data-hub-link><InlineLinks text={guide.hubLink} /></p> : null}
       {guide.sections.map(section => (
         <div key={section.heading} className="mt-9">
           <h3 className="text-xl font-semibold">{section.heading}</h3>
           {section.paragraphs.map(p => <p key={p} className="mt-4 text-base leading-relaxed text-muted-foreground">{p}</p>)}
         </div>
       ))}
+      {guide.extraSections?.length ? <ClusterSections sections={guide.extraSections} /> : null}
       <nav aria-label="Related marketing services" className="mt-9 border-y border-border py-5">
         <h3 className="font-semibold">Related services and next steps</h3>
         <ul className="mt-3 space-y-2">

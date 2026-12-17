@@ -4,8 +4,8 @@ import { Hero } from "@/components/site/Templates";
 import { DigitalMarketingGuide } from "@/components/site/DigitalMarketingGuide";
 import { CTASection } from "@/components/site/CTASection";
 import { SITE } from "@/data/site";
-const TITLE = "Facebook Ads Costs Sri Lanka | Budget & Fee Guide";
-const DESC = "Understand facebook ads costs in Sri Lanka: media spend, management fees, creative costs and qualified-lead measurement. Compare an itemised quote.";
+const TITLE = "Facebook Ads Cost Sri Lanka | What Shapes Your Budget";
+const DESC = "Understand what Facebook ads cost in Sri Lanka: how the auction works, media spend vs management fees, what raises or lowers cost and how to set a test budget.";
 export const Route = createFileRoute("/facebook-ads-cost-sri-lanka")({
  head: () => ({ meta: [
   { title: TITLE }, { name: "description", content: DESC },

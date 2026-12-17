@@ -4,8 +4,8 @@ import { BlogArticleTemplate } from "@/components/site/Templates";
 import { CATEGORIES, SITE } from "@/data/site";
 
 const CAT = CATEGORIES.find((x) => x.slug === "digital-marketing-sri-lanka")!;
-const TITLE = "Facebook Advertising Sri Lanka | Practical Business Guide";
-const DESC = "Explore facebook advertising in Sri Lanka: practical steps, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "Facebook Advertising in Sri Lanka: Planning Your First Campaign";
+const DESC = "Plan a first Facebook advertising campaign in Sri Lanka: pre-launch checklist, choosing an objective, building an audience, writing the ad and fixing weak results.";
 
 export const Route = createFileRoute("/blog/facebook-advertising-sri-lanka")({
   head: () => ({

@@ -5,8 +5,8 @@ import { CATEGORIES, SITE } from "@/data/site";
 import { CypherSocialBacklink } from "@/components/site/CypherSocialBacklink";
 
 const CAT = CATEGORIES.find((x) => x.slug === "digital-marketing-sri-lanka")!;
-const TITLE = "Social Media Advertising Sri Lanka | Practical Business Guide";
-const DESC = "Explore social media advertising in Sri Lanka: practical steps, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "Social Media Advertising in Sri Lanka: Platforms and Ad Types Compared";
+const DESC = "Compare social media advertising options in Sri Lanka: Facebook, Instagram, TikTok, LinkedIn and YouTube ads, objectives, the funnel and how to split a first budget.";
 
 export const Route = createFileRoute("/blog/social-media-advertising-sri-lanka")({
   head: () => ({

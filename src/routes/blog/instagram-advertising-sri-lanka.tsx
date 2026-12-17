@@ -5,8 +5,8 @@ import { CATEGORIES, SITE } from "@/data/site";
 import { CypherSocialBacklink } from "@/components/site/CypherSocialBacklink";
 
 const CAT = CATEGORIES.find((x) => x.slug === "digital-marketing-sri-lanka")!;
-const TITLE = "Instagram Advertising Sri Lanka | Practical Business Guide";
-const DESC = "Explore instagram advertising in Sri Lanka: practical steps, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "Instagram Advertising in Sri Lanka: Creative and Campaign Guide";
+const DESC = "A practical guide to Instagram advertising in Sri Lanka: creative specifications by placement, a production checklist, audience ideas and how to read results.";
 
 export const Route = createFileRoute("/blog/instagram-advertising-sri-lanka")({
   head: () => ({

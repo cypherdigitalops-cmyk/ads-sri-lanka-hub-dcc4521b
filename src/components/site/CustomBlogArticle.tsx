@@ -276,7 +276,7 @@ export function CustomBlogArticle({
           <div className="mt-5 inline-flex items-center gap-2 rounded-full border border-primary-foreground/20 bg-primary-foreground/10 px-3 py-1 text-xs font-medium text-accent">
             <Sparkles className="h-3.5 w-3.5" /> {kicker}
           </div>
-          <h1 className="mt-4 max-w-4xl text-3xl font-bold leading-tight sm:text-5xl">{digitalGuide?.title ?? title}</h1>
+          <h1 className="mt-4 max-w-4xl text-3xl font-bold leading-tight sm:text-5xl">{digitalGuide?.h1 ?? digitalGuide?.title ?? title}</h1>
           <p className="mt-5 max-w-2xl text-base text-primary-foreground/85 sm:text-lg">{digitalGuide?.answer ?? intro}</p>
           <CypherEventsContextLink path={`/${slug}`} className="mt-4 max-w-2xl text-base leading-relaxed text-primary-foreground/85 sm:text-lg" />
           <BriefExistingLink path={`/${slug}`} className="mt-4 max-w-2xl text-base leading-relaxed text-primary-foreground/85 sm:text-lg" />

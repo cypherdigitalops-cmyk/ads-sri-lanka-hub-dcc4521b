@@ -4,8 +4,8 @@ import { BlogArticleTemplate } from "@/components/site/Templates";
 import { CATEGORIES, SITE } from "@/data/site";
 
 const CAT = CATEGORIES.find((x) => x.slug === "video-production-sri-lanka")!;
-const TITLE = "YouTube Video Marketing Sri Lanka | Practical Business Guide";
-const DESC = "Explore youtube video marketing in Sri Lanka: practical steps, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "YouTube Video Marketing in Sri Lanka: Planning a Content Series";
+const DESC = "Plan YouTube video marketing in Sri Lanka: choosing topics from customer questions, a simple script outline, publishing checklist and reusing each video elsewhere.";
 
 export const Route = createFileRoute("/blog/youtube-video-marketing-sri-lanka")({
   head: () => ({

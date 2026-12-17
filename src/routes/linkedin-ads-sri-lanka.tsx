@@ -4,8 +4,8 @@ import { ServicePageTemplate } from "@/components/site/Templates";
 import { CATEGORIES, SITE } from "@/data/site";
 
 const CAT = CATEGORIES.find((x) => x.slug === "social-media-marketing-sri-lanka")!;
-const TITLE = "LinkedIn Ads Sri Lanka | Services & Planning Guide";
-const DESC = "Explore linkedin ads in Sri Lanka: service scope, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "LinkedIn Ads Sri Lanka | B2B Advertising Formats & Targeting";
+const DESC = "LinkedIn ads in Sri Lanka explained: Sponsored Content, Message Ads and Lead Gen Forms, professional targeting, when LinkedIn is worth it and how to plan a campaign.";
 
 export const Route = createFileRoute("/linkedin-ads-sri-lanka")({
   head: () => ({

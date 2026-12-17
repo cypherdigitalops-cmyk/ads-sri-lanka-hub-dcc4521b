@@ -1,4 +1,5 @@
 import { CATEGORIES, SITE } from "./site";
+import { getClusterPage, type ClusterSection } from "./social-media-cluster-content";
 
 export type DigitalTopic = {
   label: string;
@@ -18,6 +19,10 @@ export type DigitalGuide = {
   faqs: { q: string; a: string }[];
   links: { href: string; label: string }[];
   sources: { href: string; label: string }[];
+  /** Hand-written additions for the Social Media Marketing cluster. */
+  h1?: string;
+  hubLink?: string;
+  extraSections?: ClusterSection[];
 };
 
 // Editorial definitions, not promises of delivery, platform eligibility or prices.
@@ -232,7 +237,18 @@ function makeGuide(entry: typeof entries[number]): DigitalGuide | undefined {
 export const DIGITAL_GUIDES = new Map<string, DigitalGuide>();
 for (const entry of entries) {
   const guide = makeGuide(entry);
-  if (guide) DIGITAL_GUIDES.set(entry.path, guide);
+  if (!guide) continue;
+  const extra = getClusterPage(entry.path);
+  if (extra) {
+    guide.title = extra.title;
+    guide.description = extra.description;
+    guide.extraSections = extra.sections;
+    if (extra.h1) guide.h1 = extra.h1;
+    if (extra.hubLink) guide.hubLink = extra.hubLink;
+    const known = new Set(guide.faqs.map(f => f.q.toLowerCase()));
+    guide.faqs = [...guide.faqs, ...extra.faqs.filter(f => !known.has(f.q.toLowerCase()))];
+  }
+  DIGITAL_GUIDES.set(entry.path, guide);
 }
 
 export function getDigitalGuide(pathname: string) {

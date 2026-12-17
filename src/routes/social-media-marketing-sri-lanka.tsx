@@ -2,10 +2,11 @@ import { createFileRoute } from "@tanstack/react-router";
 import { PageShell } from "@/components/site/PageShell";
 import { CategoryHubTemplate } from "@/components/site/Templates";
 import { CATEGORIES, SITE } from "@/data/site";
+import { SocialClusterLinks } from "@/components/site/SocialClusterLinks";
 
 const CAT = CATEGORIES.find((x) => x.slug === "social-media-marketing-sri-lanka")!;
-const TITLE = "Social Media Marketing Sri Lanka | Services & Planning Guide";
-const DESC = "Explore social media marketing in Sri Lanka: service scope, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "Social Media Marketing Sri Lanka | Platforms, Services & Guides";
+const DESC = "Social media marketing in Sri Lanka explained: Facebook, Instagram, TikTok, LinkedIn, YouTube and WhatsApp, what a monthly service covers and how to choose a provider.";
 
 export const Route = createFileRoute("/social-media-marketing-sri-lanka")({
   head: () => ({
@@ -23,6 +24,7 @@ export const Route = createFileRoute("/social-media-marketing-sri-lanka")({
   component: () => (
     <PageShell>
       <CategoryHubTemplate category={CAT} />
+      <SocialClusterLinks />
       <section className="mx-auto max-w-3xl px-4 pb-14 text-sm text-muted-foreground">
         <p>
           Looking for a broader view of the market? Read this guide on{" "}

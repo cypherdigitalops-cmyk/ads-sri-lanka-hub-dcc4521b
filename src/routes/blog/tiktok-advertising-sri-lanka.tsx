@@ -4,8 +4,8 @@ import { BlogArticleTemplate } from "@/components/site/Templates";
 import { CATEGORIES, SITE } from "@/data/site";
 
 const CAT = CATEGORIES.find((x) => x.slug === "digital-marketing-sri-lanka")!;
-const TITLE = "TikTok Advertising Sri Lanka | Practical Business Guide";
-const DESC = "Explore tiktok advertising in Sri Lanka: practical steps, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "TikTok Advertising in Sri Lanka: Is It Right for Your Business?";
+const DESC = "Decide whether TikTok advertising suits your Sri Lankan business: who it reaches, a readiness checklist, creative principles, and how to test with a small budget.";
 
 export const Route = createFileRoute("/blog/tiktok-advertising-sri-lanka")({
   head: () => ({

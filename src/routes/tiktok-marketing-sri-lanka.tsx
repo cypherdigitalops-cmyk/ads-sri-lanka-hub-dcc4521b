@@ -4,8 +4,8 @@ import { ServicePageTemplate } from "@/components/site/Templates";
 import { CATEGORIES, SITE } from "@/data/site";
 
 const CAT = CATEGORIES.find((x) => x.slug === "digital-marketing-sri-lanka")!;
-const TITLE = "TikTok Marketing Sri Lanka | Services & Planning Guide";
-const DESC = "Explore tiktok marketing in Sri Lanka: service scope, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "TikTok Marketing Sri Lanka | Content Ideas & Account Growth";
+const DESC = "TikTok marketing in Sri Lanka explained: how the For You feed works, setting up a business account, video ideas, trends, posting routine and working with creators.";
 
 export const Route = createFileRoute("/tiktok-marketing-sri-lanka")({
   head: () => ({

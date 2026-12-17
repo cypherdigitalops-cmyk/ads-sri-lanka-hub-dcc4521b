@@ -4,6 +4,8 @@ import { SITE } from "@/data/site";
 import { Hero, Bullets, FAQ } from "@/components/site/Templates";
 import { MidContentWhatsAppCTA, CTASection } from "@/components/site/CTASection";
 import { ArrowRight, Printer } from "lucide-react";
+import { ClusterSections, InlineLinks } from "./ClusterSections";
+import type { ClusterSection } from "@/data/social-media-cluster-content";
 
 export type DesignFAQ = { q: string; a: string };
 export type DesignLongFormSection = { h2: string; paragraphs: string[] };
@@ -27,6 +29,12 @@ export type DesignSubService = {
   longForm?: DesignLongFormSection[];
   /** Optional backlink to design jobs / careers page. */
   jobLink?: { href: string; label: string };
+  /** Optional add-only sentence with [label](/path) links, shown after "Who Needs". */
+  contextLink?: string;
+  /** Optional extra sections (lists, steps, tables) rendered after the long-form body. */
+  extraSections?: ClusterSection[];
+  /** Emit FAQPage structured data for the FAQs. */
+  faqSchema?: boolean;
 };
 
 const RELATED = [
@@ -185,6 +193,7 @@ export function DesignSubServicePage({ data }: { data: DesignSubService }) {
         <p className="mt-4 text-muted-foreground">{data.whatIs}</p>
         <h2 className="mt-10 text-2xl font-bold sm:text-3xl">Who Needs {data.h1}?</h2>
         <p className="mt-4 text-muted-foreground">{data.whoNeeds}</p>
+        {data.contextLink ? <p className="mt-4 text-muted-foreground" data-hub-link><InlineLinks text={data.contextLink} /></p> : null}
         {data.jobLink ? (
           <p className="mt-4 text-muted-foreground">
             Looking for talented teams or new opportunities? Browse the latest{" "}
@@ -216,11 +225,28 @@ export function DesignSubServicePage({ data }: { data: DesignSubService }) {
         </section>
       ) : null}
 
+      {data.extraSections?.length ? (
+        <section className="mx-auto max-w-3xl px-4 pb-8">
+          <ClusterSections sections={data.extraSections} level="h2" />
+        </section>
+      ) : null}
+
       <Bullets title={`What's included in our ${data.h1} service`} items={data.included} />
 
       <MidContentWhatsAppCTA service={data.h1} />
 
       <FAQ items={data.faqs} />
+      {data.faqSchema ? (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "@id": `${SITE.url}/${data.slug}#faqs`,
+            mainEntity: data.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+          }) }}
+        />
+      ) : null}
 
       <section className="mx-auto max-w-7xl px-4 py-12">
         <h2 className="text-2xl font-bold sm:text-3xl">Related Graphic Design Services</h2>

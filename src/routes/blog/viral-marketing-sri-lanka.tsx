@@ -4,8 +4,8 @@ import { BlogArticleTemplate } from "@/components/site/Templates";
 import { CATEGORIES, SITE } from "@/data/site";
 
 const CAT = CATEGORIES.find((x) => x.slug === "social-media-marketing-sri-lanka")!;
-const TITLE = "Viral Marketing Sri Lanka | Practical Business Guide";
-const DESC = "Explore viral marketing in Sri Lanka: practical steps, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "Viral Marketing in Sri Lanka: What Makes Content Spread";
+const DESC = "What viral marketing really means for Sri Lankan brands: why people share, how to design shareable content, the risks involved and how to make use of a spike.";
 
 export const Route = createFileRoute("/blog/viral-marketing-sri-lanka")({
   head: () => ({

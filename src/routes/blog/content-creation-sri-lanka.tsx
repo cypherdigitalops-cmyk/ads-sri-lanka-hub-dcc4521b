@@ -5,8 +5,8 @@ import { CATEGORIES, SITE } from "@/data/site";
 import { CypherSocialBacklink } from "@/components/site/CypherSocialBacklink";
 
 const CAT = CATEGORIES.find((x) => x.slug === "social-media-marketing-sri-lanka")!;
-const TITLE = "Content Creation Sri Lanka | Practical Business Guide";
-const DESC = "Explore content creation in Sri Lanka: practical steps, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "Content Creation in Sri Lanka: Formats, Workflow and Calendar";
+const DESC = "A practical guide to content creation in Sri Lanka: content pillars, formats, a weekly workflow, a sample calendar, basic equipment and working with creators.";
 
 export const Route = createFileRoute("/blog/content-creation-sri-lanka")({
   head: () => ({

@@ -4,8 +4,8 @@ import { ServicePageTemplate } from "@/components/site/Templates";
 import { CATEGORIES, SITE } from "@/data/site";
 
 const CAT = CATEGORIES.find((x) => x.slug === "digital-marketing-sri-lanka")!;
-const TITLE = "LinkedIn Marketing Sri Lanka | Services & Planning Guide";
-const DESC = "Explore linkedin marketing in Sri Lanka: service scope, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "LinkedIn Marketing Sri Lanka | Company Pages & B2B Content";
+const DESC = "LinkedIn marketing in Sri Lanka explained: optimising a company page, content for decision makers, employee advocacy, personal profiles and measuring B2B results.";
 
 export const Route = createFileRoute("/linkedin-marketing-sri-lanka")({
   head: () => ({

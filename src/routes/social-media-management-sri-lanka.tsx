@@ -4,8 +4,8 @@ import { ServicePageTemplate } from "@/components/site/Templates";
 import { CATEGORIES, SITE } from "@/data/site";
 
 const CAT = CATEGORIES.find((x) => x.slug === "social-media-marketing-sri-lanka")!;
-const TITLE = "Social Media Management Sri Lanka | Services & Planning Guide";
-const DESC = "Explore social media management in Sri Lanka: service scope, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "Social Media Management Sri Lanka | Scope, Process & Checklist";
+const DESC = "What social media management covers in Sri Lanka: content calendars, posting, replies and reporting, how the monthly process runs and how to compare managers.";
 
 export const Route = createFileRoute("/social-media-management-sri-lanka")({
   head: () => ({

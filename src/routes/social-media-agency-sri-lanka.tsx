@@ -5,8 +5,8 @@ import { CATEGORIES, SITE } from "@/data/site";
 import { CypherSocialBacklink } from "@/components/site/CypherSocialBacklink";
 
 const CAT = CATEGORIES.find((x) => x.slug === "social-media-marketing-sri-lanka")!;
-const TITLE = "Choosing a Social Media Agency Sri Lanka | Services & Planning Guide";
-const DESC = "Explore choosing a social media agency in Sri Lanka: service scope, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "Social Media Agency Sri Lanka | How to Compare & Choose";
+const DESC = "Looking for a social media agency in Sri Lanka? Compare agency types, services, questions to ask, contract points and warning signs before you choose a company.";
 
 export const Route = createFileRoute("/social-media-agency-sri-lanka")({
   head: () => ({

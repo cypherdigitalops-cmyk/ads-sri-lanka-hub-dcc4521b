@@ -5,8 +5,8 @@ import { CATEGORIES, SITE } from "@/data/site";
 import { CypherSocialBacklink } from "@/components/site/CypherSocialBacklink";
 
 const CAT = CATEGORIES.find((x) => x.slug === "social-media-marketing-sri-lanka")!;
-const TITLE = "Community Management Sri Lanka | Practical Business Guide";
-const DESC = "Explore community management in Sri Lanka: practical steps, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "Community Management in Sri Lanka: Replies, Reviews and Moderation";
+const DESC = "A practical guide to community management in Sri Lanka: response times, tone, handling complaints, moderation rules, saved replies and what to track each week.";
 
 export const Route = createFileRoute("/blog/community-management-sri-lanka")({
   head: () => ({

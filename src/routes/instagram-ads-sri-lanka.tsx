@@ -4,8 +4,8 @@ import { ServicePageTemplate } from "@/components/site/Templates";
 import { CATEGORIES, SITE } from "@/data/site";
 
 const CAT = CATEGORIES.find((x) => x.slug === "social-media-marketing-sri-lanka")!;
-const TITLE = "Instagram Ads Sri Lanka | Services & Planning Guide";
-const DESC = "Explore instagram ads in Sri Lanka: service scope, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "Instagram Ads Sri Lanka | Formats, Placements & Setup Guide";
+const DESC = "Instagram ads in Sri Lanka explained: Feed, Stories, Reels and Explore placements, creative sizes, setup through Meta Ads Manager and what to check with a provider.";
 
 export const Route = createFileRoute("/instagram-ads-sri-lanka")({
   head: () => ({

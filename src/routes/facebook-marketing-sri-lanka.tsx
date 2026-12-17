@@ -4,8 +4,8 @@ import { ServicePageTemplate } from "@/components/site/Templates";
 import { CATEGORIES, SITE } from "@/data/site";
 
 const CAT = CATEGORIES.find((x) => x.slug === "digital-marketing-sri-lanka")!;
-const TITLE = "Facebook Marketing Sri Lanka | Services & Planning Guide";
-const DESC = "Explore facebook marketing in Sri Lanka: service scope, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "Facebook Marketing Sri Lanka | Page Setup, Content & Growth";
+const DESC = "Facebook marketing in Sri Lanka explained: setting up a business page, content that earns reach, groups, Messenger, reviews and when to add paid ads.";
 
 export const Route = createFileRoute("/facebook-marketing-sri-lanka")({
   head: () => ({

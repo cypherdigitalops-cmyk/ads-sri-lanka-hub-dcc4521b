@@ -4,8 +4,8 @@ import { ServicePageTemplate } from "@/components/site/Templates";
 import { CATEGORIES, SITE } from "@/data/site";
 
 const CAT = CATEGORIES.find((x) => x.slug === "social-media-marketing-sri-lanka")!;
-const TITLE = "Facebook Ads Sri Lanka | Services & Planning Guide";
-const DESC = "Explore facebook ads in Sri Lanka: service scope, budget factors, measurement and common mistakes. Get clear answers and guidance.";
+const TITLE = "Facebook Ads Sri Lanka | How Meta Ads Work & What to Prepare";
+const DESC = "Facebook ads in Sri Lanka explained: boost post vs Ads Manager, campaign structure, objectives, targeting, creative and how to compare ad management providers.";
 
 export const Route = createFileRoute("/facebook-ads-sri-lanka")({
   head: () => ({

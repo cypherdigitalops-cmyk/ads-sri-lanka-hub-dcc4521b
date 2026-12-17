@@ -167,6 +167,26 @@ The title should say plainly what the viewer will learn, using the words they wo
 Use Shorts to introduce the channel to new viewers and long-form videos to explain and convert.
 ## Measuring a channel
 Watch time and audience retention show whether videos hold attention. Click-through rate on thumbnails shows whether titles and images attract the right viewers. Traffic sources reveal which searches bring people in. For business purposes, also track clicks to the website and enquiries that mention a video. The [YouTube video marketing guide](/blog/youtube-video-marketing-sri-lanka) expands on planning a content series.
+## YouTube SEO in Sri Lanka: how to rank a video
+YouTube SEO is the work of helping a video appear when someone searches for its topic, on YouTube and in Google's video results. It rests on two things: making it clear what the video is about, and keeping viewers watching once they click.
+1. Find the words people use. Type your topic into the YouTube search box and note the suggestions, in English and in Sinhala or Tamil if your customers search that way.
+2. Put the main phrase near the start of the title, and keep the title short enough to read on a phone.
+3. Say the topic out loud in the first few seconds and deliver what the title promised straight away.
+4. Write a description whose first two lines summarise the video, then add chapters with clear names.
+5. Upload accurate captions, and add translated subtitles where you serve more than one language group.
+6. Design a thumbnail that is readable at small size and matches the title.
+7. Add the video to a playlist on the same subject and link to a related video on the end screen.
+8. Check the search terms report in YouTube Studio to see which searches are already bringing viewers, and make the next video for a neighbouring question.
+| Signal | What it tells YouTube | What you control |
+| Title, description, captions | What the video is about | Clear wording that matches the search |
+| Click-through rate | Whether the result looks worth watching | Thumbnail and title |
+| Watch time and retention | Whether viewers got what they wanted | Structure, pace and honesty of the title |
+| Likes, comments, shares | Whether viewers found it useful | Asking a real question, replying to comments |
+Tags play only a small part, mainly for commonly misspelt words. A video that answers one specific question well will usually outrank a longer one that covers everything loosely. Embedding videos on a relevant website page also helps them appear in Google; see [SEO services](/seo-services-sri-lanka) for the website side.
+?? How do I do YouTube SEO for a Sri Lankan business?
+Choose one question customers search for, put that phrase in the title and say it early in the video, write a clear description with chapters, add captions, design a readable thumbnail and group related videos into playlists. Then use YouTube Studio to see which searches bring viewers.
+?? Should YouTube titles be in Sinhala, Tamil or English?
+Use the language your customers type when they search. Many Sri Lankan viewers search in English letters even for Sinhala or Tamil content, so check the search suggestions and consider a title that includes both forms.
 ?? How does a business get views on YouTube without paying for ads?
 Make videos that answer specific questions people search for, write clear titles, design readable thumbnails, organise playlists and publish consistently. Sharing videos on other platforms and embedding them on the website also helps.
 ?? Does a business need expensive equipment to start a YouTube channel?

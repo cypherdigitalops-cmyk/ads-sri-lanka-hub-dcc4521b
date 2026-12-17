@@ -167,6 +167,20 @@ Scheduling options depend on the budget type chosen, so check the schedule setti
 Treat these as hypotheses to test with your own data, not as rules.
 ## Timing beyond the clock
 Response time often matters more than ad time: an enquiry answered within minutes is far more likely to convert than one answered the next day. Plan staff cover, saved replies and [lead follow-up](/lead-follow-up-services-sri-lanka) before adjusting schedules. For campaign structure see [Facebook ads](/facebook-ads-sri-lanka), and for budgets see [Facebook ads costs](/facebook-ads-cost-sri-lanka).
+## What is the Facebook peak time in Sri Lanka?
+Meta does not publish an official peak hour for Sri Lanka, and the busiest time differs from one audience to another. The pattern most page owners see in their own figures is a strong evening period after work and dinner, a smaller rise around lunchtime, and a short burst in the early morning. Weekends tend to be spread more evenly through the day.
+| Time of day | Usual activity | What to test |
+| Early morning | Short check before work or school | News-style updates and reminders |
+| Lunchtime | Brief scrolling during the break | Food, quick offers, short video |
+| Late afternoon | Lower for working adults, higher for students | Youth and education topics |
+| Evening | Usually the busiest period | Main product posts, video and offers |
+| Late night | Fewer people, longer viewing | Longer video and considered purchases |
+To see the peak time for your own followers, open Meta Business Suite and look at the audience section of Insights, or note the active times suggested when you schedule a post. Those figures are based on your page, so they are more reliable than any general table.
+Peak time matters more for unpaid posts than for ads. A post competes for attention in the hour or two after it is published, so publishing shortly before your audience comes online helps. An ad is delivered throughout the day by the system, and the busiest hour is also when most other advertisers are competing, so it is not automatically the cheapest time to reach people.
+?? What is the peak time for Facebook in Sri Lanka?
+There is no official figure, but most pages see their highest activity in the evening, with a smaller rise at lunchtime. Check the audience insights for your own page in Meta Business Suite, because your followers may differ.
+?? Is it cheaper to run Facebook ads at off-peak times?
+Not reliably. Fewer advertisers compete at quiet hours, but fewer buyers are active too. Compare cost per result by time of day in Ads Manager before deciding to restrict the schedule.
 ?? What is the best day of the week to run Facebook ads in Sri Lanka?
 It varies by business. Consumer brands often see more activity towards the weekend, while business services tend to do better on weekdays. Use the day breakdown in Ads Manager to see what is true for your own campaigns.
 ?? Should ads be paused at night?

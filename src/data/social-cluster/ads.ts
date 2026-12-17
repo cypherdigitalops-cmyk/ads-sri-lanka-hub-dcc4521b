@@ -31,6 +31,31 @@ Keeping one clear objective per campaign makes results far easier to read.
 Single image ads are quick to produce and suit simple offers. Video and Reels ads show a product in use. Carousel ads let people swipe through several products. Lead ads open a form inside Facebook so people can enquire without leaving the app, and click-to-message ads open a chat. Ads can appear in the feed, Stories, Reels and elsewhere; vertical creative is needed for the full-screen placements. For the unpaid side of the platform read [Facebook marketing](/facebook-marketing-sri-lanka), and for the same system on Instagram see [Instagram ads](/instagram-ads-sri-lanka).
 ## Budget, timing and next steps
 Budgets are set per day or for the life of a campaign, and the amount paid to Meta is separate from any management fee. [Facebook ads costs](/facebook-ads-cost-sri-lanka) explains the parts of a budget, the article on [when to schedule Facebook ads](/blog/best-time-to-run-facebook-ads-in-sri-lanka) covers timing, and the [Facebook advertising guide](/blog/facebook-advertising-sri-lanka) walks through planning a first campaign.
+## How to run Meta ads in Sri Lanka: step by step
+Meta ads is the name for advertising across Facebook, Instagram and Messenger. A first campaign can be set up in this order:
+1. Create or tidy up the Facebook page, and connect a professional Instagram account if you have one.
+2. Open a business account in Meta Business Suite in the company's name and add the page to it.
+3. Create an ad account and choose its currency and time zone carefully, because these are difficult to change afterwards.
+4. Add a payment method and confirm that your bank allows online payments in the currency selected.
+5. Install the Meta Pixel on your website if enquiries or sales happen there.
+6. In Ads Manager, create a campaign and choose one objective that matches the result you want.
+7. In the ad set, select Sri Lanka or the districts and towns you serve, then age, language and interests.
+8. Set a daily budget and a start date, and leave placements on automatic for a first test.
+9. Add two or three versions of the image or video, write the text and choose the button.
+10. Publish, wait for the ad to pass review, and let it run for several days before changing anything.
+Frequent edits restart the learning period, so make changes in batches. The [Facebook advertising guide](/blog/facebook-advertising-sri-lanka) explains how to plan the offer and audience before step six.
+## Facebook ads support in Sri Lanka: where to get help
+Help with Facebook ads comes from two places. Meta's own Business Help Centre covers account and policy matters: a rejected ad, a restricted ad account, a failed payment or a page you have lost access to. A rejected ad can be sent for another review from Ads Manager, and account restrictions are handled through the Account Quality page.
+A local provider helps with the parts Meta does not do for you: planning the campaign, writing and designing the ads in Sinhala, Tamil or English, setting up tracking, reading the results and adjusting the budget. Before paying for support, check these points:
+- The page, ad account and pixel stay in your business's name, with the provider added as a partner.
+- The advertising budget paid to Meta is shown separately from the support fee.
+- You receive a regular report and can open Ads Manager yourself at any time.
+- Someone is named as your contact, with agreed reply times.
+If you manage ads yourself and only need occasional help, ask whether the provider offers a one-off account review or training session instead of a monthly service. The guide to [choosing a social media agency](/social-media-agency-sri-lanka) lists more questions to ask.
+?? How do I run Meta ads in Sri Lanka for the first time?
+Set up a Facebook page, a business account and an ad account in your company's name, add a payment method, then build a campaign in Ads Manager with one objective, a Sri Lankan audience, a daily budget and two or three ad versions. Let it run for several days before judging it.
+?? Where can I get Facebook ads support in Sri Lanka?
+Use Meta's Business Help Centre for account, payment and policy problems, and a local provider for campaign planning, creative, tracking and reporting. Keep ownership of the page and ad account whichever route you choose.
 ?? Is boosting a Facebook post the same as running Facebook ads?
 A boosted post is a simplified ad created from an existing post. It uses the same advertising system but offers fewer objectives, targeting options and tests than Meta Ads Manager. It suits extra reach for a strong post; planned lead or sales campaigns are better built in Ads Manager.
 ?? What is Meta Ads Manager?
@@ -69,6 +94,16 @@ Help with artwork is covered under [social media post design](/social-media-post
 The Promote button inside the app is the Instagram version of boosting. It is quick and suits a post that is already performing. Ads Manager offers more objectives, audiences and testing, and is the better route when the goal is leads or sales. The comparison on the [Facebook ads](/facebook-ads-sri-lanka) page applies here too.
 ## Related reading
 For the unpaid side, see [Instagram marketing](/instagram-marketing-sri-lanka). The [Instagram advertising guide](/blog/instagram-advertising-sri-lanka) covers planning, and the [reels marketing guide](/blog/reels-marketing-sri-lanka) explains the video format that most Instagram campaigns now rely on. Creator content from [influencer marketing](/influencer-marketing-sri-lanka) can also be run as ads when the agreement permits.
+## Instagram ads support in Sri Lanka: where to get help
+Instagram ads run on Meta's system, so account and policy problems are handled in the same place as Facebook: the Business Help Centre and the Account Quality page. That is where to go when an ad is rejected, a payment fails or the Instagram account cannot be connected to Ads Manager. A rejected ad can be submitted for another review.
+Practical support is what most businesses actually need. A provider can help with:
+- Switching to a professional account and linking it to a Facebook page and business account.
+- Producing vertical photos, Reels and Stories that suit the placements.
+- Choosing objectives, audiences and budgets, and setting up click-to-WhatsApp campaigns.
+- Reading results and replacing creative that has stopped working.
+Whoever helps, keep the Instagram account, the ad account and the payment method in the business's own name, and ask for the advertising budget to be shown separately from the support fee. If creative is the weak point, [social media post design](/social-media-post-design-sri-lanka) and [video production](/video-production-sri-lanka) may be the only help you need.
+?? Where can I get Instagram ads support in Sri Lanka?
+Meta's Business Help Centre deals with account, payment and policy issues. For planning, creative and campaign management, use a local provider who works inside your own business account rather than theirs.
 ?? Do I need a Facebook page to run Instagram ads?
 Promoting a post from the Instagram app can be done from a professional Instagram account. Campaigns built in Meta Ads Manager are normally run through a business account with a linked Facebook page, which also gives access to more objectives and reporting.
 ?? Which Instagram ad format should a new advertiser start with?
@@ -138,6 +173,16 @@ For low-value consumer products, [Facebook ads](/facebook-ads-sri-lanka) or [Ins
 Targeting too broadly, for example everyone in an industry regardless of role, spends money on people who cannot buy. Sending traffic to a general home page loses interested visitors; use a page that matches the ad. Asking for a sale in the first message rarely works with business buyers, who expect useful information first. Finally, leads that are not followed up promptly go cold, so link the campaign to a clear [lead follow-up](/lead-follow-up-services-sri-lanka) routine.
 ## Related reading
 For company page content, employee advocacy and organic reach, see [LinkedIn marketing](/linkedin-marketing-sri-lanka). The [social media advertising guide](/blog/social-media-advertising-sri-lanka) compares paid options across platforms.
+## LinkedIn ads support in Sri Lanka: where to get help
+LinkedIn's own help pages cover account access, billing and ad review questions for Campaign Manager. Use them when an ad is not approved, a payment does not go through or you cannot reach the company page.
+Because LinkedIn campaigns usually cost more per click than consumer platforms, planning support is worth more here than on most channels. A provider or consultant can help with:
+- Building an audience from job functions, seniority and industries that is narrow enough to be relevant and large enough to deliver.
+- Preparing the offer: a guide, a checklist, a webinar or a consultation.
+- Setting up Lead Gen Forms and the Insight Tag, and passing leads to your sales team.
+- Reviewing results by job title and company, not only by clicks.
+Ask for experience with business-to-business campaigns specifically, and keep the company page and the ad account under your own administrators. For the unpaid groundwork, read [LinkedIn marketing](/linkedin-marketing-sri-lanka) before spending on ads.
+?? Where can I get LinkedIn ads support in Sri Lanka?
+LinkedIn's help pages handle billing, access and ad approval questions. For audience planning, offers, forms and reporting, work with a provider who has run business-to-business campaigns and who operates inside your own Campaign Manager account.
 ?? Is LinkedIn advertising suitable for small businesses in Sri Lanka?
 It can be, when the business sells to other companies or professionals and each customer is valuable. Businesses selling everyday consumer products usually reach buyers more efficiently on other platforms.
 ?? What is a LinkedIn Lead Gen Form?
@@ -175,6 +220,16 @@ Professional help with filming and editing is covered under [video production](/
 Views show how many people watched, but view rate, average watch time and clicks say more about whether the message held attention. For campaigns aimed at enquiries or sales, set up conversion tracking so actions on the website are counted. Link the channel to the Google Ads account to see how viewers behave after the ad, including whether they watch more of your videos.
 ## Related reading
 Building a channel without paying for views is covered in [YouTube marketing](/youtube-marketing-sri-lanka) and the [YouTube video marketing guide](/blog/youtube-video-marketing-sri-lanka). For other paid Google formats, see [Google Ads](/google-ads-sri-lanka).
+## YouTube ads support in Sri Lanka: where to get help
+YouTube advertising is run from Google Ads, so account matters such as billing, disapproved ads and linking a channel are covered by Google Ads Help. A disapproved ad can be edited and resubmitted, or appealed from inside the account.
+Local support is most useful for the work around the campaign:
+- Producing a video that makes its point in the first five seconds, with Sinhala, Tamil or English captions.
+- Choosing the right format and audience for the objective.
+- Linking the channel, the Google Ads account and website tracking so results can be measured.
+- Reviewing view rate, watch time and enquiries, then adjusting the video or the targeting.
+Keep the YouTube channel and the Google Ads account in the business's name and give the provider access as a manager. Ask for the media budget to be listed separately from production and management fees. If the same team is also managing search campaigns, see [Google Ads](/google-ads-sri-lanka).
+?? Where can I get YouTube ads support in Sri Lanka?
+Google Ads Help covers billing, policy and account questions. For video production, targeting and reporting, use a provider who works inside your own channel and Google Ads account.
 ?? How are YouTube ads paid for?
 It depends on the format and objective. Some formats charge when a viewer watches a set portion of the ad or interacts with it, while others charge per thousand impressions. The budget is set in Google Ads and can be changed or paused at any time.
 ?? What is a bumper ad?

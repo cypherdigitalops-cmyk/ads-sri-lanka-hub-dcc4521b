@@ -41,6 +41,25 @@ The [social media campaigns guide](/blog/social-media-campaigns-sri-lanka) and t
 ## How to choose a provider and judge results
 Ask to see live pages the provider currently manages, not only a presentation. Check that the business will own its pages, ad accounts and creative files, and that access is given through official business tools rather than shared passwords. Agree in writing what is delivered each month and how changes are requested. The guide to [choosing a social media agency](/social-media-agency-sri-lanka) lists the questions to ask, and [influencer marketing](/influencer-marketing-sri-lanka) explains when creators are worth adding.
 Judge results by actions that matter to the business: qualified messages, calls, form submissions and sales. Likes and follower counts are useful signals but they are not the goal. The article on [social media KPIs](/blog/social-media-marketing-kpis-sri-lanka) sets out which numbers belong in a monthly report.
+## Social media marketing packages in Sri Lanka: what to compare
+Most providers in Sri Lanka sell social media marketing as monthly packages. The names vary, but packages usually fall into three levels. Use the table to work out which level you are being offered, then compare like with like.
+| Package level | Usually includes | Suits |
+| Starter | One or two platforms, a set number of designed posts, basic captions, scheduled publishing | New pages and small local businesses that need a steady presence |
+| Growth | More posts, short video or Reels, replies to comments and messages, one or two paid campaigns, monthly report | Businesses that want regular enquiries from social media |
+| Full service | Several platforms, video production, ongoing advertising with testing, community management, detailed reporting and review meetings | Brands with several products, branches or a sales team to feed |
+Ask every provider the same questions so the quotes can be compared:
+- How many posts, videos and Stories are included each month, and on which platforms?
+- Is the advertising budget inside the package price or paid separately to the platform?
+- Are photography, video filming and translation included or charged as extras?
+- Who replies to comments and messages, and during which hours?
+- How many rounds of changes are allowed before approval?
+- What is the minimum contract period and the notice period?
+- Who owns the page, the ad account and the design files at the end?
+Package prices differ widely because the amount of video, the number of platforms and the level of advertising management differ, so the cheapest quote is rarely the same scope as the others. Request a written list of deliverables, not only a package name. Businesses that only need artwork can look at [social media post design](/social-media-post-design-sri-lanka), and those comparing agencies can use the checklist on the [social media agency](/social-media-agency-sri-lanka) page.
+?? What is included in social media marketing packages in Sri Lanka?
+A typical monthly package covers a content calendar, a set number of designed posts and short videos, captions, publishing, replies to comments and messages, and a report. Higher packages add paid campaign management and more platforms. The advertising budget is normally separate.
+?? How should I compare social media marketing packages?
+Compare the deliverables line by line: number of posts and videos, platforms, advertising management, response hours, revision rounds, contract period and ownership of accounts. Two packages with the same name can have very different scopes.
 ?? Which social media platform is best for a business in Sri Lanka?
 It depends on the customer. Facebook reaches the widest mix of ages, Instagram and TikTok suit visual and youth-oriented products, LinkedIn suits business-to-business services, YouTube suits products that need explaining and WhatsApp suits follow-up with people who have already enquired. Start with the one platform your customers use most.
 ?? How long does social media marketing take to show results?
